@@ -1,0 +1,3 @@
+group,cards,cards_nonzero_width,mean_point_only_domain_pp,median_point_only_domain_pp,min_pp,max_pp,mean_positive_extra_pp,mean_negative_extra_pp
+EIA MW,78,78,1.65325542,1.36352978,0.01233725,5.93919516,0.87047020,0.78278522
+EIA count,78,78,2.00741705,1.96145345,0.28328612,5.24781341,1.03710831,0.97030874

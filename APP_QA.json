@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "assertions": 1384,
+  "eia_cards": 156,
+  "gao_scenarios": 12,
+  "exact_equality_checks": true,
+  "export": true,
+  "invalid_inputs_fail_closed": true,
+  "browser": "Chromium headless",
+  "scope": "Browser functional checks and frozen-result agreement, not human usability validation."
+}
