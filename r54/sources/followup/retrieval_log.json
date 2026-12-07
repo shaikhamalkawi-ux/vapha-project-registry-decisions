@@ -1,0 +1,58 @@
+{
+  "access_date": "2026-12-07",
+  "time_zone": "Asia/Dubai",
+  "task": "Targeted retrieval for PARS II 1191, separate from five-report core audit",
+  "search_queries": [
+    "site.energy.gov \"Bayou Choctaw\" \"2026\" \"Life Extension\" completed",
+    "site.energy.gov \"1191\" \"No-Scope\"",
+    "site.energy.gov \"Bayou Choctaw\" \"original scope\""
+  ],
+  "indexes": [
+    "https://www.energy.gov/projectmanagement/fy-2026-overall-contract-and-project-management-improvement-performance-metrics-0",
+    "https://www.energy.gov/projectmanagement/monthly-doe-project-dashboard-performance-metrics",
+    "https://www.gao.gov/products/gao-26-106918"
+  ],
+  "additional_web_opened_sources": [
+    "https://www.energy.gov/documents/september-2026-pm-project-dashboard",
+    "https://www.energy.gov/documents/october-2026-pm-project-dashboard"
+  ],
+  "observations": [
+    {
+      "report": "FY2026 Q1",
+      "page": 2,
+      "pars_id": "1191",
+      "native_label": "No-Scope (F)",
+      "native_status": "Active",
+      "native_fy_completed": "2026",
+      "audit_state": "?",
+      "visually_verified": true
+    },
+    {
+      "report": "FY2026 Q2",
+      "page": 2,
+      "pars_id": "1191",
+      "native_label": "No-Scope (F)",
+      "native_status": "Active",
+      "native_fy_completed": "2026",
+      "audit_state": "?",
+      "visually_verified": true
+    },
+    {
+      "report": "FY2026 Q3",
+      "page": 2,
+      "pars_id": "1191",
+      "native_label": "No-Scope (F)",
+      "native_status": "Active",
+      "native_fy_completed": "2026",
+      "audit_state": "?",
+      "visually_verified": true
+    }
+  ],
+  "outcome": "No unqualified native project-success label retrieved; core state remains unresolved.",
+  "search_scope_limit": "Targeted official search, not exhaustive or preregistered; per-action times were not measured.",
+  "core_audit_modified": false,
+  "retained_source_manifest": "manifest.json",
+  "retained_source_count": 5,
+  "source_review_ledger": "source_review_ledger.csv",
+  "path_base": "Directory containing this log; all local file paths are relative."
+}

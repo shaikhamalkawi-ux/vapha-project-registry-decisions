@@ -1,0 +1,83 @@
+{
+  "title": "DOE metric #1 source archive",
+  "source_agency": "U.S. Department of Energy, Office of Project Management",
+  "reports": [
+    {
+      "quarter": "FY2024_Q4",
+      "file": "sources/DOE_FY2024_Q4.pdf",
+      "url": "https://www.energy.gov/sites/default/files/2025-11/FY2024%20Q4%20Project%20Management%20Performance%20Metrics%20Report.pdf",
+      "sha256": "b5fe5af1eeb3d78c181c0f45cb3e74cab2703d48202fce26c935623988d58d17",
+      "size_bytes": 249849,
+      "pages": 3,
+      "source_pages_used": [
+        1,
+        2
+      ],
+      "header_basis": "Actual",
+      "retrieved_on": "2026-12-07",
+      "reference_period_not_verified_first_publication": true
+    },
+    {
+      "quarter": "FY2025_Q1",
+      "file": "sources/DOE_FY2025_Q1.pdf",
+      "url": "https://www.energy.gov/sites/default/files/2025-11/FY2025%20Q1%20Project%20Management%20Performance%20Metrics%20Report.pdf",
+      "sha256": "fe68cda5a7ea9976a5b9602c4fd0d2b7d8a4bda584341fab171040e33daf917e",
+      "size_bytes": 249190,
+      "pages": 3,
+      "source_pages_used": [
+        1,
+        2
+      ],
+      "header_basis": "Forecast",
+      "retrieved_on": "2026-12-07",
+      "reference_period_not_verified_first_publication": true
+    },
+    {
+      "quarter": "FY2025_Q2",
+      "file": "sources/DOE_FY2025_Q2.pdf",
+      "url": "https://www.energy.gov/sites/default/files/2025-11/FY2025%20Q2%20Project%20Management%20Performance%20Metrics%20Report.pdf",
+      "sha256": "b074283a5e533aa692369a899d72e6df53ce8cc47aa637c916b24f9749d9e534",
+      "size_bytes": 249715,
+      "pages": 3,
+      "source_pages_used": [
+        1,
+        2
+      ],
+      "header_basis": "Forecast",
+      "retrieved_on": "2026-12-07",
+      "reference_period_not_verified_first_publication": true
+    },
+    {
+      "quarter": "FY2025_Q3",
+      "file": "sources/DOE_FY2025_Q3.pdf",
+      "url": "https://www.energy.gov/sites/default/files/2025-11/FY2025%20Q3%20Project%20Management%20Performance%20Metrics%20Report.pdf",
+      "sha256": "ffc44b209b4d301e683cd1d3f08f4638e3330af851b055f8a1a87a40e625508a",
+      "size_bytes": 249873,
+      "pages": 3,
+      "source_pages_used": [
+        1,
+        2
+      ],
+      "header_basis": "Forecast",
+      "retrieved_on": "2026-12-07",
+      "reference_period_not_verified_first_publication": true
+    },
+    {
+      "quarter": "FY2025_Q4",
+      "file": "sources/DOE_FY2025_Q4.pdf",
+      "url": "https://www.energy.gov/sites/default/files/2025-11/FY2025%20Q4%20Project%20Management%20Performance%20Metrics%20Report.pdf",
+      "sha256": "3328bb5b43d7c226ecdd8a9739521667aa5f95e35f564cb7665bc1b092ce82ab",
+      "size_bytes": 275074,
+      "pages": 3,
+      "source_pages_used": [
+        1,
+        2
+      ],
+      "header_basis": "Actual",
+      "retrieved_on": "2026-12-07",
+      "reference_period_not_verified_first_publication": true
+    }
+  ],
+  "rights_url": "https://www.energy.gov/web-policies",
+  "reference_period_note": "Reports labeled FY2024 Q4 through FY2025 Q4; current FY2025 index dates all four downloads 20 November 2025. No historical first-publication assertion."
+}

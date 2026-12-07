@@ -1,0 +1,6 @@
+quarter,rule,n,positive,negative,unresolved,lower_exact,upper_exact,lower_pct,upper_pct,side,positive_resolution_min,negative_resolution_min,flagged_ids
+FY2024_Q4,unqualified_with_cost_consistency_gate,17,15,0,2,15/17,1/1,88.235294,100.0,UNRESOLVED,1,2,
+FY2025_Q1,unqualified_with_cost_consistency_gate,13,5,1,7,5/13,12/13,38.461538,92.307692,UNRESOLVED,7,1,
+FY2025_Q2,unqualified_with_cost_consistency_gate,14,10,2,2,5/7,6/7,71.428571,85.714286,BELOW,,0,
+FY2025_Q3,unqualified_with_cost_consistency_gate,14,11,2,1,11/14,6/7,78.571429,85.714286,BELOW,,0,
+FY2025_Q4,unqualified_with_cost_consistency_gate,18,13,4,1,13/18,7/9,72.222222,77.777778,BELOW,,0,1064

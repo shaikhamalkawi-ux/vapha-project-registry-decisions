@@ -1,0 +1,47 @@
+[
+  {
+    "quarter": "FY2024_Q4",
+    "official_n": 17,
+    "official_success": 17,
+    "official_display_percent": 100,
+    "header_basis": "Actual",
+    "target_numerator": 9,
+    "target_denominator": 10
+  },
+  {
+    "quarter": "FY2025_Q1",
+    "official_n": 13,
+    "official_success": 12,
+    "official_display_percent": 92,
+    "header_basis": "Forecast",
+    "target_numerator": 9,
+    "target_denominator": 10
+  },
+  {
+    "quarter": "FY2025_Q2",
+    "official_n": 14,
+    "official_success": 11,
+    "official_display_percent": 79,
+    "header_basis": "Forecast",
+    "target_numerator": 9,
+    "target_denominator": 10
+  },
+  {
+    "quarter": "FY2025_Q3",
+    "official_n": 14,
+    "official_success": 12,
+    "official_display_percent": 86,
+    "header_basis": "Forecast",
+    "target_numerator": 9,
+    "target_denominator": 10
+  },
+  {
+    "quarter": "FY2025_Q4",
+    "official_n": 18,
+    "official_success": 14,
+    "official_display_percent": 78,
+    "header_basis": "Actual",
+    "target_numerator": 9,
+    "target_denominator": 10
+  }
+]

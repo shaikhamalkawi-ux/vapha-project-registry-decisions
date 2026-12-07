@@ -1,0 +1,17 @@
+{
+  "status": "PASS_EXACT_DERIVED_REPLAY",
+  "source_reports": 5,
+  "source_rows": 76,
+  "unique_project_ids": 27,
+  "rolling_audits": 5,
+  "fixed_cohort_audits": 30,
+  "evidence_ledger_rows": 450,
+  "binary_completions_enumerated": 5334,
+  "different_evidence_statuses": 2,
+  "unqualified_to_forecast_transitions": 2,
+  "source_cost_consistency_flags": 1,
+  "threshold": "9/10",
+  "human_validation": false,
+  "measured_time_or_cost_savings": false,
+  "real_time_availability_verified": false
+}

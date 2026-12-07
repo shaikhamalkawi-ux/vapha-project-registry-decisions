@@ -1,0 +1,2 @@
+quarter,pars_id,source_label,cost_ratio_exact,cost_ratio_pct,disposition,alternative_state,reason
+FY2025_Q4,1064,Yes,56400/39397,143.158108,RETAIN_AGENCY_LABEL_FLAG_NUMERIC_INCONSISTENCY,?,Printed cost ratio exceeds 110%; scope/baseline qualification not established.

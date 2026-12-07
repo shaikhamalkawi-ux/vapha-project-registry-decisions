@@ -1,0 +1,29 @@
+{
+  "status": "PASS_BROWSER_FUNCTIONAL",
+  "browser": "156.0.8078.79",
+  "browser_source": "Official Debian 13 headless Chromium package, extracted without system installation",
+  "rolling_views": 5,
+  "fixed_cohort_views": 30,
+  "ledger_rows_checked": 450,
+  "desktop_viewport": [
+    1280,
+    900
+  ],
+  "mobile_viewport": [
+    390,
+    844
+  ],
+  "page_horizontal_overflow": {
+    "desktop": false,
+    "mobile": false
+  },
+  "mobile_dropdowns_fit_grid": true,
+  "external_network_requests": [],
+  "page_errors": [],
+  "csv_download_rows": 17,
+  "json_download_matches": true,
+  "print_button_handler": true,
+  "visual_screenshot_review": "PASS: desktop top and archive roster, mobile top/full layout and controls directly inspected.",
+  "visual_fix": "Set min-width:0 on controls-row control cells after observing a clipped mobile readout dropdown; final screenshots regenerated and grid bounds verified.",
+  "printed_page_pagination_reviewed": false
+}

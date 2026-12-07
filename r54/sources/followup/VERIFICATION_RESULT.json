@@ -1,0 +1,153 @@
+{
+  "status": "PASS",
+  "pdfplumber_version": "0.11.9",
+  "pdf_hash_size_page_checks": [
+    {
+      "source_file": "DOE_FY2026_Q1.pdf",
+      "sha256": "d9134aa60d27210839a855ab349ecca1ee1c8086b06ca00265f0a6d4cec0fdc0",
+      "size_bytes": 259280,
+      "pages": 3,
+      "status": "PASS"
+    },
+    {
+      "source_file": "DOE_FY2026_Q2.pdf",
+      "sha256": "3c56beb9cfee8a329494d4c4f29cd85c81b8ba1d90e9ba7acdfc0b4ca01bd0b5",
+      "size_bytes": 258445,
+      "pages": 3,
+      "status": "PASS"
+    },
+    {
+      "source_file": "DOE_FY2026_Q3.pdf",
+      "sha256": "0fca7a17bf0b9c8d94504e8374abcb5394f8296cdf1eee92466fb213937f4738",
+      "size_bytes": 131376,
+      "pages": 4,
+      "status": "PASS"
+    },
+    {
+      "source_file": "DOE_November2026_Dashboard.pdf",
+      "sha256": "8fbc3843bca59a08dc3a0a7f354a1d8273cabfb137ee7055323e9d04c4826f1c",
+      "size_bytes": 862970,
+      "pages": 3,
+      "status": "PASS"
+    },
+    {
+      "source_file": "GAO-26-106918.pdf",
+      "sha256": "4ae170618603dcf34e8f4f151d1ab2b6258cb33f2a4ea0ce732e352f26133a4a",
+      "size_bytes": 1829806,
+      "pages": 63,
+      "status": "PASS"
+    }
+  ],
+  "quarterly_native_rows_checked": 3,
+  "quarterly_native_fields_checked": 33,
+  "quarterly_rows": [
+    {
+      "source_file": "DOE_FY2026_Q1.pdf",
+      "source_page": 2,
+      "native_fields": {
+        "program": "CR",
+        "pars_id": "1191",
+        "project_name": "Strategic Petroleum Reserve, Life Extension Phase 2-Bayou Choctaw",
+        "site": "SPR",
+        "cd2_tpc": "355,000,000",
+        "latest_tpc": "369,000,000",
+        "status": "Active",
+        "fy_completed": "2026",
+        "success_label": "No-Scope (F)",
+        "schedule_lt5_label": "NA",
+        "schedule_gt5_label": "No (F)"
+      }
+    },
+    {
+      "source_file": "DOE_FY2026_Q2.pdf",
+      "source_page": 2,
+      "native_fields": {
+        "program": "CR",
+        "pars_id": "1191",
+        "project_name": "Strategic Petroleum Reserve, Life Extension Phase 2-Bayou Choctaw",
+        "site": "SPR",
+        "cd2_tpc": "355,000,000",
+        "latest_tpc": "369,000,000",
+        "status": "Active",
+        "fy_completed": "2026",
+        "success_label": "No-Scope (F)",
+        "schedule_lt5_label": "NA",
+        "schedule_gt5_label": "No (F)"
+      }
+    },
+    {
+      "source_file": "DOE_FY2026_Q3.pdf",
+      "source_page": 2,
+      "native_fields": {
+        "program": "CR",
+        "pars_id": "1191",
+        "project_name": "Strategic Petroleum Reserve, Life Extension Phase 2-Bayou Choctaw",
+        "site": "SPR",
+        "cd2_tpc": "$355,000,000",
+        "latest_tpc": "$369,000,000",
+        "status": "Active",
+        "fy_completed": "FY2026",
+        "success_label": "No-Scope (F)",
+        "schedule_lt5_label": "\u2013",
+        "schedule_gt5_label": "No (F)"
+      }
+    }
+  ],
+  "dashboard_native_rows_checked": 1,
+  "dashboard_native_fields_checked": 7,
+  "dashboard_row": {
+    "source_file": "DOE_November2026_Dashboard.pdf",
+    "source_page": 1,
+    "native_fields": {
+      "program": "CR",
+      "contractor": "FFPO",
+      "doe_project_number": "18-E-001-01-03",
+      "project_name": "Strategic Petroleum Reserve, Life Extension Phase 2-Bayou Choctaw",
+      "original_project_budget": "$355,000,000",
+      "project_budget": "$369,000,000",
+      "monthly_assessment": "Red"
+    }
+  },
+  "text_anchor_checks": [
+    {
+      "check_id": "dashboard_active_heading",
+      "source_file": "DOE_November2026_Dashboard.pdf",
+      "source_page": 1,
+      "status": "PASS"
+    },
+    {
+      "check_id": "dashboard_prospective_red_legend",
+      "source_file": "DOE_November2026_Dashboard.pdf",
+      "source_page": 3,
+      "status": "PASS"
+    },
+    {
+      "check_id": "gao_table_identity",
+      "source_file": "GAO-26-106918.pdf",
+      "source_page": 23,
+      "status": "PASS"
+    },
+    {
+      "check_id": "gao_bayou_closeout_context",
+      "source_file": "GAO-26-106918.pdf",
+      "source_page": 23,
+      "status": "PASS"
+    },
+    {
+      "check_id": "gao_scope_context",
+      "source_file": "GAO-26-106918.pdf",
+      "source_page": 23,
+      "status": "PASS"
+    },
+    {
+      "check_id": "gao_complete_report_rights_notice",
+      "source_file": "GAO-26-106918.pdf",
+      "source_page": 5,
+      "status": "PASS"
+    }
+  ],
+  "frozen_source_review_ledger_hash": "b8f012388941635e0275ea2f9a107bce178c1df065386f1a6dd1ae3d7c47eee5",
+  "automatic_project_outcome_coding": false,
+  "core_five_report_audit_modified": false,
+  "interpretation": "Native fields and contextual text match the preserved sources. Documentary interpretation remains in the frozen source-review ledger. These checks do not produce an unqualified metric-1 outcome."
+}

@@ -2,6 +2,18 @@
 
 Research companion for **Auditing Threshold Decisions in Incomplete Project Registries: Evidence from Electricity Reporting Vintages**, R51-SR1, 7 December 2026.
 
+## R54: a published government target
+
+The [DOE reporting-workflow extension](r54/README.md) applies the published **90% project-count success target** to all five quarterly reports from FY2024 Q4 through FY2025 Q4. It preserves 76 source rows (27 project IDs), reconstructs all official summaries and follows every frozen roster under explicitly dated evidence rules. Five later source documents record targeted follow-up of the remaining unresolved project.
+
+- [Open the DOE reviewer companion](https://shaikhamalkawi-ux.github.io/vapha-project-registry-decisions/r54-doe.html), or [download the standalone HTML](r54/docs/doe-workflow.html).
+- [Original PDFs, extraction, exact replay and separate oracle](r54/). From that directory, run `python replay.py`; see its README for complete raw-source reproduction.
+- [Admission protocol](r54/docs/ADMISSION_PROTOCOL.md), [source scope and rights](r54/docs/SOURCE_SCOPE_AND_RIGHTS.md), and [AI assistance](r54/docs/AI_ASSISTANCE_AND_REVIEW.md).
+
+The comparison reproduces DOE's forecast-inclusive statistic and separately tests support from unqualified statements. It does not label the official forecasts erroneous or measure institutional time/cost savings. The new DOE package is self-contained; the original multi-sector release below retains its narrower scope.
+
+This component follows the R53-EP1 manuscript lineage. The parallel R51-SR1 reviewer package below is preserved as a separately versioned scientific release; the DOE module does not merge its manuscript edits. See [R54 citation scope](r54/CITATION.md).
+
 ## Reviewer evidence package
 
 The [reviewer package](reviewer/README.md) supplies executable calculations and frozen evidence fields for the manuscript and supplement. It expands the earlier 156-card public electricity replay to all 266 archived aggregate cards and 54 archived temporal paths. The primary electricity analysis remains 26 cohorts and 52 metric paths; the two clinical paths belong to a separate secondary analysis.

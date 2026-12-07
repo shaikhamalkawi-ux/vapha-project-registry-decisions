@@ -1,0 +1,6 @@
+quarter,official_n,official_success,official_display_percent,header_basis,target_numerator,target_denominator,n,positive,negative,unresolved,lower_exact,upper_exact,lower_pct,upper_pct,side,positive_resolution_min,negative_resolution_min,official_exact,official_pct,official_side,known_case_exact,different_evidence_status
+FY2024_Q4,17,17,100,Actual,9,10,17,15,0,2,15/17,1/1,88.235294,100.0,UNRESOLVED,1,2,1/1,100.0,AT_OR_ABOVE,1/1,True
+FY2025_Q1,13,12,92,Forecast,9,10,13,5,1,7,5/13,12/13,38.461538,92.307692,UNRESOLVED,7,1,12/13,92.307692,AT_OR_ABOVE,5/6,True
+FY2025_Q2,14,11,79,Forecast,9,10,14,10,2,2,5/7,6/7,71.428571,85.714286,BELOW,,0,11/14,78.571429,BELOW,5/6,False
+FY2025_Q3,14,12,86,Forecast,9,10,14,11,2,1,11/14,6/7,78.571429,85.714286,BELOW,,0,6/7,85.714286,BELOW,11/13,False
+FY2025_Q4,18,14,78,Actual,9,10,18,14,4,0,7/9,7/9,77.777778,77.777778,BELOW,,0,7/9,77.777778,BELOW,7/9,False

@@ -1,0 +1,134 @@
+{
+  "status": "PASS",
+  "scope": "Independent PDF transcription, declared source-label coding and published count reconciliation only.",
+  "not_established": [
+    "Underlying project truth",
+    "Historical first-publication dates",
+    "Institutional adoption",
+    "Time or cost savings",
+    "Independent human review"
+  ],
+  "primary_engine": "PyMuPDF",
+  "independent_engine": "pdfplumber",
+  "independent_engine_version": "0.11.9",
+  "sources_checked": 5,
+  "rows_checked": 76,
+  "native_cells_checked": 836,
+  "derived_coding_cells_checked": 152,
+  "provenance_cells_checked": 304,
+  "differences": [],
+  "source_consistency_alerts": [
+    {
+      "quarter": "FY2025_Q4",
+      "pars_id": "1064",
+      "project_name": "Utility Shaft, WIPP",
+      "source_success_label": "Yes",
+      "cd2_tpc": 196985000,
+      "latest_tpc": 282000000,
+      "ratio": "1.431581084854176713962992106",
+      "disposition": "Source retained; necessary-cost-condition conflict flagged."
+    }
+  ],
+  "reports": [
+    {
+      "quarter": "FY2024_Q4",
+      "rows": 17,
+      "sha256": "b5fe5af1eeb3d78c181c0f45cb3e74cab2703d48202fce26c935623988d58d17",
+      "size": 249849,
+      "native_summary": {
+        "# Projects": "17",
+        "# Success": "17",
+        "% Success": "100%"
+      },
+      "summary_reconciles": true,
+      "pdf_metadata": {
+        "CreationDate": "D:20241031113532-07'00'",
+        "ModDate": "D:20241031113542-07'00'",
+        "Author": "DOEUSER",
+        "Company": "U.S. Department of Energy",
+        "Creator": "Acrobat PDFMaker 24 for Excel"
+      },
+      "metadata_caveat": "PDF metadata is not proof of first public availability."
+    },
+    {
+      "quarter": "FY2025_Q1",
+      "rows": 13,
+      "sha256": "fe68cda5a7ea9976a5b9602c4fd0d2b7d8a4bda584341fab171040e33daf917e",
+      "size": 249190,
+      "native_summary": {
+        "# Projects": "13",
+        "# Success": "12",
+        "% Success": "92%"
+      },
+      "summary_reconciles": true,
+      "pdf_metadata": {
+        "CreationDate": "D:20250131103329-08'00'",
+        "ModDate": "D:20250131103541-08'00'",
+        "Author": "DOEUSER",
+        "Company": "U.S. Department of Energy",
+        "Creator": "Acrobat PDFMaker 24 for Excel"
+      },
+      "metadata_caveat": "PDF metadata is not proof of first public availability."
+    },
+    {
+      "quarter": "FY2025_Q2",
+      "rows": 14,
+      "sha256": "b074283a5e533aa692369a899d72e6df53ce8cc47aa637c916b24f9749d9e534",
+      "size": 249715,
+      "native_summary": {
+        "# Projects": "14",
+        "# Success": "11",
+        "% Success": "79%"
+      },
+      "summary_reconciles": true,
+      "pdf_metadata": {
+        "CreationDate": "D:20250506094056-07'00'",
+        "ModDate": "D:20250506094112-07'00'",
+        "Author": "DOEUSER",
+        "Company": "U.S. Department of Energy",
+        "Creator": "Acrobat PDFMaker 25 for Excel"
+      },
+      "metadata_caveat": "PDF metadata is not proof of first public availability."
+    },
+    {
+      "quarter": "FY2025_Q3",
+      "rows": 14,
+      "sha256": "ffc44b209b4d301e683cd1d3f08f4638e3330af851b055f8a1a87a40e625508a",
+      "size": 249873,
+      "native_summary": {
+        "# Projects": "14",
+        "# Success": "12",
+        "% Success": "86%"
+      },
+      "summary_reconciles": true,
+      "pdf_metadata": {
+        "CreationDate": "D:20250728125456-07'00'",
+        "ModDate": "D:20250728125713-07'00'",
+        "Author": "DOEUSER",
+        "Company": "U.S. Department of Energy",
+        "Creator": "Acrobat PDFMaker 25 for Excel"
+      },
+      "metadata_caveat": "PDF metadata is not proof of first public availability."
+    },
+    {
+      "quarter": "FY2025_Q4",
+      "rows": 18,
+      "sha256": "3328bb5b43d7c226ecdd8a9739521667aa5f95e35f564cb7665bc1b092ce82ab",
+      "size": 275074,
+      "native_summary": {
+        "# Projects": "18",
+        "# Success": "14",
+        "% Success": "78%"
+      },
+      "summary_reconciles": true,
+      "pdf_metadata": {
+        "CreationDate": "D:20251119124845-08'00'",
+        "ModDate": "D:20251120125322-05'00'",
+        "Author": "DOEUSER",
+        "Company": "U.S. Department of Energy",
+        "Creator": "Acrobat PDFMaker 25 for Excel"
+      },
+      "metadata_caveat": "PDF metadata is not proof of first public availability."
+    }
+  ]
+}

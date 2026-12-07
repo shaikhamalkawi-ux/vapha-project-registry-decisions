@@ -1,0 +1,141 @@
+{
+  "quarterly_native_fields": [
+    "program",
+    "pars_id",
+    "project_name",
+    "site",
+    "cd2_tpc",
+    "latest_tpc",
+    "status",
+    "fy_completed",
+    "success_label",
+    "schedule_lt5_label",
+    "schedule_gt5_label"
+  ],
+  "quarterly_rows": [
+    {
+      "source_file": "DOE_FY2026_Q1.pdf",
+      "source_page": 2,
+      "native_fields": {
+        "program": "CR",
+        "pars_id": "1191",
+        "project_name": "Strategic Petroleum Reserve, Life Extension Phase 2-Bayou Choctaw",
+        "site": "SPR",
+        "cd2_tpc": "355,000,000",
+        "latest_tpc": "369,000,000",
+        "status": "Active",
+        "fy_completed": "2026",
+        "success_label": "No-Scope (F)",
+        "schedule_lt5_label": "NA",
+        "schedule_gt5_label": "No (F)"
+      }
+    },
+    {
+      "source_file": "DOE_FY2026_Q2.pdf",
+      "source_page": 2,
+      "native_fields": {
+        "program": "CR",
+        "pars_id": "1191",
+        "project_name": "Strategic Petroleum Reserve, Life Extension Phase 2-Bayou Choctaw",
+        "site": "SPR",
+        "cd2_tpc": "355,000,000",
+        "latest_tpc": "369,000,000",
+        "status": "Active",
+        "fy_completed": "2026",
+        "success_label": "No-Scope (F)",
+        "schedule_lt5_label": "NA",
+        "schedule_gt5_label": "No (F)"
+      }
+    },
+    {
+      "source_file": "DOE_FY2026_Q3.pdf",
+      "source_page": 2,
+      "native_fields": {
+        "program": "CR",
+        "pars_id": "1191",
+        "project_name": "Strategic Petroleum Reserve, Life Extension Phase 2-Bayou Choctaw",
+        "site": "SPR",
+        "cd2_tpc": "$355,000,000",
+        "latest_tpc": "$369,000,000",
+        "status": "Active",
+        "fy_completed": "FY2026",
+        "success_label": "No-Scope (F)",
+        "schedule_lt5_label": "\u2013",
+        "schedule_gt5_label": "No (F)"
+      }
+    }
+  ],
+  "dashboard_native_fields": [
+    "program",
+    "contractor",
+    "doe_project_number",
+    "project_name",
+    "original_project_budget",
+    "project_budget",
+    "monthly_assessment"
+  ],
+  "dashboard_row": {
+    "source_file": "DOE_November2026_Dashboard.pdf",
+    "source_page": 1,
+    "native_fields": {
+      "program": "CR",
+      "contractor": "FFPO",
+      "doe_project_number": "18-E-001-01-03",
+      "project_name": "Strategic Petroleum Reserve, Life Extension Phase 2-Bayou Choctaw",
+      "original_project_budget": "$355,000,000",
+      "project_budget": "$369,000,000",
+      "monthly_assessment": "Red"
+    }
+  },
+  "text_checks": [
+    {
+      "source_file": "DOE_November2026_Dashboard.pdf",
+      "source_page": 1,
+      "check_id": "dashboard_active_heading",
+      "required_substrings": [
+        "POST CD-2 Active Projects"
+      ]
+    },
+    {
+      "source_file": "DOE_November2026_Dashboard.pdf",
+      "source_page": 3,
+      "check_id": "dashboard_prospective_red_legend",
+      "required_substrings": [
+        "Red Project is expected to breach its performance baseline"
+      ]
+    },
+    {
+      "source_file": "GAO-26-106918.pdf",
+      "source_page": 23,
+      "check_id": "gao_table_identity",
+      "required_substrings": [
+        "Table 1: Life Extension Phase 2 (LE2) Project Status and Scope by Strategic Petroleum Reserve Site",
+        "Bayou Choctaw (Louisiana)"
+      ]
+    },
+    {
+      "source_file": "GAO-26-106918.pdf",
+      "source_page": 23,
+      "check_id": "gao_bayou_closeout_context",
+      "required_substrings": [
+        "Bayou Choctaw. According to DOE, it has not yet accepted closeout of LE2 work at Bayou Choctaw pending unresolved work quality issues."
+      ]
+    },
+    {
+      "source_file": "GAO-26-106918.pdf",
+      "source_page": 23,
+      "check_id": "gao_scope_context",
+      "required_substrings": [
+        "As of May 2026, DOE aimed to complete a significantly reduced scope of LE2 work"
+      ]
+    },
+    {
+      "source_file": "GAO-26-106918.pdf",
+      "source_page": 5,
+      "check_id": "gao_complete_report_rights_notice",
+      "required_substrings": [
+        "The published product may be reproduced and distributed in its entirety without further permission from GAO."
+      ]
+    }
+  ]
+}

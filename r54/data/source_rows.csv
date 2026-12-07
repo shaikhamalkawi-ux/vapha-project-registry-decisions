@@ -1,0 +1,77 @@
+quarter,pars_id,program,project_name,site,cd2_tpc_usd,latest_tpc_usd,project_status,fy_completed,success_label,schedule_lt5_label,schedule_gt5_label,source_file,source_page
+FY2024_Q4,1047,EM-L,"On-Site Waste Disposal Facility - Initial Infrastructure & Cells 1, 4 & 5 Liner Construction",Portsmouth,285000000,248000000,Completed and Closed,2022,Yes,NA,Yes,sources/DOE_FY2024_Q4.pdf,2
+FY2024_Q4,1120,EM-L,Saltstone Disposal Units 8 and 9,SRS,280000000,217700000,Completed and Closed,2024,Yes,NA,Yes,sources/DOE_FY2024_Q4.pdf,2
+FY2024_Q4,1178,EM-L,Tank-Side Cesium Removal System Demonstration Subproject,ORP,164000000,135000000,Completed and Closed,2022,Yes,Yes,NA,sources/DOE_FY2024_Q4.pdf,2
+FY2024_Q4,1244,EM-L,Early Site Preparation,Oak Ridge,41000000,27300000,Completed,2024,Yes,Yes,NA,sources/DOE_FY2024_Q4.pdf,2
+FY2024_Q4,1019,NA,"CMRR RLUOB Equipment Installation, Phase 2",LANL,633300000,490417832,Completed and Closed,2022,Yes,NA,Yes,sources/DOE_FY2024_Q4.pdf,2
+FY2024_Q4,1072,NA,ECSE Access and Life Safety Infrastructure,NNSS,50100000,45995056,Completed and Closed,2022,Yes,Yes,NA,sources/DOE_FY2024_Q4.pdf,2
+FY2024_Q4,1081,NA,NNSA Albuquerque Complex Project - II,KAFB,174700000,168500000,Completed and Closed,2022,Yes,Yes,NA,sources/DOE_FY2024_Q4.pdf,2
+FY2024_Q4,1084,NA,UPF Mechanical Electrical Building Subproject,Y-12,284000000,309000000,Completed,2022,Yes,NA,Yes,sources/DOE_FY2024_Q4.pdf,2
+FY2024_Q4,1119,NA,138kV Power Transmission System Replacement,NNSS,50300000,47120000,Completed and Closed,2024,Yes,Yes,NA,sources/DOE_FY2024_Q4.pdf,2
+FY2024_Q4,1124,NA,Exascale Computing Facility Modernization Project,LLNL,111200000,103481980,Completed and Closed,2022,Yes,Yes,NA,sources/DOE_FY2024_Q4.pdf,2
+FY2024_Q4,1151,OE,Grid Storage Launchpad,PNNL,77000000,77800000,Completed,2024,Yes (F),Yes,NA,sources/DOE_FY2024_Q4.pdf,2
+FY2024_Q4,691,SC,Linac Coherent Light Source-II (LCLS-II),SLAC,1045000000,1136400000,Completed,2024,Yes,NA,No,sources/DOE_FY2024_Q4.pdf,2
+FY2024_Q4,1046,SC,Integrated Engineering Research Center (IERC),FNAL,86000000,86000000,Completed and Closed,2023,Yes,NA,Yes,sources/DOE_FY2024_Q4.pdf,2
+FY2024_Q4,1051,SC,Core Facility Revitalization (CFR) Project,BNL,74850000,74850000,Completed and Closed,2023,Yes,Yes,NA,sources/DOE_FY2024_Q4.pdf,2
+FY2024_Q4,1102,SC,Energy Sciences Capability (ESC),PNNL,93000000,92265000,Completed and Closed,2022,Yes,NA,Yes,sources/DOE_FY2024_Q4.pdf,2
+FY2024_Q4,1134,SC,Electrical Capacity and Distribution Capability (ECDC),ANL,60925333,60925000,Completed and Closed,2024,Yes,NA,Yes,sources/DOE_FY2024_Q4.pdf,2
+FY2024_Q4,1135,SC,Translational Research Capability (TRC),ORNL,95000000,94844000,Completed,2024,Yes (F),NA,Yes,sources/DOE_FY2024_Q4.pdf,2
+FY2025_Q1,1191,CR,SPR-LE2-Bayou Choctaw,SPR,355000000,369000000,Active,2025,Yes (F),NA,Yes (F),sources/DOE_FY2025_Q1.pdf,2
+FY2025_Q1,1244,EM-L,Early Site Preparation,Oak Ridge,41000000,28700000,Completed,2024,Yes,Yes,NA,sources/DOE_FY2025_Q1.pdf,2
+FY2025_Q1,1120,EM-L,Saltstone Disposal Units 8 and 9,SRS,280000000,217900000,Completed,2024,Yes (F),NA,Yes,sources/DOE_FY2025_Q1.pdf,2
+FY2025_Q1,1156,EM-L,Advanced Manufacturing Collaborative Facility (AMC),SRS,75127000,75127000,Active,2025,Yes (F),Yes (F),NA,sources/DOE_FY2025_Q1.pdf,2
+FY2025_Q1,1197,EM-L,K Area Argus,SRS,79400000,23179000,Cancelled,2025,No,NA,NA,sources/DOE_FY2025_Q1.pdf,2
+FY2025_Q1,1119,NA,138kV Power Transmission System Replacement,NNSS,50300000,47120000,Completed and Closed,2024,Yes (F),Yes,NA,sources/DOE_FY2025_Q1.pdf,2
+FY2025_Q1,1228,NA,Site Preparation & Warehouse Construction,SRS,37300000,37300000,Active,2025,Yes (F),Yes (F),NA,sources/DOE_FY2025_Q1.pdf,2
+FY2025_Q1,1151,OE,Grid Storage Launchpad,PNNL,77000000,78500000,Completed and Closed,2024,Yes (F),Yes,NA,sources/DOE_FY2025_Q1.pdf,2
+FY2025_Q1,1134,SC,Electrical Capacity and Distribution Capability (ECDC),ANL,60925333,60925000,Completed and Closed,2024,Yes,NA,Yes,sources/DOE_FY2025_Q1.pdf,2
+FY2025_Q1,1051,SC,Core Facility Revitalization (CFR) Project,BNL,74850000,74850000,Completed and Closed,2023,Yes,Yes,NA,sources/DOE_FY2025_Q1.pdf,2
+FY2025_Q1,1046,SC,Integrated Engineering Research Center (IERC),FNAL,86000000,86000000,Completed,2023,Yes,NA,Yes,sources/DOE_FY2025_Q1.pdf,2
+FY2025_Q1,691,SC,Linac Coherent Light Source-II (LCLS-II),SLAC,1045000000,1133300000,Completed and Closed,2024,Yes,NA,No,sources/DOE_FY2025_Q1.pdf,2
+FY2025_Q1,1135,SC,Translational Research Capability (TRC),ORNL,95000000,94844000,Completed,2024,Yes (F),NA,Yes,sources/DOE_FY2025_Q1.pdf,2
+FY2025_Q2,1191,CR,SPR-LE2-Bayou Choctaw,SPR,355000000,369000000,Active,2025,No-Scope (F),NA,Yes (F),sources/DOE_FY2025_Q2.pdf,2
+FY2025_Q2,1197,EM-L,K Area Argus,SRS,79400000,23179000,Cancelled,2025,No,NA,NA,sources/DOE_FY2025_Q2.pdf,2
+FY2025_Q2,1024,EM-L,Safety Significant Confinement Ventilation System (WIPP),Carlsbad,288000000,485000000,Completed,2025,No-Cost,NA,No,sources/DOE_FY2025_Q2.pdf,2
+FY2025_Q2,1244,EM-L,Early Site Preparation,Oak Ridge,41000000,28700000,Completed,2024,Yes,Yes,NA,sources/DOE_FY2025_Q2.pdf,2
+FY2025_Q2,1120,EM-L,Saltstone Disposal Units 8 and 9,SRS,280000000,217900000,Completed,2024,Yes,NA,Yes,sources/DOE_FY2025_Q2.pdf,2
+FY2025_Q2,1156,EM-L,Advanced Manufacturing Collaborative Facility (AMC),SRS,75127000,75127000,Active,2025,Yes (F),Yes (F),NA,sources/DOE_FY2025_Q2.pdf,2
+FY2025_Q2,1119,NA,138kV Power Transmission System Replacement,NNSS,50300000,47120000,Completed and Closed,2024,Yes,Yes,NA,sources/DOE_FY2025_Q2.pdf,2
+FY2025_Q2,1228,NA,Site Preparation & Warehouse Construction,SRS,37300000,34500000,Completed,2025,Yes,Yes,NA,sources/DOE_FY2025_Q2.pdf,2
+FY2025_Q2,1151,OE,Grid Storage Launchpad,PNNL,77000000,78500000,Completed and Closed,2024,Yes,Yes,NA,sources/DOE_FY2025_Q2.pdf,2
+FY2025_Q2,1134,SC,Electrical Capacity and Distribution Capability (ECDC),ANL,60925333,60925000,Completed and Closed,2024,Yes,NA,Yes,sources/DOE_FY2025_Q2.pdf,2
+FY2025_Q2,1051,SC,Core Facility Revitalization (CFR) Project,BNL,74850000,74850000,Completed and Closed,2023,Yes,Yes,NA,sources/DOE_FY2025_Q2.pdf,2
+FY2025_Q2,1046,SC,Integrated Engineering Research Center (IERC),FNAL,86000000,86000000,Completed,2023,Yes,NA,Yes,sources/DOE_FY2025_Q2.pdf,2
+FY2025_Q2,691,SC,Linac Coherent Light Source-II (LCLS-II),SLAC,1045000000,1133300000,Completed and Closed,2024,Yes,NA,No,sources/DOE_FY2025_Q2.pdf,2
+FY2025_Q2,1135,SC,Translational Research Capability (TRC),ORNL,95000000,94844000,Completed,2024,Yes,NA,Yes,sources/DOE_FY2025_Q2.pdf,2
+FY2025_Q3,1197,EM-L,K Area Argus,SRS,79400000,23179000,Cancelled,2025,No,NA,NA,sources/DOE_FY2025_Q3.pdf,2
+FY2025_Q3,1024,EM-L,Safety Significant Confinement Ventilation System (WIPP),Carlsbad,288000000,485000000,Completed,2025,No-Cost,NA,No,sources/DOE_FY2025_Q3.pdf,2
+FY2025_Q3,1244,EM-L,Early Site Preparation,Oak Ridge,41000000,28700000,Completed,2024,Yes,Yes,NA,sources/DOE_FY2025_Q3.pdf,2
+FY2025_Q3,1245,EM-L,On-Site Waste Disposal Facility (OSWDF) Ground Water Field Demonstration,Oak Ridge,80000000,46700000,Completed,2025,Yes,Yes,NA,sources/DOE_FY2025_Q3.pdf,2
+FY2025_Q3,1120,EM-L,Saltstone Disposal Units 8 and 9,SRS,280000000,217900000,Completed,2024,Yes,NA,Yes,sources/DOE_FY2025_Q3.pdf,2
+FY2025_Q3,1156,EM-L,Advanced Manufacturing Collaborative Facility (AMC),SRS,75127000,75127000,Active,2025,Yes (F),Yes (F),NA,sources/DOE_FY2025_Q3.pdf,2
+FY2025_Q3,1119,NA,138kV Power Transmission System Replacement,NNSS,50300000,47120000,Completed and Closed,2024,Yes,Yes,NA,sources/DOE_FY2025_Q3.pdf,2
+FY2025_Q3,1228,NA,Site Preparation & Warehouse Construction,SRS,37300000,34500000,Completed,2025,Yes,Yes,NA,sources/DOE_FY2025_Q3.pdf,2
+FY2025_Q3,1151,OE,Grid Storage Launchpad,PNNL,77000000,78500000,Completed and Closed,2024,Yes,Yes,NA,sources/DOE_FY2025_Q3.pdf,2
+FY2025_Q3,1134,SC,Electrical Capacity and Distribution Capability (ECDC),ANL,60925333,60925000,Completed and Closed,2024,Yes,NA,Yes,sources/DOE_FY2025_Q3.pdf,2
+FY2025_Q3,1051,SC,Core Facility Revitalization (CFR) Project,BNL,74850000,74850000,Completed and Closed,2023,Yes,Yes,NA,sources/DOE_FY2025_Q3.pdf,2
+FY2025_Q3,1046,SC,Integrated Engineering Research Center (IERC),FNAL,86000000,86000000,Completed,2023,Yes,NA,Yes,sources/DOE_FY2025_Q3.pdf,2
+FY2025_Q3,691,SC,Linac Coherent Light Source-II (LCLS-II),SLAC,1045000000,1133300000,Completed and Closed,2024,Yes,NA,No,sources/DOE_FY2025_Q3.pdf,2
+FY2025_Q3,1135,SC,Translational Research Capability (TRC),ORNL,95000000,94844000,Completed,2024,Yes,NA,Yes,sources/DOE_FY2025_Q3.pdf,2
+FY2025_Q4,1024,EM-L,Safety Significant Confinement Ventilation System (WIPP),Carlsbad,288000000,485000000,Completed,2025,No-Cost,NA,No,sources/DOE_FY2025_Q4.pdf,2
+FY2025_Q4,1197,EM-L,K Area Argus,SRS,79400000,23179000,Cancelled,2024,No-Scope,NA,NA,sources/DOE_FY2025_Q4.pdf,2
+FY2025_Q4,1064,EM-L,"Utility Shaft, WIPP",Carlsbad,196985000,282000000,Completed,2025,Yes,NA,No,sources/DOE_FY2025_Q4.pdf,2
+FY2025_Q4,1244,EM-L,On-Site Waste Disposal Facility (OSWDF) Early Site Preparation,Oak Ridge,41000000,28700000,Completed and Closed,2024,Yes,Yes,NA,sources/DOE_FY2025_Q4.pdf,2
+FY2025_Q4,1245,EM-L,On-Site Waste Disposal Facility (OSWDF) Ground Water Field Demonstration,Oak Ridge,80000000,46200000,Completed,2025,Yes,Yes,NA,sources/DOE_FY2025_Q4.pdf,2
+FY2025_Q4,1120,EM-L,Saltstone Disposal Units 8 and 9,SRS,280000000,217900000,Completed and Closed,2024,Yes,NA,Yes,sources/DOE_FY2025_Q4.pdf,2
+FY2025_Q4,1156,EM-L,Advanced Manufacturing Collaborative Facility,SRS,75127000,69101999,Completed,2025,Yes,Yes,NA,sources/DOE_FY2025_Q4.pdf,2
+FY2025_Q4,1038,NA,Electrorefining Project,Y-12,101000000,128500000,Completed,2025,No-Cost,NA,No,sources/DOE_FY2025_Q4.pdf,2
+FY2025_Q4,1086,NA,Uranium Processing Facility Process Support Facilities,Y-12,140000000,181000000,Completed,2025,No-Cost,NA,Yes,sources/DOE_FY2025_Q4.pdf,2
+FY2025_Q4,1119,NA,138kV Power Transmission System Replacement,NNSS,50300000,47120000,Completed and Closed,2024,Yes,Yes,NA,sources/DOE_FY2025_Q4.pdf,2
+FY2025_Q4,1228,NA,Tritium Finishing Facility Site Preparation & Warehouse Construction,SRS,37300000,34500000,Completed,2025,Yes,Yes,NA,sources/DOE_FY2025_Q4.pdf,2
+FY2025_Q4,1151,OE,Grid Storage Launchpad,PNNL,77000000,78500000,Completed and Closed,2024,Yes,Yes,NA,sources/DOE_FY2025_Q4.pdf,2
+FY2025_Q4,1134,SC,Electrical Capacity and Distribution Capability,ANL,60925333,60925000,Completed and Closed,2024,Yes,NA,Yes,sources/DOE_FY2025_Q4.pdf,2
+FY2025_Q4,1051,SC,Core Facility Revitalization Project,BNL,74850000,74850000,Completed and Closed,2023,Yes,Yes,NA,sources/DOE_FY2025_Q4.pdf,2
+FY2025_Q4,1046,SC,Integrated Engineering Research Center,FNAL,86000000,86000000,Completed,2023,Yes,NA,Yes,sources/DOE_FY2025_Q4.pdf,2
+FY2025_Q4,1140,SC,Biological and Environmental Program Integration Center,LBNL,167200000,167200000,Completed,2025,Yes,Yes,NA,sources/DOE_FY2025_Q4.pdf,2
+FY2025_Q4,1135,SC,Translational Research Capability,ORNL,95000000,94874000,Completed and Closed,2024,Yes,NA,Yes,sources/DOE_FY2025_Q4.pdf,2
+FY2025_Q4,691,SC,Linac Coherent Light Source-II,SLAC,1045000000,1133300000,Completed and Closed,2024,Yes,NA,No,sources/DOE_FY2025_Q4.pdf,2

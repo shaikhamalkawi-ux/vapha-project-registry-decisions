@@ -25,3 +25,8 @@ Sources: Global Integrated Power August 2026 and Global Solar Power Tracker Febr
 ## Research code and excluded material
 
 No blanket software or dataset license is assigned. The authors must select a code license separately; public visibility alone is not open-source licensing. The repository does not contain private storage links, signed acquisition URLs, credentials, correspondence, full clinical response payloads or GEM row-level extracts. Source-specific terms remain applicable. Archived browser test logs are labeled as archived evidence; they do not establish human usability or institutional effectiveness.
+
+
+## Additive R54 DOE module
+
+The `r54/` module adds ten unchanged official DOE/GAO source PDFs, source-to-table extraction, exact replay, dated evidence and targeted documentary follow-up. Its separate [source scope and reproduction notices](r54/docs/SOURCE_SCOPE_AND_RIGHTS.md) govern that addition. Original government information is attributed; complete GAO report reproduction preserves its credits and embedded-material notice. The addition makes no change to the R51-SR1 reviewer files or the original interface's calculation inputs, and no broader code or data license is assigned. Scientific manuscript parentage is specified in [R54 citation scope](r54/CITATION.md).

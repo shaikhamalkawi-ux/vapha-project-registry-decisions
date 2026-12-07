@@ -1,0 +1,11 @@
+from_quarter,to_quarter,pars_id,old_label,new_label,old_state,new_state
+FY2024_Q4,FY2025_Q1,1119,Yes,Yes (F),+,?
+FY2024_Q4,FY2025_Q1,1120,Yes,Yes (F),+,?
+FY2025_Q1,FY2025_Q2,1119,Yes (F),Yes,?,+
+FY2025_Q1,FY2025_Q2,1120,Yes (F),Yes,?,+
+FY2025_Q1,FY2025_Q2,1135,Yes (F),Yes,?,+
+FY2025_Q1,FY2025_Q2,1151,Yes (F),Yes,?,+
+FY2025_Q1,FY2025_Q2,1191,Yes (F),No-Scope (F),?,?
+FY2025_Q1,FY2025_Q2,1228,Yes (F),Yes,?,+
+FY2025_Q3,FY2025_Q4,1156,Yes (F),Yes,?,+
+FY2025_Q3,FY2025_Q4,1197,No,No-Scope,-,-

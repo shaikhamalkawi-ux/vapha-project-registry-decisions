@@ -1,0 +1,451 @@
+baseline_quarter,readout_quarter,evidence_mode,pars_id,observed_in_readout,admitted_source_quarter,source_label,state,retained_older_statement
+FY2024_Q4,FY2024_Q4,current_report,1047,True,FY2024_Q4,Yes,+,False
+FY2024_Q4,FY2024_Q4,current_report,1120,True,FY2024_Q4,Yes,+,False
+FY2024_Q4,FY2024_Q4,current_report,1178,True,FY2024_Q4,Yes,+,False
+FY2024_Q4,FY2024_Q4,current_report,1244,True,FY2024_Q4,Yes,+,False
+FY2024_Q4,FY2024_Q4,current_report,1019,True,FY2024_Q4,Yes,+,False
+FY2024_Q4,FY2024_Q4,current_report,1072,True,FY2024_Q4,Yes,+,False
+FY2024_Q4,FY2024_Q4,current_report,1081,True,FY2024_Q4,Yes,+,False
+FY2024_Q4,FY2024_Q4,current_report,1084,True,FY2024_Q4,Yes,+,False
+FY2024_Q4,FY2024_Q4,current_report,1119,True,FY2024_Q4,Yes,+,False
+FY2024_Q4,FY2024_Q4,current_report,1124,True,FY2024_Q4,Yes,+,False
+FY2024_Q4,FY2024_Q4,current_report,1151,True,FY2024_Q4,Yes (F),?,False
+FY2024_Q4,FY2024_Q4,current_report,691,True,FY2024_Q4,Yes,+,False
+FY2024_Q4,FY2024_Q4,current_report,1046,True,FY2024_Q4,Yes,+,False
+FY2024_Q4,FY2024_Q4,current_report,1051,True,FY2024_Q4,Yes,+,False
+FY2024_Q4,FY2024_Q4,current_report,1102,True,FY2024_Q4,Yes,+,False
+FY2024_Q4,FY2024_Q4,current_report,1134,True,FY2024_Q4,Yes,+,False
+FY2024_Q4,FY2024_Q4,current_report,1135,True,FY2024_Q4,Yes (F),?,False
+FY2024_Q4,FY2024_Q4,last_observed_archive,1047,True,FY2024_Q4,Yes,+,False
+FY2024_Q4,FY2024_Q4,last_observed_archive,1120,True,FY2024_Q4,Yes,+,False
+FY2024_Q4,FY2024_Q4,last_observed_archive,1178,True,FY2024_Q4,Yes,+,False
+FY2024_Q4,FY2024_Q4,last_observed_archive,1244,True,FY2024_Q4,Yes,+,False
+FY2024_Q4,FY2024_Q4,last_observed_archive,1019,True,FY2024_Q4,Yes,+,False
+FY2024_Q4,FY2024_Q4,last_observed_archive,1072,True,FY2024_Q4,Yes,+,False
+FY2024_Q4,FY2024_Q4,last_observed_archive,1081,True,FY2024_Q4,Yes,+,False
+FY2024_Q4,FY2024_Q4,last_observed_archive,1084,True,FY2024_Q4,Yes,+,False
+FY2024_Q4,FY2024_Q4,last_observed_archive,1119,True,FY2024_Q4,Yes,+,False
+FY2024_Q4,FY2024_Q4,last_observed_archive,1124,True,FY2024_Q4,Yes,+,False
+FY2024_Q4,FY2024_Q4,last_observed_archive,1151,True,FY2024_Q4,Yes (F),?,False
+FY2024_Q4,FY2024_Q4,last_observed_archive,691,True,FY2024_Q4,Yes,+,False
+FY2024_Q4,FY2024_Q4,last_observed_archive,1046,True,FY2024_Q4,Yes,+,False
+FY2024_Q4,FY2024_Q4,last_observed_archive,1051,True,FY2024_Q4,Yes,+,False
+FY2024_Q4,FY2024_Q4,last_observed_archive,1102,True,FY2024_Q4,Yes,+,False
+FY2024_Q4,FY2024_Q4,last_observed_archive,1134,True,FY2024_Q4,Yes,+,False
+FY2024_Q4,FY2024_Q4,last_observed_archive,1135,True,FY2024_Q4,Yes (F),?,False
+FY2024_Q4,FY2025_Q1,current_report,1047,False,,,?,False
+FY2024_Q4,FY2025_Q1,current_report,1120,True,FY2025_Q1,Yes (F),?,False
+FY2024_Q4,FY2025_Q1,current_report,1178,False,,,?,False
+FY2024_Q4,FY2025_Q1,current_report,1244,True,FY2025_Q1,Yes,+,False
+FY2024_Q4,FY2025_Q1,current_report,1019,False,,,?,False
+FY2024_Q4,FY2025_Q1,current_report,1072,False,,,?,False
+FY2024_Q4,FY2025_Q1,current_report,1081,False,,,?,False
+FY2024_Q4,FY2025_Q1,current_report,1084,False,,,?,False
+FY2024_Q4,FY2025_Q1,current_report,1119,True,FY2025_Q1,Yes (F),?,False
+FY2024_Q4,FY2025_Q1,current_report,1124,False,,,?,False
+FY2024_Q4,FY2025_Q1,current_report,1151,True,FY2025_Q1,Yes (F),?,False
+FY2024_Q4,FY2025_Q1,current_report,691,True,FY2025_Q1,Yes,+,False
+FY2024_Q4,FY2025_Q1,current_report,1046,True,FY2025_Q1,Yes,+,False
+FY2024_Q4,FY2025_Q1,current_report,1051,True,FY2025_Q1,Yes,+,False
+FY2024_Q4,FY2025_Q1,current_report,1102,False,,,?,False
+FY2024_Q4,FY2025_Q1,current_report,1134,True,FY2025_Q1,Yes,+,False
+FY2024_Q4,FY2025_Q1,current_report,1135,True,FY2025_Q1,Yes (F),?,False
+FY2024_Q4,FY2025_Q1,last_observed_archive,1047,False,FY2024_Q4,Yes,+,True
+FY2024_Q4,FY2025_Q1,last_observed_archive,1120,True,FY2025_Q1,Yes (F),?,False
+FY2024_Q4,FY2025_Q1,last_observed_archive,1178,False,FY2024_Q4,Yes,+,True
+FY2024_Q4,FY2025_Q1,last_observed_archive,1244,True,FY2025_Q1,Yes,+,False
+FY2024_Q4,FY2025_Q1,last_observed_archive,1019,False,FY2024_Q4,Yes,+,True
+FY2024_Q4,FY2025_Q1,last_observed_archive,1072,False,FY2024_Q4,Yes,+,True
+FY2024_Q4,FY2025_Q1,last_observed_archive,1081,False,FY2024_Q4,Yes,+,True
+FY2024_Q4,FY2025_Q1,last_observed_archive,1084,False,FY2024_Q4,Yes,+,True
+FY2024_Q4,FY2025_Q1,last_observed_archive,1119,True,FY2025_Q1,Yes (F),?,False
+FY2024_Q4,FY2025_Q1,last_observed_archive,1124,False,FY2024_Q4,Yes,+,True
+FY2024_Q4,FY2025_Q1,last_observed_archive,1151,True,FY2025_Q1,Yes (F),?,False
+FY2024_Q4,FY2025_Q1,last_observed_archive,691,True,FY2025_Q1,Yes,+,False
+FY2024_Q4,FY2025_Q1,last_observed_archive,1046,True,FY2025_Q1,Yes,+,False
+FY2024_Q4,FY2025_Q1,last_observed_archive,1051,True,FY2025_Q1,Yes,+,False
+FY2024_Q4,FY2025_Q1,last_observed_archive,1102,False,FY2024_Q4,Yes,+,True
+FY2024_Q4,FY2025_Q1,last_observed_archive,1134,True,FY2025_Q1,Yes,+,False
+FY2024_Q4,FY2025_Q1,last_observed_archive,1135,True,FY2025_Q1,Yes (F),?,False
+FY2024_Q4,FY2025_Q2,current_report,1047,False,,,?,False
+FY2024_Q4,FY2025_Q2,current_report,1120,True,FY2025_Q2,Yes,+,False
+FY2024_Q4,FY2025_Q2,current_report,1178,False,,,?,False
+FY2024_Q4,FY2025_Q2,current_report,1244,True,FY2025_Q2,Yes,+,False
+FY2024_Q4,FY2025_Q2,current_report,1019,False,,,?,False
+FY2024_Q4,FY2025_Q2,current_report,1072,False,,,?,False
+FY2024_Q4,FY2025_Q2,current_report,1081,False,,,?,False
+FY2024_Q4,FY2025_Q2,current_report,1084,False,,,?,False
+FY2024_Q4,FY2025_Q2,current_report,1119,True,FY2025_Q2,Yes,+,False
+FY2024_Q4,FY2025_Q2,current_report,1124,False,,,?,False
+FY2024_Q4,FY2025_Q2,current_report,1151,True,FY2025_Q2,Yes,+,False
+FY2024_Q4,FY2025_Q2,current_report,691,True,FY2025_Q2,Yes,+,False
+FY2024_Q4,FY2025_Q2,current_report,1046,True,FY2025_Q2,Yes,+,False
+FY2024_Q4,FY2025_Q2,current_report,1051,True,FY2025_Q2,Yes,+,False
+FY2024_Q4,FY2025_Q2,current_report,1102,False,,,?,False
+FY2024_Q4,FY2025_Q2,current_report,1134,True,FY2025_Q2,Yes,+,False
+FY2024_Q4,FY2025_Q2,current_report,1135,True,FY2025_Q2,Yes,+,False
+FY2024_Q4,FY2025_Q2,last_observed_archive,1047,False,FY2024_Q4,Yes,+,True
+FY2024_Q4,FY2025_Q2,last_observed_archive,1120,True,FY2025_Q2,Yes,+,False
+FY2024_Q4,FY2025_Q2,last_observed_archive,1178,False,FY2024_Q4,Yes,+,True
+FY2024_Q4,FY2025_Q2,last_observed_archive,1244,True,FY2025_Q2,Yes,+,False
+FY2024_Q4,FY2025_Q2,last_observed_archive,1019,False,FY2024_Q4,Yes,+,True
+FY2024_Q4,FY2025_Q2,last_observed_archive,1072,False,FY2024_Q4,Yes,+,True
+FY2024_Q4,FY2025_Q2,last_observed_archive,1081,False,FY2024_Q4,Yes,+,True
+FY2024_Q4,FY2025_Q2,last_observed_archive,1084,False,FY2024_Q4,Yes,+,True
+FY2024_Q4,FY2025_Q2,last_observed_archive,1119,True,FY2025_Q2,Yes,+,False
+FY2024_Q4,FY2025_Q2,last_observed_archive,1124,False,FY2024_Q4,Yes,+,True
+FY2024_Q4,FY2025_Q2,last_observed_archive,1151,True,FY2025_Q2,Yes,+,False
+FY2024_Q4,FY2025_Q2,last_observed_archive,691,True,FY2025_Q2,Yes,+,False
+FY2024_Q4,FY2025_Q2,last_observed_archive,1046,True,FY2025_Q2,Yes,+,False
+FY2024_Q4,FY2025_Q2,last_observed_archive,1051,True,FY2025_Q2,Yes,+,False
+FY2024_Q4,FY2025_Q2,last_observed_archive,1102,False,FY2024_Q4,Yes,+,True
+FY2024_Q4,FY2025_Q2,last_observed_archive,1134,True,FY2025_Q2,Yes,+,False
+FY2024_Q4,FY2025_Q2,last_observed_archive,1135,True,FY2025_Q2,Yes,+,False
+FY2024_Q4,FY2025_Q3,current_report,1047,False,,,?,False
+FY2024_Q4,FY2025_Q3,current_report,1120,True,FY2025_Q3,Yes,+,False
+FY2024_Q4,FY2025_Q3,current_report,1178,False,,,?,False
+FY2024_Q4,FY2025_Q3,current_report,1244,True,FY2025_Q3,Yes,+,False
+FY2024_Q4,FY2025_Q3,current_report,1019,False,,,?,False
+FY2024_Q4,FY2025_Q3,current_report,1072,False,,,?,False
+FY2024_Q4,FY2025_Q3,current_report,1081,False,,,?,False
+FY2024_Q4,FY2025_Q3,current_report,1084,False,,,?,False
+FY2024_Q4,FY2025_Q3,current_report,1119,True,FY2025_Q3,Yes,+,False
+FY2024_Q4,FY2025_Q3,current_report,1124,False,,,?,False
+FY2024_Q4,FY2025_Q3,current_report,1151,True,FY2025_Q3,Yes,+,False
+FY2024_Q4,FY2025_Q3,current_report,691,True,FY2025_Q3,Yes,+,False
+FY2024_Q4,FY2025_Q3,current_report,1046,True,FY2025_Q3,Yes,+,False
+FY2024_Q4,FY2025_Q3,current_report,1051,True,FY2025_Q3,Yes,+,False
+FY2024_Q4,FY2025_Q3,current_report,1102,False,,,?,False
+FY2024_Q4,FY2025_Q3,current_report,1134,True,FY2025_Q3,Yes,+,False
+FY2024_Q4,FY2025_Q3,current_report,1135,True,FY2025_Q3,Yes,+,False
+FY2024_Q4,FY2025_Q3,last_observed_archive,1047,False,FY2024_Q4,Yes,+,True
+FY2024_Q4,FY2025_Q3,last_observed_archive,1120,True,FY2025_Q3,Yes,+,False
+FY2024_Q4,FY2025_Q3,last_observed_archive,1178,False,FY2024_Q4,Yes,+,True
+FY2024_Q4,FY2025_Q3,last_observed_archive,1244,True,FY2025_Q3,Yes,+,False
+FY2024_Q4,FY2025_Q3,last_observed_archive,1019,False,FY2024_Q4,Yes,+,True
+FY2024_Q4,FY2025_Q3,last_observed_archive,1072,False,FY2024_Q4,Yes,+,True
+FY2024_Q4,FY2025_Q3,last_observed_archive,1081,False,FY2024_Q4,Yes,+,True
+FY2024_Q4,FY2025_Q3,last_observed_archive,1084,False,FY2024_Q4,Yes,+,True
+FY2024_Q4,FY2025_Q3,last_observed_archive,1119,True,FY2025_Q3,Yes,+,False
+FY2024_Q4,FY2025_Q3,last_observed_archive,1124,False,FY2024_Q4,Yes,+,True
+FY2024_Q4,FY2025_Q3,last_observed_archive,1151,True,FY2025_Q3,Yes,+,False
+FY2024_Q4,FY2025_Q3,last_observed_archive,691,True,FY2025_Q3,Yes,+,False
+FY2024_Q4,FY2025_Q3,last_observed_archive,1046,True,FY2025_Q3,Yes,+,False
+FY2024_Q4,FY2025_Q3,last_observed_archive,1051,True,FY2025_Q3,Yes,+,False
+FY2024_Q4,FY2025_Q3,last_observed_archive,1102,False,FY2024_Q4,Yes,+,True
+FY2024_Q4,FY2025_Q3,last_observed_archive,1134,True,FY2025_Q3,Yes,+,False
+FY2024_Q4,FY2025_Q3,last_observed_archive,1135,True,FY2025_Q3,Yes,+,False
+FY2024_Q4,FY2025_Q4,current_report,1047,False,,,?,False
+FY2024_Q4,FY2025_Q4,current_report,1120,True,FY2025_Q4,Yes,+,False
+FY2024_Q4,FY2025_Q4,current_report,1178,False,,,?,False
+FY2024_Q4,FY2025_Q4,current_report,1244,True,FY2025_Q4,Yes,+,False
+FY2024_Q4,FY2025_Q4,current_report,1019,False,,,?,False
+FY2024_Q4,FY2025_Q4,current_report,1072,False,,,?,False
+FY2024_Q4,FY2025_Q4,current_report,1081,False,,,?,False
+FY2024_Q4,FY2025_Q4,current_report,1084,False,,,?,False
+FY2024_Q4,FY2025_Q4,current_report,1119,True,FY2025_Q4,Yes,+,False
+FY2024_Q4,FY2025_Q4,current_report,1124,False,,,?,False
+FY2024_Q4,FY2025_Q4,current_report,1151,True,FY2025_Q4,Yes,+,False
+FY2024_Q4,FY2025_Q4,current_report,691,True,FY2025_Q4,Yes,+,False
+FY2024_Q4,FY2025_Q4,current_report,1046,True,FY2025_Q4,Yes,+,False
+FY2024_Q4,FY2025_Q4,current_report,1051,True,FY2025_Q4,Yes,+,False
+FY2024_Q4,FY2025_Q4,current_report,1102,False,,,?,False
+FY2024_Q4,FY2025_Q4,current_report,1134,True,FY2025_Q4,Yes,+,False
+FY2024_Q4,FY2025_Q4,current_report,1135,True,FY2025_Q4,Yes,+,False
+FY2024_Q4,FY2025_Q4,last_observed_archive,1047,False,FY2024_Q4,Yes,+,True
+FY2024_Q4,FY2025_Q4,last_observed_archive,1120,True,FY2025_Q4,Yes,+,False
+FY2024_Q4,FY2025_Q4,last_observed_archive,1178,False,FY2024_Q4,Yes,+,True
+FY2024_Q4,FY2025_Q4,last_observed_archive,1244,True,FY2025_Q4,Yes,+,False
+FY2024_Q4,FY2025_Q4,last_observed_archive,1019,False,FY2024_Q4,Yes,+,True
+FY2024_Q4,FY2025_Q4,last_observed_archive,1072,False,FY2024_Q4,Yes,+,True
+FY2024_Q4,FY2025_Q4,last_observed_archive,1081,False,FY2024_Q4,Yes,+,True
+FY2024_Q4,FY2025_Q4,last_observed_archive,1084,False,FY2024_Q4,Yes,+,True
+FY2024_Q4,FY2025_Q4,last_observed_archive,1119,True,FY2025_Q4,Yes,+,False
+FY2024_Q4,FY2025_Q4,last_observed_archive,1124,False,FY2024_Q4,Yes,+,True
+FY2024_Q4,FY2025_Q4,last_observed_archive,1151,True,FY2025_Q4,Yes,+,False
+FY2024_Q4,FY2025_Q4,last_observed_archive,691,True,FY2025_Q4,Yes,+,False
+FY2024_Q4,FY2025_Q4,last_observed_archive,1046,True,FY2025_Q4,Yes,+,False
+FY2024_Q4,FY2025_Q4,last_observed_archive,1051,True,FY2025_Q4,Yes,+,False
+FY2024_Q4,FY2025_Q4,last_observed_archive,1102,False,FY2024_Q4,Yes,+,True
+FY2024_Q4,FY2025_Q4,last_observed_archive,1134,True,FY2025_Q4,Yes,+,False
+FY2024_Q4,FY2025_Q4,last_observed_archive,1135,True,FY2025_Q4,Yes,+,False
+FY2025_Q1,FY2025_Q1,current_report,1191,True,FY2025_Q1,Yes (F),?,False
+FY2025_Q1,FY2025_Q1,current_report,1244,True,FY2025_Q1,Yes,+,False
+FY2025_Q1,FY2025_Q1,current_report,1120,True,FY2025_Q1,Yes (F),?,False
+FY2025_Q1,FY2025_Q1,current_report,1156,True,FY2025_Q1,Yes (F),?,False
+FY2025_Q1,FY2025_Q1,current_report,1197,True,FY2025_Q1,No,-,False
+FY2025_Q1,FY2025_Q1,current_report,1119,True,FY2025_Q1,Yes (F),?,False
+FY2025_Q1,FY2025_Q1,current_report,1228,True,FY2025_Q1,Yes (F),?,False
+FY2025_Q1,FY2025_Q1,current_report,1151,True,FY2025_Q1,Yes (F),?,False
+FY2025_Q1,FY2025_Q1,current_report,1134,True,FY2025_Q1,Yes,+,False
+FY2025_Q1,FY2025_Q1,current_report,1051,True,FY2025_Q1,Yes,+,False
+FY2025_Q1,FY2025_Q1,current_report,1046,True,FY2025_Q1,Yes,+,False
+FY2025_Q1,FY2025_Q1,current_report,691,True,FY2025_Q1,Yes,+,False
+FY2025_Q1,FY2025_Q1,current_report,1135,True,FY2025_Q1,Yes (F),?,False
+FY2025_Q1,FY2025_Q1,last_observed_archive,1191,True,FY2025_Q1,Yes (F),?,False
+FY2025_Q1,FY2025_Q1,last_observed_archive,1244,True,FY2025_Q1,Yes,+,False
+FY2025_Q1,FY2025_Q1,last_observed_archive,1120,True,FY2025_Q1,Yes (F),?,False
+FY2025_Q1,FY2025_Q1,last_observed_archive,1156,True,FY2025_Q1,Yes (F),?,False
+FY2025_Q1,FY2025_Q1,last_observed_archive,1197,True,FY2025_Q1,No,-,False
+FY2025_Q1,FY2025_Q1,last_observed_archive,1119,True,FY2025_Q1,Yes (F),?,False
+FY2025_Q1,FY2025_Q1,last_observed_archive,1228,True,FY2025_Q1,Yes (F),?,False
+FY2025_Q1,FY2025_Q1,last_observed_archive,1151,True,FY2025_Q1,Yes (F),?,False
+FY2025_Q1,FY2025_Q1,last_observed_archive,1134,True,FY2025_Q1,Yes,+,False
+FY2025_Q1,FY2025_Q1,last_observed_archive,1051,True,FY2025_Q1,Yes,+,False
+FY2025_Q1,FY2025_Q1,last_observed_archive,1046,True,FY2025_Q1,Yes,+,False
+FY2025_Q1,FY2025_Q1,last_observed_archive,691,True,FY2025_Q1,Yes,+,False
+FY2025_Q1,FY2025_Q1,last_observed_archive,1135,True,FY2025_Q1,Yes (F),?,False
+FY2025_Q1,FY2025_Q2,current_report,1191,True,FY2025_Q2,No-Scope (F),?,False
+FY2025_Q1,FY2025_Q2,current_report,1244,True,FY2025_Q2,Yes,+,False
+FY2025_Q1,FY2025_Q2,current_report,1120,True,FY2025_Q2,Yes,+,False
+FY2025_Q1,FY2025_Q2,current_report,1156,True,FY2025_Q2,Yes (F),?,False
+FY2025_Q1,FY2025_Q2,current_report,1197,True,FY2025_Q2,No,-,False
+FY2025_Q1,FY2025_Q2,current_report,1119,True,FY2025_Q2,Yes,+,False
+FY2025_Q1,FY2025_Q2,current_report,1228,True,FY2025_Q2,Yes,+,False
+FY2025_Q1,FY2025_Q2,current_report,1151,True,FY2025_Q2,Yes,+,False
+FY2025_Q1,FY2025_Q2,current_report,1134,True,FY2025_Q2,Yes,+,False
+FY2025_Q1,FY2025_Q2,current_report,1051,True,FY2025_Q2,Yes,+,False
+FY2025_Q1,FY2025_Q2,current_report,1046,True,FY2025_Q2,Yes,+,False
+FY2025_Q1,FY2025_Q2,current_report,691,True,FY2025_Q2,Yes,+,False
+FY2025_Q1,FY2025_Q2,current_report,1135,True,FY2025_Q2,Yes,+,False
+FY2025_Q1,FY2025_Q2,last_observed_archive,1191,True,FY2025_Q2,No-Scope (F),?,False
+FY2025_Q1,FY2025_Q2,last_observed_archive,1244,True,FY2025_Q2,Yes,+,False
+FY2025_Q1,FY2025_Q2,last_observed_archive,1120,True,FY2025_Q2,Yes,+,False
+FY2025_Q1,FY2025_Q2,last_observed_archive,1156,True,FY2025_Q2,Yes (F),?,False
+FY2025_Q1,FY2025_Q2,last_observed_archive,1197,True,FY2025_Q2,No,-,False
+FY2025_Q1,FY2025_Q2,last_observed_archive,1119,True,FY2025_Q2,Yes,+,False
+FY2025_Q1,FY2025_Q2,last_observed_archive,1228,True,FY2025_Q2,Yes,+,False
+FY2025_Q1,FY2025_Q2,last_observed_archive,1151,True,FY2025_Q2,Yes,+,False
+FY2025_Q1,FY2025_Q2,last_observed_archive,1134,True,FY2025_Q2,Yes,+,False
+FY2025_Q1,FY2025_Q2,last_observed_archive,1051,True,FY2025_Q2,Yes,+,False
+FY2025_Q1,FY2025_Q2,last_observed_archive,1046,True,FY2025_Q2,Yes,+,False
+FY2025_Q1,FY2025_Q2,last_observed_archive,691,True,FY2025_Q2,Yes,+,False
+FY2025_Q1,FY2025_Q2,last_observed_archive,1135,True,FY2025_Q2,Yes,+,False
+FY2025_Q1,FY2025_Q3,current_report,1191,False,,,?,False
+FY2025_Q1,FY2025_Q3,current_report,1244,True,FY2025_Q3,Yes,+,False
+FY2025_Q1,FY2025_Q3,current_report,1120,True,FY2025_Q3,Yes,+,False
+FY2025_Q1,FY2025_Q3,current_report,1156,True,FY2025_Q3,Yes (F),?,False
+FY2025_Q1,FY2025_Q3,current_report,1197,True,FY2025_Q3,No,-,False
+FY2025_Q1,FY2025_Q3,current_report,1119,True,FY2025_Q3,Yes,+,False
+FY2025_Q1,FY2025_Q3,current_report,1228,True,FY2025_Q3,Yes,+,False
+FY2025_Q1,FY2025_Q3,current_report,1151,True,FY2025_Q3,Yes,+,False
+FY2025_Q1,FY2025_Q3,current_report,1134,True,FY2025_Q3,Yes,+,False
+FY2025_Q1,FY2025_Q3,current_report,1051,True,FY2025_Q3,Yes,+,False
+FY2025_Q1,FY2025_Q3,current_report,1046,True,FY2025_Q3,Yes,+,False
+FY2025_Q1,FY2025_Q3,current_report,691,True,FY2025_Q3,Yes,+,False
+FY2025_Q1,FY2025_Q3,current_report,1135,True,FY2025_Q3,Yes,+,False
+FY2025_Q1,FY2025_Q3,last_observed_archive,1191,False,FY2025_Q2,No-Scope (F),?,True
+FY2025_Q1,FY2025_Q3,last_observed_archive,1244,True,FY2025_Q3,Yes,+,False
+FY2025_Q1,FY2025_Q3,last_observed_archive,1120,True,FY2025_Q3,Yes,+,False
+FY2025_Q1,FY2025_Q3,last_observed_archive,1156,True,FY2025_Q3,Yes (F),?,False
+FY2025_Q1,FY2025_Q3,last_observed_archive,1197,True,FY2025_Q3,No,-,False
+FY2025_Q1,FY2025_Q3,last_observed_archive,1119,True,FY2025_Q3,Yes,+,False
+FY2025_Q1,FY2025_Q3,last_observed_archive,1228,True,FY2025_Q3,Yes,+,False
+FY2025_Q1,FY2025_Q3,last_observed_archive,1151,True,FY2025_Q3,Yes,+,False
+FY2025_Q1,FY2025_Q3,last_observed_archive,1134,True,FY2025_Q3,Yes,+,False
+FY2025_Q1,FY2025_Q3,last_observed_archive,1051,True,FY2025_Q3,Yes,+,False
+FY2025_Q1,FY2025_Q3,last_observed_archive,1046,True,FY2025_Q3,Yes,+,False
+FY2025_Q1,FY2025_Q3,last_observed_archive,691,True,FY2025_Q3,Yes,+,False
+FY2025_Q1,FY2025_Q3,last_observed_archive,1135,True,FY2025_Q3,Yes,+,False
+FY2025_Q1,FY2025_Q4,current_report,1191,False,,,?,False
+FY2025_Q1,FY2025_Q4,current_report,1244,True,FY2025_Q4,Yes,+,False
+FY2025_Q1,FY2025_Q4,current_report,1120,True,FY2025_Q4,Yes,+,False
+FY2025_Q1,FY2025_Q4,current_report,1156,True,FY2025_Q4,Yes,+,False
+FY2025_Q1,FY2025_Q4,current_report,1197,True,FY2025_Q4,No-Scope,-,False
+FY2025_Q1,FY2025_Q4,current_report,1119,True,FY2025_Q4,Yes,+,False
+FY2025_Q1,FY2025_Q4,current_report,1228,True,FY2025_Q4,Yes,+,False
+FY2025_Q1,FY2025_Q4,current_report,1151,True,FY2025_Q4,Yes,+,False
+FY2025_Q1,FY2025_Q4,current_report,1134,True,FY2025_Q4,Yes,+,False
+FY2025_Q1,FY2025_Q4,current_report,1051,True,FY2025_Q4,Yes,+,False
+FY2025_Q1,FY2025_Q4,current_report,1046,True,FY2025_Q4,Yes,+,False
+FY2025_Q1,FY2025_Q4,current_report,691,True,FY2025_Q4,Yes,+,False
+FY2025_Q1,FY2025_Q4,current_report,1135,True,FY2025_Q4,Yes,+,False
+FY2025_Q1,FY2025_Q4,last_observed_archive,1191,False,FY2025_Q2,No-Scope (F),?,True
+FY2025_Q1,FY2025_Q4,last_observed_archive,1244,True,FY2025_Q4,Yes,+,False
+FY2025_Q1,FY2025_Q4,last_observed_archive,1120,True,FY2025_Q4,Yes,+,False
+FY2025_Q1,FY2025_Q4,last_observed_archive,1156,True,FY2025_Q4,Yes,+,False
+FY2025_Q1,FY2025_Q4,last_observed_archive,1197,True,FY2025_Q4,No-Scope,-,False
+FY2025_Q1,FY2025_Q4,last_observed_archive,1119,True,FY2025_Q4,Yes,+,False
+FY2025_Q1,FY2025_Q4,last_observed_archive,1228,True,FY2025_Q4,Yes,+,False
+FY2025_Q1,FY2025_Q4,last_observed_archive,1151,True,FY2025_Q4,Yes,+,False
+FY2025_Q1,FY2025_Q4,last_observed_archive,1134,True,FY2025_Q4,Yes,+,False
+FY2025_Q1,FY2025_Q4,last_observed_archive,1051,True,FY2025_Q4,Yes,+,False
+FY2025_Q1,FY2025_Q4,last_observed_archive,1046,True,FY2025_Q4,Yes,+,False
+FY2025_Q1,FY2025_Q4,last_observed_archive,691,True,FY2025_Q4,Yes,+,False
+FY2025_Q1,FY2025_Q4,last_observed_archive,1135,True,FY2025_Q4,Yes,+,False
+FY2025_Q2,FY2025_Q2,current_report,1191,True,FY2025_Q2,No-Scope (F),?,False
+FY2025_Q2,FY2025_Q2,current_report,1197,True,FY2025_Q2,No,-,False
+FY2025_Q2,FY2025_Q2,current_report,1024,True,FY2025_Q2,No-Cost,-,False
+FY2025_Q2,FY2025_Q2,current_report,1244,True,FY2025_Q2,Yes,+,False
+FY2025_Q2,FY2025_Q2,current_report,1120,True,FY2025_Q2,Yes,+,False
+FY2025_Q2,FY2025_Q2,current_report,1156,True,FY2025_Q2,Yes (F),?,False
+FY2025_Q2,FY2025_Q2,current_report,1119,True,FY2025_Q2,Yes,+,False
+FY2025_Q2,FY2025_Q2,current_report,1228,True,FY2025_Q2,Yes,+,False
+FY2025_Q2,FY2025_Q2,current_report,1151,True,FY2025_Q2,Yes,+,False
+FY2025_Q2,FY2025_Q2,current_report,1134,True,FY2025_Q2,Yes,+,False
+FY2025_Q2,FY2025_Q2,current_report,1051,True,FY2025_Q2,Yes,+,False
+FY2025_Q2,FY2025_Q2,current_report,1046,True,FY2025_Q2,Yes,+,False
+FY2025_Q2,FY2025_Q2,current_report,691,True,FY2025_Q2,Yes,+,False
+FY2025_Q2,FY2025_Q2,current_report,1135,True,FY2025_Q2,Yes,+,False
+FY2025_Q2,FY2025_Q2,last_observed_archive,1191,True,FY2025_Q2,No-Scope (F),?,False
+FY2025_Q2,FY2025_Q2,last_observed_archive,1197,True,FY2025_Q2,No,-,False
+FY2025_Q2,FY2025_Q2,last_observed_archive,1024,True,FY2025_Q2,No-Cost,-,False
+FY2025_Q2,FY2025_Q2,last_observed_archive,1244,True,FY2025_Q2,Yes,+,False
+FY2025_Q2,FY2025_Q2,last_observed_archive,1120,True,FY2025_Q2,Yes,+,False
+FY2025_Q2,FY2025_Q2,last_observed_archive,1156,True,FY2025_Q2,Yes (F),?,False
+FY2025_Q2,FY2025_Q2,last_observed_archive,1119,True,FY2025_Q2,Yes,+,False
+FY2025_Q2,FY2025_Q2,last_observed_archive,1228,True,FY2025_Q2,Yes,+,False
+FY2025_Q2,FY2025_Q2,last_observed_archive,1151,True,FY2025_Q2,Yes,+,False
+FY2025_Q2,FY2025_Q2,last_observed_archive,1134,True,FY2025_Q2,Yes,+,False
+FY2025_Q2,FY2025_Q2,last_observed_archive,1051,True,FY2025_Q2,Yes,+,False
+FY2025_Q2,FY2025_Q2,last_observed_archive,1046,True,FY2025_Q2,Yes,+,False
+FY2025_Q2,FY2025_Q2,last_observed_archive,691,True,FY2025_Q2,Yes,+,False
+FY2025_Q2,FY2025_Q2,last_observed_archive,1135,True,FY2025_Q2,Yes,+,False
+FY2025_Q2,FY2025_Q3,current_report,1191,False,,,?,False
+FY2025_Q2,FY2025_Q3,current_report,1197,True,FY2025_Q3,No,-,False
+FY2025_Q2,FY2025_Q3,current_report,1024,True,FY2025_Q3,No-Cost,-,False
+FY2025_Q2,FY2025_Q3,current_report,1244,True,FY2025_Q3,Yes,+,False
+FY2025_Q2,FY2025_Q3,current_report,1120,True,FY2025_Q3,Yes,+,False
+FY2025_Q2,FY2025_Q3,current_report,1156,True,FY2025_Q3,Yes (F),?,False
+FY2025_Q2,FY2025_Q3,current_report,1119,True,FY2025_Q3,Yes,+,False
+FY2025_Q2,FY2025_Q3,current_report,1228,True,FY2025_Q3,Yes,+,False
+FY2025_Q2,FY2025_Q3,current_report,1151,True,FY2025_Q3,Yes,+,False
+FY2025_Q2,FY2025_Q3,current_report,1134,True,FY2025_Q3,Yes,+,False
+FY2025_Q2,FY2025_Q3,current_report,1051,True,FY2025_Q3,Yes,+,False
+FY2025_Q2,FY2025_Q3,current_report,1046,True,FY2025_Q3,Yes,+,False
+FY2025_Q2,FY2025_Q3,current_report,691,True,FY2025_Q3,Yes,+,False
+FY2025_Q2,FY2025_Q3,current_report,1135,True,FY2025_Q3,Yes,+,False
+FY2025_Q2,FY2025_Q3,last_observed_archive,1191,False,FY2025_Q2,No-Scope (F),?,True
+FY2025_Q2,FY2025_Q3,last_observed_archive,1197,True,FY2025_Q3,No,-,False
+FY2025_Q2,FY2025_Q3,last_observed_archive,1024,True,FY2025_Q3,No-Cost,-,False
+FY2025_Q2,FY2025_Q3,last_observed_archive,1244,True,FY2025_Q3,Yes,+,False
+FY2025_Q2,FY2025_Q3,last_observed_archive,1120,True,FY2025_Q3,Yes,+,False
+FY2025_Q2,FY2025_Q3,last_observed_archive,1156,True,FY2025_Q3,Yes (F),?,False
+FY2025_Q2,FY2025_Q3,last_observed_archive,1119,True,FY2025_Q3,Yes,+,False
+FY2025_Q2,FY2025_Q3,last_observed_archive,1228,True,FY2025_Q3,Yes,+,False
+FY2025_Q2,FY2025_Q3,last_observed_archive,1151,True,FY2025_Q3,Yes,+,False
+FY2025_Q2,FY2025_Q3,last_observed_archive,1134,True,FY2025_Q3,Yes,+,False
+FY2025_Q2,FY2025_Q3,last_observed_archive,1051,True,FY2025_Q3,Yes,+,False
+FY2025_Q2,FY2025_Q3,last_observed_archive,1046,True,FY2025_Q3,Yes,+,False
+FY2025_Q2,FY2025_Q3,last_observed_archive,691,True,FY2025_Q3,Yes,+,False
+FY2025_Q2,FY2025_Q3,last_observed_archive,1135,True,FY2025_Q3,Yes,+,False
+FY2025_Q2,FY2025_Q4,current_report,1191,False,,,?,False
+FY2025_Q2,FY2025_Q4,current_report,1197,True,FY2025_Q4,No-Scope,-,False
+FY2025_Q2,FY2025_Q4,current_report,1024,True,FY2025_Q4,No-Cost,-,False
+FY2025_Q2,FY2025_Q4,current_report,1244,True,FY2025_Q4,Yes,+,False
+FY2025_Q2,FY2025_Q4,current_report,1120,True,FY2025_Q4,Yes,+,False
+FY2025_Q2,FY2025_Q4,current_report,1156,True,FY2025_Q4,Yes,+,False
+FY2025_Q2,FY2025_Q4,current_report,1119,True,FY2025_Q4,Yes,+,False
+FY2025_Q2,FY2025_Q4,current_report,1228,True,FY2025_Q4,Yes,+,False
+FY2025_Q2,FY2025_Q4,current_report,1151,True,FY2025_Q4,Yes,+,False
+FY2025_Q2,FY2025_Q4,current_report,1134,True,FY2025_Q4,Yes,+,False
+FY2025_Q2,FY2025_Q4,current_report,1051,True,FY2025_Q4,Yes,+,False
+FY2025_Q2,FY2025_Q4,current_report,1046,True,FY2025_Q4,Yes,+,False
+FY2025_Q2,FY2025_Q4,current_report,691,True,FY2025_Q4,Yes,+,False
+FY2025_Q2,FY2025_Q4,current_report,1135,True,FY2025_Q4,Yes,+,False
+FY2025_Q2,FY2025_Q4,last_observed_archive,1191,False,FY2025_Q2,No-Scope (F),?,True
+FY2025_Q2,FY2025_Q4,last_observed_archive,1197,True,FY2025_Q4,No-Scope,-,False
+FY2025_Q2,FY2025_Q4,last_observed_archive,1024,True,FY2025_Q4,No-Cost,-,False
+FY2025_Q2,FY2025_Q4,last_observed_archive,1244,True,FY2025_Q4,Yes,+,False
+FY2025_Q2,FY2025_Q4,last_observed_archive,1120,True,FY2025_Q4,Yes,+,False
+FY2025_Q2,FY2025_Q4,last_observed_archive,1156,True,FY2025_Q4,Yes,+,False
+FY2025_Q2,FY2025_Q4,last_observed_archive,1119,True,FY2025_Q4,Yes,+,False
+FY2025_Q2,FY2025_Q4,last_observed_archive,1228,True,FY2025_Q4,Yes,+,False
+FY2025_Q2,FY2025_Q4,last_observed_archive,1151,True,FY2025_Q4,Yes,+,False
+FY2025_Q2,FY2025_Q4,last_observed_archive,1134,True,FY2025_Q4,Yes,+,False
+FY2025_Q2,FY2025_Q4,last_observed_archive,1051,True,FY2025_Q4,Yes,+,False
+FY2025_Q2,FY2025_Q4,last_observed_archive,1046,True,FY2025_Q4,Yes,+,False
+FY2025_Q2,FY2025_Q4,last_observed_archive,691,True,FY2025_Q4,Yes,+,False
+FY2025_Q2,FY2025_Q4,last_observed_archive,1135,True,FY2025_Q4,Yes,+,False
+FY2025_Q3,FY2025_Q3,current_report,1197,True,FY2025_Q3,No,-,False
+FY2025_Q3,FY2025_Q3,current_report,1024,True,FY2025_Q3,No-Cost,-,False
+FY2025_Q3,FY2025_Q3,current_report,1244,True,FY2025_Q3,Yes,+,False
+FY2025_Q3,FY2025_Q3,current_report,1245,True,FY2025_Q3,Yes,+,False
+FY2025_Q3,FY2025_Q3,current_report,1120,True,FY2025_Q3,Yes,+,False
+FY2025_Q3,FY2025_Q3,current_report,1156,True,FY2025_Q3,Yes (F),?,False
+FY2025_Q3,FY2025_Q3,current_report,1119,True,FY2025_Q3,Yes,+,False
+FY2025_Q3,FY2025_Q3,current_report,1228,True,FY2025_Q3,Yes,+,False
+FY2025_Q3,FY2025_Q3,current_report,1151,True,FY2025_Q3,Yes,+,False
+FY2025_Q3,FY2025_Q3,current_report,1134,True,FY2025_Q3,Yes,+,False
+FY2025_Q3,FY2025_Q3,current_report,1051,True,FY2025_Q3,Yes,+,False
+FY2025_Q3,FY2025_Q3,current_report,1046,True,FY2025_Q3,Yes,+,False
+FY2025_Q3,FY2025_Q3,current_report,691,True,FY2025_Q3,Yes,+,False
+FY2025_Q3,FY2025_Q3,current_report,1135,True,FY2025_Q3,Yes,+,False
+FY2025_Q3,FY2025_Q3,last_observed_archive,1197,True,FY2025_Q3,No,-,False
+FY2025_Q3,FY2025_Q3,last_observed_archive,1024,True,FY2025_Q3,No-Cost,-,False
+FY2025_Q3,FY2025_Q3,last_observed_archive,1244,True,FY2025_Q3,Yes,+,False
+FY2025_Q3,FY2025_Q3,last_observed_archive,1245,True,FY2025_Q3,Yes,+,False
+FY2025_Q3,FY2025_Q3,last_observed_archive,1120,True,FY2025_Q3,Yes,+,False
+FY2025_Q3,FY2025_Q3,last_observed_archive,1156,True,FY2025_Q3,Yes (F),?,False
+FY2025_Q3,FY2025_Q3,last_observed_archive,1119,True,FY2025_Q3,Yes,+,False
+FY2025_Q3,FY2025_Q3,last_observed_archive,1228,True,FY2025_Q3,Yes,+,False
+FY2025_Q3,FY2025_Q3,last_observed_archive,1151,True,FY2025_Q3,Yes,+,False
+FY2025_Q3,FY2025_Q3,last_observed_archive,1134,True,FY2025_Q3,Yes,+,False
+FY2025_Q3,FY2025_Q3,last_observed_archive,1051,True,FY2025_Q3,Yes,+,False
+FY2025_Q3,FY2025_Q3,last_observed_archive,1046,True,FY2025_Q3,Yes,+,False
+FY2025_Q3,FY2025_Q3,last_observed_archive,691,True,FY2025_Q3,Yes,+,False
+FY2025_Q3,FY2025_Q3,last_observed_archive,1135,True,FY2025_Q3,Yes,+,False
+FY2025_Q3,FY2025_Q4,current_report,1197,True,FY2025_Q4,No-Scope,-,False
+FY2025_Q3,FY2025_Q4,current_report,1024,True,FY2025_Q4,No-Cost,-,False
+FY2025_Q3,FY2025_Q4,current_report,1244,True,FY2025_Q4,Yes,+,False
+FY2025_Q3,FY2025_Q4,current_report,1245,True,FY2025_Q4,Yes,+,False
+FY2025_Q3,FY2025_Q4,current_report,1120,True,FY2025_Q4,Yes,+,False
+FY2025_Q3,FY2025_Q4,current_report,1156,True,FY2025_Q4,Yes,+,False
+FY2025_Q3,FY2025_Q4,current_report,1119,True,FY2025_Q4,Yes,+,False
+FY2025_Q3,FY2025_Q4,current_report,1228,True,FY2025_Q4,Yes,+,False
+FY2025_Q3,FY2025_Q4,current_report,1151,True,FY2025_Q4,Yes,+,False
+FY2025_Q3,FY2025_Q4,current_report,1134,True,FY2025_Q4,Yes,+,False
+FY2025_Q3,FY2025_Q4,current_report,1051,True,FY2025_Q4,Yes,+,False
+FY2025_Q3,FY2025_Q4,current_report,1046,True,FY2025_Q4,Yes,+,False
+FY2025_Q3,FY2025_Q4,current_report,691,True,FY2025_Q4,Yes,+,False
+FY2025_Q3,FY2025_Q4,current_report,1135,True,FY2025_Q4,Yes,+,False
+FY2025_Q3,FY2025_Q4,last_observed_archive,1197,True,FY2025_Q4,No-Scope,-,False
+FY2025_Q3,FY2025_Q4,last_observed_archive,1024,True,FY2025_Q4,No-Cost,-,False
+FY2025_Q3,FY2025_Q4,last_observed_archive,1244,True,FY2025_Q4,Yes,+,False
+FY2025_Q3,FY2025_Q4,last_observed_archive,1245,True,FY2025_Q4,Yes,+,False
+FY2025_Q3,FY2025_Q4,last_observed_archive,1120,True,FY2025_Q4,Yes,+,False
+FY2025_Q3,FY2025_Q4,last_observed_archive,1156,True,FY2025_Q4,Yes,+,False
+FY2025_Q3,FY2025_Q4,last_observed_archive,1119,True,FY2025_Q4,Yes,+,False
+FY2025_Q3,FY2025_Q4,last_observed_archive,1228,True,FY2025_Q4,Yes,+,False
+FY2025_Q3,FY2025_Q4,last_observed_archive,1151,True,FY2025_Q4,Yes,+,False
+FY2025_Q3,FY2025_Q4,last_observed_archive,1134,True,FY2025_Q4,Yes,+,False
+FY2025_Q3,FY2025_Q4,last_observed_archive,1051,True,FY2025_Q4,Yes,+,False
+FY2025_Q3,FY2025_Q4,last_observed_archive,1046,True,FY2025_Q4,Yes,+,False
+FY2025_Q3,FY2025_Q4,last_observed_archive,691,True,FY2025_Q4,Yes,+,False
+FY2025_Q3,FY2025_Q4,last_observed_archive,1135,True,FY2025_Q4,Yes,+,False
+FY2025_Q4,FY2025_Q4,current_report,1024,True,FY2025_Q4,No-Cost,-,False
+FY2025_Q4,FY2025_Q4,current_report,1197,True,FY2025_Q4,No-Scope,-,False
+FY2025_Q4,FY2025_Q4,current_report,1064,True,FY2025_Q4,Yes,+,False
+FY2025_Q4,FY2025_Q4,current_report,1244,True,FY2025_Q4,Yes,+,False
+FY2025_Q4,FY2025_Q4,current_report,1245,True,FY2025_Q4,Yes,+,False
+FY2025_Q4,FY2025_Q4,current_report,1120,True,FY2025_Q4,Yes,+,False
+FY2025_Q4,FY2025_Q4,current_report,1156,True,FY2025_Q4,Yes,+,False
+FY2025_Q4,FY2025_Q4,current_report,1038,True,FY2025_Q4,No-Cost,-,False
+FY2025_Q4,FY2025_Q4,current_report,1086,True,FY2025_Q4,No-Cost,-,False
+FY2025_Q4,FY2025_Q4,current_report,1119,True,FY2025_Q4,Yes,+,False
+FY2025_Q4,FY2025_Q4,current_report,1228,True,FY2025_Q4,Yes,+,False
+FY2025_Q4,FY2025_Q4,current_report,1151,True,FY2025_Q4,Yes,+,False
+FY2025_Q4,FY2025_Q4,current_report,1134,True,FY2025_Q4,Yes,+,False
+FY2025_Q4,FY2025_Q4,current_report,1051,True,FY2025_Q4,Yes,+,False
+FY2025_Q4,FY2025_Q4,current_report,1046,True,FY2025_Q4,Yes,+,False
+FY2025_Q4,FY2025_Q4,current_report,1140,True,FY2025_Q4,Yes,+,False
+FY2025_Q4,FY2025_Q4,current_report,1135,True,FY2025_Q4,Yes,+,False
+FY2025_Q4,FY2025_Q4,current_report,691,True,FY2025_Q4,Yes,+,False
+FY2025_Q4,FY2025_Q4,last_observed_archive,1024,True,FY2025_Q4,No-Cost,-,False
+FY2025_Q4,FY2025_Q4,last_observed_archive,1197,True,FY2025_Q4,No-Scope,-,False
+FY2025_Q4,FY2025_Q4,last_observed_archive,1064,True,FY2025_Q4,Yes,+,False
+FY2025_Q4,FY2025_Q4,last_observed_archive,1244,True,FY2025_Q4,Yes,+,False
+FY2025_Q4,FY2025_Q4,last_observed_archive,1245,True,FY2025_Q4,Yes,+,False
+FY2025_Q4,FY2025_Q4,last_observed_archive,1120,True,FY2025_Q4,Yes,+,False
+FY2025_Q4,FY2025_Q4,last_observed_archive,1156,True,FY2025_Q4,Yes,+,False
+FY2025_Q4,FY2025_Q4,last_observed_archive,1038,True,FY2025_Q4,No-Cost,-,False
+FY2025_Q4,FY2025_Q4,last_observed_archive,1086,True,FY2025_Q4,No-Cost,-,False
+FY2025_Q4,FY2025_Q4,last_observed_archive,1119,True,FY2025_Q4,Yes,+,False
+FY2025_Q4,FY2025_Q4,last_observed_archive,1228,True,FY2025_Q4,Yes,+,False
+FY2025_Q4,FY2025_Q4,last_observed_archive,1151,True,FY2025_Q4,Yes,+,False
+FY2025_Q4,FY2025_Q4,last_observed_archive,1134,True,FY2025_Q4,Yes,+,False
+FY2025_Q4,FY2025_Q4,last_observed_archive,1051,True,FY2025_Q4,Yes,+,False
+FY2025_Q4,FY2025_Q4,last_observed_archive,1046,True,FY2025_Q4,Yes,+,False
+FY2025_Q4,FY2025_Q4,last_observed_archive,1140,True,FY2025_Q4,Yes,+,False
+FY2025_Q4,FY2025_Q4,last_observed_archive,1135,True,FY2025_Q4,Yes,+,False
+FY2025_Q4,FY2025_Q4,last_observed_archive,691,True,FY2025_Q4,Yes,+,False
