@@ -1,0 +1,9 @@
+{
+  "path": "inputs/temporal_source_fields.json.gz",
+  "gzip_mtime": 0,
+  "compressed_bytes": 1830510,
+  "compressed_sha256": "3abbbfd0201a20b7d750cab7cf21cc134ea90046253ddb686efe3cf0069863eb",
+  "uncompressed_bytes": 26560859,
+  "uncompressed_sha256": "37af3442caa565a852400cb01db643d74634115ff3b80fc8b053b7e76f40f3f8",
+  "lossless_check": "PASS"
+}

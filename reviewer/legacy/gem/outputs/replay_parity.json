@@ -1,0 +1,49 @@
+{
+  "status": "PASS",
+  "raw_sources_checked": 2,
+  "raw_rows_reread": 286532,
+  "outputs_exact_archive_match": 8,
+  "files": [
+    {
+      "filename": "R13_constituent_vintage_clocks.csv",
+      "sha256": "574d6985386cab4ae66940f1e91db58533bd2c3cb0d933eee35dfdffee6980fb",
+      "exact_archive_match": true
+    },
+    {
+      "filename": "R13_rights_marker_counts.json",
+      "sha256": "5d997974242dd5592b708f026a3d2511be090edd0272875173628375e26ce9ba",
+      "exact_archive_match": true
+    },
+    {
+      "filename": "R13_solar_last_research_age.csv",
+      "sha256": "95beac6bac283b66da0c89812263dcb44e16bd78820aefc4139b46c7f5a545b8",
+      "exact_archive_match": true
+    },
+    {
+      "filename": "R13_solar_same_vintage_field_conformance.csv",
+      "sha256": "9b2c40779d8f395a68f42e11240fde5533662100892740fa139d1795a44c4c28",
+      "exact_archive_match": true
+    },
+    {
+      "filename": "R13_solar_same_vintage_match.json",
+      "sha256": "ce638a3c43cebf2b536fdc621c20b2fed97c8fc384b8927a2086d1b228fd271f",
+      "exact_archive_match": true
+    },
+    {
+      "filename": "R13_solar_scope_sensitivity.csv",
+      "sha256": "6675e33956bb93e37c604c991a8b1eb601bcf494363324a1736704806bec2572",
+      "exact_archive_match": true
+    },
+    {
+      "filename": "R13_start_year_coverage.csv",
+      "sha256": "18dcf99266921828643af56dcf7712b18ce6c9d92e5d908a9e6e42fbcf8969f2",
+      "exact_archive_match": true
+    },
+    {
+      "filename": "R13_verification.json",
+      "sha256": "20856e6b5e7063a6d0deeb1ccf2d08ea87b7977bfaba1fb44b504a1ec5027ada",
+      "exact_archive_match": true
+    }
+  ],
+  "scope": "Same-vintage conformance, constituent clocks, missing-year coverage and native scope sensitivities; no temporal solar pair admitted"
+}

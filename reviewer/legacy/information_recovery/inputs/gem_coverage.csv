@@ -1,0 +1,33 @@
+scope,group,constituent_release_month,prospective_phase_or_unit_rows,known_start_year,unknown_start_year,known_pct,known_with_start_year_le_2030,within_horizon_pct_of_known,within_horizon_lower_pct_all,within_horizon_upper_pct_all,interpretation
+technology_total,bioenergy,2025-09,459,133,326,28.97603486,132,99.2481203,28.75816993,99.78213508,single-snapshot field coverage; NOT revision or realized probability
+technology_status,bioenergy / announced,2025-09,122,17,105,13.93442623,17,100.0,13.93442623,100.0,single-snapshot field coverage; NOT revision or realized probability
+technology_status,bioenergy / construction,2025-09,176,67,109,38.06818182,66,98.50746269,37.5,99.43181818,single-snapshot field coverage; NOT revision or realized probability
+technology_status,bioenergy / pre-construction,2025-09,161,49,112,30.43478261,49,100.0,30.43478261,100.0,single-snapshot field coverage; NOT revision or realized probability
+technology_total,coal,2026-07,1322,564,758,42.66263238,535,94.85815603,40.46898638,97.80635401,single-snapshot field coverage; NOT revision or realized probability
+technology_status,coal / announced,2026-07,430,69,361,16.04651163,59,85.50724638,13.72093023,97.6744186,single-snapshot field coverage; NOT revision or realized probability
+technology_status,coal / construction,2026-07,474,322,152,67.93248945,318,98.75776398,67.08860759,99.15611814,single-snapshot field coverage; NOT revision or realized probability
+technology_status,coal / pre-construction,2026-07,418,173,245,41.38755981,158,91.32947977,37.79904306,96.41148325,single-snapshot field coverage; NOT revision or realized probability
+technology_total,geothermal,2026-03,255,130,125,50.98039216,119,91.53846154,46.66666667,95.68627451,single-snapshot field coverage; NOT revision or realized probability
+technology_status,geothermal / announced,2026-03,82,36,46,43.90243902,30,83.33333333,36.58536585,92.68292683,single-snapshot field coverage; NOT revision or realized probability
+technology_status,geothermal / construction,2026-03,53,35,18,66.03773585,35,100.0,66.03773585,100.0,single-snapshot field coverage; NOT revision or realized probability
+technology_status,geothermal / pre-construction,2026-03,120,59,61,49.16666667,54,91.52542373,45.0,95.83333333,single-snapshot field coverage; NOT revision or realized probability
+technology_total,hydropower,2026-03,1537,583,954,37.93103448,452,77.53001715,29.40793754,91.47690306,single-snapshot field coverage; NOT revision or realized probability
+technology_status,hydropower / announced,2026-03,536,109,427,20.3358209,72,66.05504587,13.43283582,93.09701493,single-snapshot field coverage; NOT revision or realized probability
+technology_status,hydropower / construction,2026-03,362,236,126,65.19337017,222,94.06779661,61.32596685,96.13259669,single-snapshot field coverage; NOT revision or realized probability
+technology_status,hydropower / pre-construction,2026-03,639,238,401,37.2456964,158,66.38655462,24.72613459,87.48043818,single-snapshot field coverage; NOT revision or realized probability
+technology_total,nuclear,2025-09,506,255,251,50.39525692,148,58.03921569,29.24901186,78.85375494,single-snapshot field coverage; NOT revision or realized probability
+technology_status,nuclear / announced,2025-09,290,103,187,35.51724138,50,48.54368932,17.24137931,81.72413793,single-snapshot field coverage; NOT revision or realized probability
+technology_status,nuclear / construction,2025-09,76,59,17,77.63157895,53,89.83050847,69.73684211,92.10526316,single-snapshot field coverage; NOT revision or realized probability
+technology_status,nuclear / pre-construction,2025-09,140,93,47,66.42857143,45,48.38709677,32.14285714,65.71428571,single-snapshot field coverage; NOT revision or realized probability
+technology_total,oil/gas,2026-01,2453,1499,954,61.10884631,1384,92.32821881,56.42070934,95.31186302,single-snapshot field coverage; NOT revision or realized probability
+technology_status,oil/gas / announced,2026-01,824,432,392,52.42718447,361,83.56481481,43.81067961,91.38349515,single-snapshot field coverage; NOT revision or realized probability
+technology_status,oil/gas / construction,2026-01,620,444,176,71.61290323,440,99.0990991,70.96774194,99.35483871,single-snapshot field coverage; NOT revision or realized probability
+technology_status,oil/gas / pre-construction,2026-01,1009,623,386,61.74430129,583,93.57945425,57.77998018,96.03567889,single-snapshot field coverage; NOT revision or realized probability
+technology_total,utility-scale solar,2026-02,18651,3292,15359,17.65052812,3102,94.22843256,16.63181599,98.98128787,single-snapshot field coverage; NOT revision or realized probability
+technology_status,utility-scale solar / announced,2026-02,3092,923,2169,29.85122898,758,82.12351029,24.5148771,94.66364812,single-snapshot field coverage; NOT revision or realized probability
+technology_status,utility-scale solar / construction,2026-02,2844,687,2157,24.15611814,684,99.56331878,24.05063291,99.89451477,single-snapshot field coverage; NOT revision or realized probability
+technology_status,utility-scale solar / pre-construction,2026-02,12715,1682,11033,13.22847031,1660,98.69203329,13.05544632,99.82697601,single-snapshot field coverage; NOT revision or realized probability
+technology_total,wind,2026-02,10507,2160,8347,20.55772342,1964,90.92592593,18.69230037,98.13457695,single-snapshot field coverage; NOT revision or realized probability
+technology_status,wind / announced,2026-02,2266,696,1570,30.71491615,643,92.38505747,28.37599294,97.66107679,single-snapshot field coverage; NOT revision or realized probability
+technology_status,wind / construction,2026-02,1615,341,1274,21.11455108,338,99.1202346,20.92879257,99.81424149,single-snapshot field coverage; NOT revision or realized probability
+technology_status,wind / pre-construction,2026-02,6626,1123,5503,16.94838515,983,87.5333927,14.83549653,97.88711138,single-snapshot field coverage; NOT revision or realized probability

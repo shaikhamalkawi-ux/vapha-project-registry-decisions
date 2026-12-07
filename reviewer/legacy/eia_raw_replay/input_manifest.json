@@ -1,0 +1,19 @@
+{
+  "source": "U.S. Energy Information Administration, EIA-860M",
+  "input_scope": "selected fields from the 22 exact archived baseline/ascertainment XLSX files required by the historical 78-cell replay; manifest retains 38 release entries",
+  "raw_workbooks_included": false,
+  "new_raw_replay_performed": false,
+  "original_raw_replay_result": "22 workbooks; 826332 source rows; 44862 comparisons; 0 differences",
+  "files": [
+    {
+      "path": "inputs/R9_eia_sources.csv",
+      "sha256": "550012fa8d0786f626438e89ab43113b001251b01727a402cc8e0ccaffb54dc6",
+      "bytes": 9109
+    },
+    {
+      "path": "inputs/frozen_readout.csv.gz",
+      "sha256": "90838e34082c1a951ed6843d4d845a89fc8c2d2daf225c7c92d2b7a9b1813a20",
+      "bytes": 440891
+    }
+  ]
+}

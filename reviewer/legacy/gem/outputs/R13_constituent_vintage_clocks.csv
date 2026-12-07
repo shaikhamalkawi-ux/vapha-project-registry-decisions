@@ -1,0 +1,9 @@
+technology,workbook_label_month,constituent_release_month,nominal_month_gap,rows,unique_valid_id_rows,duplicate_id_values,invalid_id_rows,prospective_unique_valid_id_rows,source,longitudinal_admission
+bioenergy,2026-08,2025-09,11,4536,4536,0,0,459,GIPT About rows 40–48,HOLD — one constituent vintage only
+coal,2026-08,2026-07,1,14674,14674,0,0,1322,GIPT About rows 40–48,HOLD — one constituent vintage only
+geothermal,2026-08,2026-03,5,835,835,0,0,255,GIPT About rows 40–48,HOLD — one constituent vintage only
+hydropower,2026-08,2026-03,5,7023,7023,0,0,1537,GIPT About rows 40–48,HOLD — one constituent vintage only
+nuclear,2026-08,2025-09,11,1749,1749,0,0,506,GIPT About rows 40–48,HOLD — one constituent vintage only
+oil/gas,2026-08,2026-01,7,14746,14746,0,0,2453,GIPT About rows 40–48,HOLD — one constituent vintage only
+utility-scale solar,2026-08,2026-02,6,103940,103940,0,0,18651,GIPT About rows 40–48,HOLD — one constituent vintage only
+wind,2026-08,2026-02,6,35089,35089,0,0,10507,GIPT About rows 40–48,HOLD — one constituent vintage only

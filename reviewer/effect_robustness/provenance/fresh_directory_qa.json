@@ -1,0 +1,130 @@
+{
+  "status": "PASS",
+  "scope": "Independent clean-directory arithmetic replay from admitted EIA labels; no raw workbook re-extraction.",
+  "gzip_input_hashes_checked": 7,
+  "byte_identical_result_files": 20,
+  "parity": [
+    {
+      "file": "exposure_summary.json",
+      "bytes": 1605,
+      "sha256": "9d4ec15a3784c3ff21f7fe198354b9c4aa3bc5df25ff3f3f17ee233c9d7b2bfb",
+      "byte_identical": true
+    },
+    {
+      "file": "four_readout_groups.csv",
+      "bytes": 100837,
+      "sha256": "b2d02136f41db6d7ec2f022e0dc6571bad7070e5dd02cba26f63560d799b7d5b",
+      "byte_identical": true
+    },
+    {
+      "file": "horizon_group_complements.csv",
+      "bytes": 25260,
+      "sha256": "2f786c3b622a1b605ec7a2faa13cb58c0bd0e9f15e31e51bc976d41e5f581bf2",
+      "byte_identical": true
+    },
+    {
+      "file": "identity_overlap_summary.csv",
+      "bytes": 378,
+      "sha256": "ba7d2e2aa02b06a6f70994f7178986e5d3bab77b105edcf4cc6a10c738ad05e9",
+      "byte_identical": true
+    },
+    {
+      "file": "identity_purged_paths.csv",
+      "bytes": 20638,
+      "sha256": "0a8661b04371d58f595fe91f8439231ef647722cb8df965d5ea80351aae0264d",
+      "byte_identical": true
+    },
+    {
+      "file": "identity_purged_summary.csv",
+      "bytes": 4613,
+      "sha256": "cf92d880347f6bd9a212a456c1bd3dc6f0ea5de42209538428a3259867f6bfdf",
+      "byte_identical": true
+    },
+    {
+      "file": "identity_purged_support.csv",
+      "bytes": 689,
+      "sha256": "b6d5b5309c08198b951af88212795f1657950af5f9d65a2831fad5bfbb445b85",
+      "byte_identical": true
+    },
+    {
+      "file": "label_transitions.csv",
+      "bytes": 95269,
+      "sha256": "8f2c12ab4310981ab217026aa3dbc543587e2564827fbd24f2ab53dd9004dc06",
+      "byte_identical": true
+    },
+    {
+      "file": "lost_domain_union.csv",
+      "bytes": 9505,
+      "sha256": "53f5915cc05ee4dff2f5f78453028faa75ad4d8d84b4f3ce5ac61320e400cb1e",
+      "byte_identical": true
+    },
+    {
+      "file": "magnitude_summary.csv",
+      "bytes": 6743,
+      "sha256": "7aec951d6aeab38f1a82b04ffb68b7816d05167628a52081b2a6766dd780f601",
+      "byte_identical": true
+    },
+    {
+      "file": "model_loss_magnitude.csv",
+      "bytes": 1256,
+      "sha256": "3c7fc4c6cf58dd5073e9c9aa86e8e10d2a10405cfda67624cc529aa6985ddeee",
+      "byte_identical": true
+    },
+    {
+      "file": "off_endpoint_excursions.csv",
+      "bytes": 981,
+      "sha256": "45b3135da8d76377ed4a762fc45e50278579800a2baeff31b0817660fe3ec032",
+      "byte_identical": true
+    },
+    {
+      "file": "path_magnitude.csv",
+      "bytes": 57779,
+      "sha256": "a69b0f5e78a5f36dd3dda2485c3fdb09160cdb36233b0bc9c99159c583c08e76",
+      "byte_identical": true
+    },
+    {
+      "file": "record_transition_reconciliation.csv",
+      "bytes": 1151,
+      "sha256": "b70bb0847956f6c6e15a5a3334b0da60910e086901cccaf95e7abc4b40f26246",
+      "byte_identical": true
+    },
+    {
+      "file": "stratified_summary.csv",
+      "bytes": 48123,
+      "sha256": "a0f6d854076f317392436cc4ca39614e3923a1bde252225093b515a4a71ea3ec",
+      "byte_identical": true
+    },
+    {
+      "file": "technology_paths.csv",
+      "bytes": 1744368,
+      "sha256": "04c14ac1e35b9e6c2682d3b0955a931c46d1358e2edad485d22e733f178f8d1c",
+      "byte_identical": true
+    },
+    {
+      "file": "technology_summary.csv",
+      "bytes": 146403,
+      "sha256": "0109184f220de30bfdfd4e427ac878c5b8d527f77b2ca6e01fef591cc94f8f99",
+      "byte_identical": true
+    },
+    {
+      "file": "technology_support.csv",
+      "bytes": 69693,
+      "sha256": "2bdc74d380f9fc27f69327309e1bcaa2f87ea0775da0edad5fbf153dc952e7a5",
+      "byte_identical": true
+    },
+    {
+      "file": "threshold_grid.csv",
+      "bytes": 11049,
+      "sha256": "84cfce69e56f9ce58788aa455170249a6d486900132dce31367825512898333c",
+      "byte_identical": true
+    },
+    {
+      "file": "threshold_intervals.csv",
+      "bytes": 33874,
+      "sha256": "a35f7a47ecf14b47179a57f238dccca3fec6ba240122bffa5c8bc9d2a03b9f5e",
+      "byte_identical": true
+    }
+  ],
+  "arithmetic_qa_sha256": "cb2a0f87f6792d7b36bd400205b71c8bbbdc35b0701fd543af0bb01eaff40bd2",
+  "compact_reference_qa_sha256": "41c5cc96a5e89597152f3e16554eae82c66f685f49187934d92a506616b0763a"
+}

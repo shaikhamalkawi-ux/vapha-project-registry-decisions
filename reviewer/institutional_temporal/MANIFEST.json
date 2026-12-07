@@ -1,0 +1,149 @@
+{
+  "module": "R51-EP3 institutional documentary review and EIA temporal transfer",
+  "created_date": "2026-12-07",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 9714,
+      "sha256": "bd2e6bdd45f66118c62df4700ffa636f485d2474fc35114c4ae25e7eec3b6d4b"
+    },
+    {
+      "path": "code/build_institutional_case.py",
+      "bytes": 9077,
+      "sha256": "1d935fc509814f2d4bffe0937f725aa2487f067261e92e7c94029c91d4ce728c"
+    },
+    {
+      "path": "code/run_temporal_transfer.py",
+      "bytes": 10263,
+      "sha256": "f81f50e0675816f9d6c826b76e77f43aaa199c7de05b58a768df848d6e69c015"
+    },
+    {
+      "path": "code/source_parser.py",
+      "bytes": 3611,
+      "sha256": "a59c98c68c54adf4580b3776c8a60f94b443dd467548f733065b57471cb0eb7a"
+    },
+    {
+      "path": "inputs/gao_2026_source_fields.csv",
+      "bytes": 7595,
+      "sha256": "bf3e0c430a4bcf429cda30bcf55cbd993025b4d9b4012c511b3f863198dce51d"
+    },
+    {
+      "path": "inputs/gao_parent_h6_labels.csv",
+      "bytes": 1589,
+      "sha256": "b4bfa7880a84fd61e6a4c14c218a1a0ec5d23a0ee0fafe39f7e0b96986ced749"
+    },
+    {
+      "path": "inputs/reference_panel_keys.csv",
+      "bytes": 28474,
+      "sha256": "4b4b09eb2427f0d4a5ea3b2776506029d1f013bf75b631ad212912d86098ad70"
+    },
+    {
+      "path": "inputs/temporal_source_fields.json.gz",
+      "bytes": 1830510,
+      "sha256": "3abbbfd0201a20b7d750cab7cf21cc134ea90046253ddb686efe3cf0069863eb",
+      "uncompressed_bytes": 26560859,
+      "uncompressed_sha256": "37af3442caa565a852400cb01db643d74634115ff3b80fc8b053b7e76f40f3f8",
+      "gzip_mtime": 0
+    },
+    {
+      "path": "outputs/institutional_document_requests.csv",
+      "bytes": 11026,
+      "sha256": "1ea791d4bfe75528a3bdc5ac3e2b41a50a0a09eb136c7da48ba7293917a3e8d5"
+    },
+    {
+      "path": "outputs/institutional_qa.json",
+      "bytes": 622,
+      "sha256": "d97c3c0a55e799579597ff4230cf6358762e1a3620681d4fd7c1178496241663"
+    },
+    {
+      "path": "outputs/institutional_review_cards.csv",
+      "bytes": 16384,
+      "sha256": "6551f895f907ea92d38317b338459dfada8d4ae4df5a84002a670d722a1a804d"
+    },
+    {
+      "path": "outputs/institutional_review_cards.json",
+      "bytes": 39748,
+      "sha256": "10d8203aedf0da91ef7e2c0c801f2535d96fe3c20036e88dcfa7031d8c39bf6d"
+    },
+    {
+      "path": "outputs/institutional_summary.csv",
+      "bytes": 1355,
+      "sha256": "8187fd3089786058d59641cc56c1bbafdba07a7f89258772e79b633ef1952716"
+    },
+    {
+      "path": "outputs/module_qa.json",
+      "bytes": 2638,
+      "sha256": "7f13488fb313faebe979b6fcb7a509ec0094eae3fa88c1113fcb8ab6d0e395ab"
+    },
+    {
+      "path": "outputs/temporal_bounds.csv",
+      "bytes": 817,
+      "sha256": "c7db837c1eacebd6c4d04f605493417a8dfccc3da76d68d84e8c34f307e1739d"
+    },
+    {
+      "path": "outputs/temporal_joint_contrasts.csv",
+      "bytes": 460,
+      "sha256": "a254ad356f79e85534c0ec9cda365225a4db008a75c4082e48056fc0120e73cb"
+    },
+    {
+      "path": "outputs/temporal_ledger.csv",
+      "bytes": 192775,
+      "sha256": "45f2636e7b2be2698be7946e7708b3bdc71e132f7a3d174f5ef420ebeaf88bf4"
+    },
+    {
+      "path": "outputs/temporal_qa.json",
+      "bytes": 1617,
+      "sha256": "350391738e990b33384c3844416744714600d4bc6ad938e75291c2e5e791c0f7"
+    },
+    {
+      "path": "outputs/temporal_source_manifest.json",
+      "bytes": 17329,
+      "sha256": "b4952efa55536497609084bad7cffa06920cb17d8c03a8cdaebda37dfae87b82"
+    },
+    {
+      "path": "outputs/temporal_summary.json",
+      "bytes": 2049,
+      "sha256": "71981a1301b4799fa6ebb209ae937909b8a2309c8590a737a8b70cdc9176ce84"
+    },
+    {
+      "path": "outputs/temporal_transitions.csv",
+      "bytes": 493,
+      "sha256": "917e39f834b0c3f4c2a018b3c0c167a4f5be67a43a11ff7b70b094724d57a9ea"
+    },
+    {
+      "path": "protocol/institutional_case_protocol.json",
+      "bytes": 3594,
+      "sha256": "12b238ab343c85ac5d68da9c25fc28f1435c9935323b117d655cd9a4f83b27fb"
+    },
+    {
+      "path": "protocol/temporal_transfer_protocol.json",
+      "bytes": 5034,
+      "sha256": "8cf1c22c82c0c1e386b71316e6698c5dc69a28689c9a69a86970085a93111f1b"
+    },
+    {
+      "path": "references/parser_provenance.json",
+      "bytes": 735,
+      "sha256": "cfbb1ab9578fcf6ec5571a9c774093a1e8a2721407880e83b63c5620569e1d9a"
+    },
+    {
+      "path": "references/source_fields_storage.json",
+      "bytes": 350,
+      "sha256": "a50833e49cd3e23393fedf955b09c15b6ca598006adf0376cf8ba5757fff7cc4"
+    },
+    {
+      "path": "references/source_register.json",
+      "bytes": 11011,
+      "sha256": "c75dac6ed40d9582e1f2e4607bfcb43594a8cbcc498ff57e6be39ea0047c9fd9"
+    },
+    {
+      "path": "references/source_register.md",
+      "bytes": 8690,
+      "sha256": "be103d997ce48657a503e8db146f7813d7fbd4af0c7d08cc2ac39701251d5270"
+    },
+    {
+      "path": "references/temporal_lineage.json",
+      "bytes": 5008,
+      "sha256": "8a4205b7f79fc40c451bd91f01311025c7c0ee2b4ee797598d91f18b053f3212"
+    }
+  ]
+}

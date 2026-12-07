@@ -1,0 +1,311 @@
+department,project_id,year,source_file,sheet,row,date_raw,cost_raw,date,cost
+MOD,MOD_0135_2122-Q1,2022,MOD_Government_Major_Projects_Portfolio_Data_March_2022.xls.xlsx,xl/worksheets/sheet1.xml,2,2026-12-31,£278,2026-12-31,278
+MOD,MOD_0001_1112-Q1,2022,MOD_Government_Major_Projects_Portfolio_Data_March_2022.xls.xlsx,xl/worksheets/sheet1.xml,3,2024-03-31,"£3,802",2024-03-31,3802
+MOD,MOD_0119_1920-Q2,2022,MOD_Government_Major_Projects_Portfolio_Data_March_2022.xls.xlsx,xl/worksheets/sheet1.xml,4,2024-09-30,Exempt under Section 43 of the Freedom of Information Act 2000 (Commercial Interests) - Commercial interests.,2024-09-30,
+MOD,MOD_0104_1617-Q1,2022,MOD_Government_Major_Projects_Portfolio_Data_March_2022.xls.xlsx,xl/worksheets/sheet1.xml,5,2026-06-01,"£1,372",2026-06-01,1372
+MOD,MOD_0091_1415-Q3,2022,MOD_Government_Major_Projects_Portfolio_Data_March_2022.xls.xlsx,xl/worksheets/sheet1.xml,6,2025-04-30,Exempt under Section 43 of the Freedom of Information Act 2000 (Commercial Interests),2025-04-30,
+MOD,MOD_0076_1213-Q1,2022,MOD_Government_Major_Projects_Portfolio_Data_March_2022.xls.xlsx,xl/worksheets/sheet1.xml,7,Exempt under Section 24 of the Freedom of Information Act 2000 (National security),"£10,833",,10833
+MOD,MOD_0131_2122-Q1,2022,MOD_Government_Major_Projects_Portfolio_Data_March_2022.xls.xlsx,xl/worksheets/sheet1.xml,8,Exempt under Section  24 and 26 of the Freedom of Information Act 2000 (National Security and Defence),Exempt under Section 24 of the Freedom of Information Act 2000 (National security),,
+MOD,MOD_0141_2122-Q1,2022,MOD_Government_Major_Projects_Portfolio_Data_March_2022.xls.xlsx,xl/worksheets/sheet1.xml,9,2029-04-30,Exempt under Section 43 of the Freedom of Information Act 2000 (Commercial Interests),2029-04-30,
+MOD,MOD_0009_2122-Q2,2022,MOD_Government_Major_Projects_Portfolio_Data_March_2022.xls.xlsx,xl/worksheets/sheet1.xml,10,2030-12-31,"£1,519",2030-12-31,1519
+MOD,MOD_0118_1718-Q3,2022,MOD_Government_Major_Projects_Portfolio_Data_March_2022.xls.xlsx,xl/worksheets/sheet1.xml,11,2032-04-01,"£1,585",2032-04-01,1585
+MOD,MOD_0121_2021-Q4,2022,MOD_Government_Major_Projects_Portfolio_Data_March_2022.xls.xlsx,xl/worksheets/sheet1.xml,12,2032-01-01,£655,2032-01-01,655
+MOD,MOD_0078_1213-Q1,2022,MOD_Government_Major_Projects_Portfolio_Data_March_2022.xls.xlsx,xl/worksheets/sheet1.xml,13,2028-04-30,Exempt under Section 26 of the Freedom of Information Act 2000 (Defence),2028-04-30,
+MOD,MOD_0017_1112-Q1,2022,MOD_Government_Major_Projects_Portfolio_Data_March_2022.xls.xlsx,xl/worksheets/sheet1.xml,14,2023-06-30,£505,2023-06-30,505
+MOD,MOD_0114_1718-Q1,2022,MOD_Government_Major_Projects_Portfolio_Data_March_2022.xls.xlsx,xl/worksheets/sheet1.xml,15,2041-03-31,"£5,394",2041-03-31,5394
+MOD,MOD_0080_1213-Q1,2022,MOD_Government_Major_Projects_Portfolio_Data_March_2022.xls.xlsx,xl/worksheets/sheet1.xml,16,Exempt under Section 24 and Section 26 of the Freedom of Information Act 2000 (National security / Defence).,Exempt under Section 24 of the Freedom of Information Act 2000.,,
+MOD,MOD_0120_2021-Q2,2022,MOD_Government_Major_Projects_Portfolio_Data_March_2022.xls.xlsx,xl/worksheets/sheet1.xml,17,2027-06-01,"£1,895",2027-06-01,1895
+MOD,MOD_0137_2122-Q1,2022,MOD_Government_Major_Projects_Portfolio_Data_March_2022.xls.xlsx,xl/worksheets/sheet1.xml,18,2040-01-01,£565,2040-01-01,565
+MOD,MOD_0116_1718-Q2,2022,MOD_Government_Major_Projects_Portfolio_Data_March_2022.xls.xlsx,xl/worksheets/sheet1.xml,19,2030-04-30,Exempt - Under Section 43 of the Freedom of Information Act 2000 - Commercial Considerations,2030-04-30,
+MOD,MOD_0100_1516-Q1,2022,MOD_Government_Major_Projects_Portfolio_Data_March_2022.xls.xlsx,xl/worksheets/sheet1.xml,20,2041-12-31,Exempt under Section 43 of the Freedom of Information Act 2000 (Commercial Interests),2041-12-31,
+MOD,MOD_0122_2021-Q4,2022,MOD_Government_Major_Projects_Portfolio_Data_March_2022.xls.xlsx,xl/worksheets/sheet1.xml,21,2070-12-31,"£10,687",2070-12-31,10687
+MOD,MOD_0139_2122-Q1,2022,MOD_Government_Major_Projects_Portfolio_Data_March_2022.xls.xlsx,xl/worksheets/sheet1.xml,22,2070-03-01,Exempt under Section 43 of the Freedom of Information Act 2000 (Commercial Interests),2070-03-01,
+MOD,MOD_0129_2122-Q1,2022,MOD_Government_Major_Projects_Portfolio_Data_March_2022.xls.xlsx,xl/worksheets/sheet1.xml,23,2023-05-31,Exempt under Section 43 of the Freedom of Information Act 2000 (Commercial Interests) - Commercial interests.,2023-05-31,
+MOD,MOD_0117_1718-Q2,2022,MOD_Government_Major_Projects_Portfolio_Data_March_2022.xls.xlsx,xl/worksheets/sheet1.xml,24,2026-09-30,"£5,315",2026-09-30,5315
+MOD,MOD_0144_2122-Q1,2022,MOD_Government_Major_Projects_Portfolio_Data_March_2022.xls.xlsx,xl/worksheets/sheet1.xml,25,2033-12-30,"£1,787",2033-12-30,1787
+MOD,MOD_0111_1718-Q1,2022,MOD_Government_Major_Projects_Portfolio_Data_March_2022.xls.xlsx,xl/worksheets/sheet1.xml,26,Exempt under Section 26 of the Freedom of Information Act 2000 (Defence),Exempt under Section 26 of Freedom of Information Act 2000 (Defence).,,
+MOD,MOD_0105_1617-Q1,2022,MOD_Government_Major_Projects_Portfolio_Data_March_2022.xls.xlsx,xl/worksheets/sheet1.xml,27,2035-12-31,"£13,140",2035-12-31,13140
+MOD,MOD_0056_2122-Q3,2022,MOD_Government_Major_Projects_Portfolio_Data_March_2022.xls.xlsx,xl/worksheets/sheet1.xml,28,2027-12-31,"£1,521",2027-12-31,1521
+MOD,MOD_0079_1213-Q1,2022,MOD_Government_Major_Projects_Portfolio_Data_March_2022.xls.xlsx,xl/worksheets/sheet1.xml,29,2048-03-30,"£10,414",2048-03-30,10414
+MOD,MOD_0123_2021-Q4,2022,MOD_Government_Major_Projects_Portfolio_Data_March_2022.xls.xlsx,xl/worksheets/sheet1.xml,30,2034-06-30,£735,2034-06-30,735
+MOD,MOD_0106_1617-Q1,2022,MOD_Government_Major_Projects_Portfolio_Data_March_2022.xls.xlsx,xl/worksheets/sheet1.xml,31,2024-04-01,"£1,933",2024-04-01,1933
+MOD,MOD_0033_1112-Q1,2022,MOD_Government_Major_Projects_Portfolio_Data_March_2022.xls.xlsx,xl/worksheets/sheet1.xml,32,2024-12-31,"£1,564",2024-12-31,1564
+MOD,MOD_0142_2122-Q1,2022,MOD_Government_Major_Projects_Portfolio_Data_March_2022.xls.xlsx,xl/worksheets/sheet1.xml,33,2045-03-01,Exempt under Section 43 of the Freedom of Information Act 2000 (Commercial Interests),2045-03-01,
+MOD,MOD_0115_1718-Q2,2022,MOD_Government_Major_Projects_Portfolio_Data_March_2022.xls.xlsx,xl/worksheets/sheet1.xml,34,2033-03-31,"£6,575",2033-03-31,6575
+MOD,MOD_0132_2122-Q1,2022,MOD_Government_Major_Projects_Portfolio_Data_March_2022.xls.xlsx,xl/worksheets/sheet1.xml,35,Exempt under Section  24 and 26 of the Freedom of Information Act 2000 (National Security and Defence),Exempt under Section 24 of the Freedom of Information Act 2000 (National security),,
+MOD,MOD_0143_2122-Q1,2022,MOD_Government_Major_Projects_Portfolio_Data_March_2022.xls.xlsx,xl/worksheets/sheet1.xml,36,2048-12-31,Exempt under Section 43 of the Freedom of Information Act 2000 (Commercial Interests),2048-12-31,
+MOD,MOD_0124_2021-Q4,2022,MOD_Government_Major_Projects_Portfolio_Data_March_2022.xls.xlsx,xl/worksheets/sheet1.xml,37,2034-03-31,£459,2034-03-31,459
+MOD,MOD_0110_1718-Q1,2022,MOD_Government_Major_Projects_Portfolio_Data_March_2022.xls.xlsx,xl/worksheets/sheet1.xml,38,2026-11-30,Exempt under Section 43 of the Freedom of Information Act 2000 (Commercial Interests),2026-11-30,
+MOD,MOD_0136_2122-Q1,2022,MOD_Government_Major_Projects_Portfolio_Data_March_2022.xls.xlsx,xl/worksheets/sheet1.xml,39,2026-10-01,,2026-10-01,
+MOD,MOD_0125_2021-Q4,2022,MOD_Government_Major_Projects_Portfolio_Data_March_2022.xls.xlsx,xl/worksheets/sheet1.xml,40,2028-07-07,"£1,172",2028-07-07,1172
+MOD,MOD_0101_1516-Q1,2022,MOD_Government_Major_Projects_Portfolio_Data_March_2022.xls.xlsx,xl/worksheets/sheet1.xml,41,2023-03-31,Exempt under Section 43 of the Freedom of Information Act 2000 (Commercial Interests),2023-03-31,
+MOD,MOD_0109_1617-Q2,2022,MOD_Government_Major_Projects_Portfolio_Data_March_2022.xls.xlsx,xl/worksheets/sheet1.xml,42,Exempt under Section 26 of the Freedom of Information Act 2000 (Defence),Exempt under Section 26 of Freedom of Information Act 2000 (Defence).,,
+MOD,MOD_0126_2021-Q4,2022,MOD_Government_Major_Projects_Portfolio_Data_March_2022.xls.xlsx,xl/worksheets/sheet1.xml,43,2031-03-31,Exempt under Section 43 of the Freedom of Information Act 2000 (Commercial Interests),2031-03-31,
+MOD,MOD_0133_2122-Q1,2022,MOD_Government_Major_Projects_Portfolio_Data_March_2022.xls.xlsx,xl/worksheets/sheet1.xml,44,Exempt under Section  24 and 26 of the Freedom of Information Act 2000 (National Security and Defence),Exempt under Section 24 of the Freedom of Information Act 2000 (National security),,
+MOD,MOD_0128_2021-Q4,2022,MOD_Government_Major_Projects_Portfolio_Data_March_2022.xls.xlsx,xl/worksheets/sheet1.xml,45,Exempt under Section 24 of the Freedom of Information Act 2000 (National Security),Exempt under Section 24 of the Freedom of Information Act 2000 (National security),,
+MOD,MOD_0107_1617-Q1,2022,MOD_Government_Major_Projects_Portfolio_Data_March_2022.xls.xlsx,xl/worksheets/sheet1.xml,46,2038-03-30,"£1,517",2038-03-30,1517
+MOD,MOD_0138_2122-Q1,2022,MOD_Government_Major_Projects_Portfolio_Data_March_2022.xls.xlsx,xl/worksheets/sheet1.xml,47,2047-12-31,Exempt under Section 43 of the Freedom of Information Act 2000 (Commercial Interests),2047-12-31,
+MOD,MOD_0047_1112-Q1,2022,MOD_Government_Major_Projects_Portfolio_Data_March_2022.xls.xlsx,xl/worksheets/sheet1.xml,48,2024-03-31,£406,2024-03-31,406
+MOD,MOD_0140_2122-Q1,2022,MOD_Government_Major_Projects_Portfolio_Data_March_2022.xls.xlsx,xl/worksheets/sheet1.xml,49,2027-06-30,Exempt under Section 43 of the Freedom of Information Act 2000 (Commercial Interests),2027-06-30,
+MOD,MOD_0011_2122-Q2,2022,MOD_Government_Major_Projects_Portfolio_Data_March_2022.xls.xlsx,xl/worksheets/sheet1.xml,50,2028-12-15,£448,2028-12-15,448
+MOD,MOD_0134_2122-Q1,2022,MOD_Government_Major_Projects_Portfolio_Data_March_2022.xls.xlsx,xl/worksheets/sheet1.xml,51,"Exempt under Section 24,26 and 27 of the Freedom of Information Act 2000 (National Security, Defence and International Relations)",Exempt under Section 24 of the Freedom of Information Act 2000 (National security),,
+MOD,MOD_0055_1112-Q1,2022,MOD_Government_Major_Projects_Portfolio_Data_March_2022.xls.xlsx,xl/worksheets/sheet1.xml,52,2035-05-01,Exempt under Section 43 of the Freedom of Information Act 2000 (Commercial Interests),2035-05-01,
+MOD,MOD_0112_1718-Q1,2022,MOD_Government_Major_Projects_Portfolio_Data_March_2022.xls.xlsx,xl/worksheets/sheet1.xml,53,2029-03-31,Exempt under Section 43 of the Freedom of Information Act 2000 (Commercial Interests),2029-03-31,
+MOD,MOD_0001_1112-Q1,2023,MOD_Government_Major_Projects_Portofolio_Data_March_2023.xls.xlsx,xl/worksheets/sheet1.xml,2,2024-03-31,3817,2024-03-31,3817
+MOD,MOD_0119_1920-Q2,2023,MOD_Government_Major_Projects_Portofolio_Data_March_2023.xls.xlsx,xl/worksheets/sheet1.xml,3,2024-09-30,Exempt under Section 43 of the Freedom of Information Act 2000 (Commercial Interests) - Commercial interests.,2024-09-30,
+MOD,MOD_0104_1617-Q1,2023,MOD_Government_Major_Projects_Portofolio_Data_March_2023.xls.xlsx,xl/worksheets/sheet1.xml,4,2031-05-22,1435,2031-05-22,1435
+MOD,MOD_0091_1415-Q3,2023,MOD_Government_Major_Projects_Portofolio_Data_March_2023.xls.xlsx,xl/worksheets/sheet1.xml,5,2030-03-31,6854,2030-03-31,6854
+MOD,MOD_0076_1213-Q1,2023,MOD_Government_Major_Projects_Portofolio_Data_March_2023.xls.xlsx,xl/worksheets/sheet1.xml,6,Exempt under Section 24 of the Freedom of Information Act 2000 (National security),10827,,10827
+MOD,MOD_0131_2122-Q1,2023,MOD_Government_Major_Projects_Portofolio_Data_March_2023.xls.xlsx,xl/worksheets/sheet1.xml,7,Exempt under Section 24 of the Freedom of Information Act 2000 (National security),2355,,2355
+MOD,MOD_0141_2122-Q1,2023,MOD_Government_Major_Projects_Portofolio_Data_March_2023.xls.xlsx,xl/worksheets/sheet1.xml,8,2029-04-30,Exempt under Section 43 of the Freedom of Information Act 2000 (Commercial Interests) - Commercial interests.,2029-04-30,
+MOD,MOD_0009_2122-Q2,2023,MOD_Government_Major_Projects_Portofolio_Data_March_2023.xls.xlsx,xl/worksheets/sheet1.xml,9,2030-12-31,1602,2030-12-31,1602
+MOD,MOD_0118_1718-Q3,2023,MOD_Government_Major_Projects_Portofolio_Data_March_2023.xls.xlsx,xl/worksheets/sheet1.xml,10,2032-04-01,1869,2032-04-01,1869
+MOD,MOD_0121_2021-Q4,2023,MOD_Government_Major_Projects_Portofolio_Data_March_2023.xls.xlsx,xl/worksheets/sheet1.xml,11,2040-03-31,974,2040-03-31,974
+MOD,MOD_0078_1213-Q1,2023,MOD_Government_Major_Projects_Portofolio_Data_March_2023.xls.xlsx,xl/worksheets/sheet1.xml,12,2028-04-30,3772,2028-04-30,3772
+MOD,MOD_0017_1112-Q1,2023,MOD_Government_Major_Projects_Portofolio_Data_March_2023.xls.xlsx,xl/worksheets/sheet1.xml,13,2023-06-30,503,2023-06-30,503
+MOD,MOD_0114_1718-Q1,2023,MOD_Government_Major_Projects_Portofolio_Data_March_2023.xls.xlsx,xl/worksheets/sheet1.xml,14,2041-03-31,5438,2041-03-31,5438
+MOD,MOD_0080_1213-Q1,2023,MOD_Government_Major_Projects_Portofolio_Data_March_2023.xls.xlsx,xl/worksheets/sheet1.xml,15,Exempt under Section 24 of the Freedom of Information Act 2000 (National security),33989,,33989
+MOD,MOD_0120_2021-Q2,2023,MOD_Government_Major_Projects_Portofolio_Data_March_2023.xls.xlsx,xl/worksheets/sheet1.xml,16,2027-06-01,1877,2027-06-01,1877
+MOD,MOD_0137_2122-Q1,2023,MOD_Government_Major_Projects_Portofolio_Data_March_2023.xls.xlsx,xl/worksheets/sheet1.xml,17,2023-01-20,2740,2023-01-20,2740
+MOD,MOD_0116_1718-Q2,2023,MOD_Government_Major_Projects_Portofolio_Data_March_2023.xls.xlsx,xl/worksheets/sheet1.xml,18,2033-03-31,Exempt under Section 43 of the Freedom of Information Act 2000 (Commercial Interests) - Commercial interests.,2033-03-31,
+MOD,MOD_0122_2021-Q4,2023,MOD_Government_Major_Projects_Portofolio_Data_March_2023.xls.xlsx,xl/worksheets/sheet1.xml,19,2070-12-31,12556,2070-12-31,12556
+MOD,MOD_0139_2122-Q1,2023,MOD_Government_Major_Projects_Portofolio_Data_March_2023.xls.xlsx,xl/worksheets/sheet1.xml,20,2070-03-01,Exempt under Section 43 of the Freedom of Information Act 2000 (Commercial Interests) - Commercial interests.,2070-03-01,
+MOD,MOD_0129_2122-Q1,2023,MOD_Government_Major_Projects_Portofolio_Data_March_2023.xls.xlsx,xl/worksheets/sheet1.xml,21,Exempt under Section 43 of the Freedom of Information Act 2000 (Commercial Interests) - Commercial interests.,5767,,5767
+MOD,MOD_0144_2122-Q1,2023,MOD_Government_Major_Projects_Portofolio_Data_March_2023.xls.xlsx,xl/worksheets/sheet1.xml,22,2033-12-30,2303,2033-12-30,2303
+MOD,MOD_0111_1718-Q1,2023,MOD_Government_Major_Projects_Portofolio_Data_March_2023.xls.xlsx,xl/worksheets/sheet1.xml,23,Exempt under Section 26 of Freedom of Information Act 2000 (Defence).,Exempt under Section 26 of Freedom of Information Act 2000 (Defence).,,
+MOD,MOD_0105_1617-Q1,2023,MOD_Government_Major_Projects_Portofolio_Data_March_2023.xls.xlsx,xl/worksheets/sheet1.xml,24,2035-12-31,13523,2035-12-31,13523
+MOD,MOD_0056_2122-Q3,2023,MOD_Government_Major_Projects_Portofolio_Data_March_2023.xls.xlsx,xl/worksheets/sheet1.xml,25,2027-12-31,1598,2027-12-31,1598
+MOD,MOD_0079_1213-Q1,2023,MOD_Government_Major_Projects_Portofolio_Data_March_2023.xls.xlsx,xl/worksheets/sheet1.xml,26,2069-03-31,Exempt under Section 43 of the Freedom of Information Act 2000 (Commercial Interests) - Commercial interests.,2069-03-31,
+MOD,MOD_0123_2021-Q4,2023,MOD_Government_Major_Projects_Portofolio_Data_March_2023.xls.xlsx,xl/worksheets/sheet1.xml,27,2035-10-29,Exempt under Section 43 of the Freedom of Information Act 2000 (Commercial Interests) - Commercial interests.,2035-10-29,
+MOD,MOD_0106_1617-Q1,2023,MOD_Government_Major_Projects_Portofolio_Data_March_2023.xls.xlsx,xl/worksheets/sheet1.xml,28,2023-06-30,1981,2023-06-30,1981
+MOD,MOD_0033_1112-Q1,2023,MOD_Government_Major_Projects_Portofolio_Data_March_2023.xls.xlsx,xl/worksheets/sheet1.xml,29,2024-12-31,1573,2024-12-31,1573
+MOD,MOD_0142_2122-Q1,2023,MOD_Government_Major_Projects_Portofolio_Data_March_2023.xls.xlsx,xl/worksheets/sheet1.xml,30,2045-03-30,Exempt under Section 43 of the Freedom of Information Act 2000 (Commercial Interests) - Commercial interests.,2045-03-30,
+MOD,MOD_0115_1718-Q2,2023,MOD_Government_Major_Projects_Portofolio_Data_March_2023.xls.xlsx,xl/worksheets/sheet1.xml,31,2033-03-31,6741,2033-03-31,6741
+MOD,MOD_0132_2122-Q1,2023,MOD_Government_Major_Projects_Portofolio_Data_March_2023.xls.xlsx,xl/worksheets/sheet1.xml,32,Exempt under Section 24 of the Freedom of Information Act 2000 (National security),2161,,2161
+MOD,MOD_0143_2122-Q1,2023,MOD_Government_Major_Projects_Portofolio_Data_March_2023.xls.xlsx,xl/worksheets/sheet1.xml,33,2048-12-31,Exempt under Section 43 of the Freedom of Information Act 2000 (Commercial Interests) - Commercial interests.,2048-12-31,
+MOD,MOD_0124_2021-Q4,2023,MOD_Government_Major_Projects_Portofolio_Data_March_2023.xls.xlsx,xl/worksheets/sheet1.xml,34,2034-03-31,Exempt under Section 43 of the Freedom of Information Act 2000 (Commercial Interests) - Commercial interests.,2034-03-31,
+MOD,MOD_0110_1718-Q1,2023,MOD_Government_Major_Projects_Portofolio_Data_March_2023.xls.xlsx,xl/worksheets/sheet1.xml,35,Exempt under Section 26 of Freedom of Information Act 2000 (Defence).,Exempt under Section 43 of the Freedom of Information Act 2000 (Commercial Interests) - Commercial interests.,,
+MOD,MOD_0136_2122-Q1,2023,MOD_Government_Major_Projects_Portofolio_Data_March_2023.xls.xlsx,xl/worksheets/sheet1.xml,36,2029-05-22,,2029-05-22,
+MOD,MOD_0125_2021-Q4,2023,MOD_Government_Major_Projects_Portofolio_Data_March_2023.xls.xlsx,xl/worksheets/sheet1.xml,37,2031-09-30,1329,2031-09-30,1329
+MOD,MOD_0101_1516-Q1,2023,MOD_Government_Major_Projects_Portofolio_Data_March_2023.xls.xlsx,xl/worksheets/sheet1.xml,38,2023-03-31,Exempt under Section 43 of the Freedom of Information Act 2000 (Commercial Interests) - Commercial interests.,2023-03-31,
+MOD,MOD_0109_1617-Q2,2023,MOD_Government_Major_Projects_Portofolio_Data_March_2023.xls.xlsx,xl/worksheets/sheet1.xml,39,2028-03-31,835,2028-03-31,835
+MOD,MOD_0126_2021-Q4,2023,MOD_Government_Major_Projects_Portofolio_Data_March_2023.xls.xlsx,xl/worksheets/sheet1.xml,40,2030-12-11,Exempt under Section 43 of the Freedom of Information Act 2000 (Commercial Interests) - Commercial interests.,2030-12-11,
+MOD,MOD_0133_2122-Q1,2023,MOD_Government_Major_Projects_Portofolio_Data_March_2023.xls.xlsx,xl/worksheets/sheet1.xml,41,Exempt under Section 24 of the Freedom of Information Act 2000 (National security),1753,,1753
+MOD,MOD_0128_2021-Q4,2023,MOD_Government_Major_Projects_Portofolio_Data_March_2023.xls.xlsx,xl/worksheets/sheet1.xml,42,Exempt under Section 24 of the Freedom of Information Act 2000 (National security),Exempt under Section 24 of the Freedom of Information Act 2000 (National security),,
+MOD,MOD_0107_1617-Q1,2023,MOD_Government_Major_Projects_Portofolio_Data_March_2023.xls.xlsx,xl/worksheets/sheet1.xml,43,2038-03-30,1345,2038-03-30,1345
+MOD,MOD_0138_2122-Q1,2023,MOD_Government_Major_Projects_Portofolio_Data_March_2023.xls.xlsx,xl/worksheets/sheet1.xml,44,2047-12-31,Exempt under Section 43 of the Freedom of Information Act 2000 (Commercial Interests) - Commercial interests.,2047-12-31,
+MOD,MOD_0100_1516-Q1,2023,MOD_Government_Major_Projects_Portofolio_Data_March_2023.xls.xlsx,xl/worksheets/sheet1.xml,45,2041-12-31,Exempt under Section 43 of the Freedom of Information Act 2000 (Commercial Interests) - Commercial interests.,2041-12-31,
+MOD,MOD_0140_2122-Q1,2023,MOD_Government_Major_Projects_Portofolio_Data_March_2023.xls.xlsx,xl/worksheets/sheet1.xml,46,2047-12-31,Exempt under Section 43 of the Freedom of Information Act 2000 (Commercial Interests) - Commercial interests.,2047-12-31,
+MOD,MOD_0047_1112-Q1,2023,MOD_Government_Major_Projects_Portofolio_Data_March_2023.xls.xlsx,xl/worksheets/sheet1.xml,47,2024-03-31,405,2024-03-31,405
+MOD,MOD_0135_2122-Q1,2023,MOD_Government_Major_Projects_Portofolio_Data_March_2023.xls.xlsx,xl/worksheets/sheet1.xml,48,2026-12-31,298,2026-12-31,298
+MOD,MOD_0011_2122-Q2,2023,MOD_Government_Major_Projects_Portofolio_Data_March_2023.xls.xlsx,xl/worksheets/sheet1.xml,49,2027-10-31,Exempt under Section 43 of the Freedom of Information Act 2000 (Commercial Interests) - Commercial interests.,2027-10-31,
+MOD,MOD_0007_2122-Q2,2023,MOD_Government_Major_Projects_Portofolio_Data_March_2023.xls.xlsx,xl/worksheets/sheet1.xml,50,"Early planning GMPP project _x000D_
+_x000D_
+(The project has not yet passed SOC, or its programme equivalent)",Exempt under Section 27 of the Freedom of Information Act 2000 (International Relations),,
+MOD,MOD_0134_2122-Q1,2023,MOD_Government_Major_Projects_Portofolio_Data_March_2023.xls.xlsx,xl/worksheets/sheet1.xml,51,2064-03-31,Exempt under Section 27 of the Freedom of Information Act 2000 (International Relations),2064-03-31,
+MOD,MOD_0055_1112-Q1,2023,MOD_Government_Major_Projects_Portofolio_Data_March_2023.xls.xlsx,xl/worksheets/sheet1.xml,52,2035-05-01,Exempt under Section 43 of the Freedom of Information Act 2000 (Commercial Interests) - Commercial interests.,2035-05-01,
+MOD,MOD_0112_1718-Q1,2023,MOD_Government_Major_Projects_Portofolio_Data_March_2023.xls.xlsx,xl/worksheets/sheet1.xml,53,2029-03-31,Exempt under Section 43 of the Freedom of Information Act 2000 (Commercial Interests) - Commercial interests.,2029-03-31,
+MOD,MOD_0001_1112-Q1,2024,MOD_Government_Major_Projects_Portofolio_AR_Data_March_2024.xlsx,xl/worksheets/sheet1.xml,2,2025-03-31 00:00:00,3764,2025-03-31,3764
+MOD,MOD_0007_2122-Q2,2024,MOD_Government_Major_Projects_Portofolio_AR_Data_March_2024.xlsx,xl/worksheets/sheet1.xml,3,Exempt under Section 24 of the Freedom of Information Act 2000 (National security),Exempt under Section 27 of the Freedom of Information Act 2000 (International Relations),,
+MOD,MOD_0009_2122-Q2,2024,MOD_Government_Major_Projects_Portofolio_AR_Data_March_2024.xlsx,xl/worksheets/sheet1.xml,4,2030-12-31 00:00:00,1861,2030-12-31,1861
+MOD,MOD_0011_2122-Q2,2024,MOD_Government_Major_Projects_Portofolio_AR_Data_March_2024.xlsx,xl/worksheets/sheet1.xml,5,2027-10-31 00:00:00,1428,2027-10-31,1428
+MOD,MOD_0017_1112-Q1,2024,MOD_Government_Major_Projects_Portofolio_AR_Data_March_2024.xlsx,xl/worksheets/sheet1.xml,6,2025-08-06 00:00:00,504,2025-08-06,504
+MOD,MOD_0033_1112-Q1,2024,MOD_Government_Major_Projects_Portofolio_AR_Data_March_2024.xlsx,xl/worksheets/sheet1.xml,7,2026-10-31 00:00:00,1774,2026-10-31,1774
+MOD,MOD_0047_1112-Q1,2024,MOD_Government_Major_Projects_Portofolio_AR_Data_March_2024.xlsx,xl/worksheets/sheet1.xml,8,2025-03-31 00:00:00,1402,2025-03-31,1402
+MOD,MOD_0055_1112-Q1,2024,MOD_Government_Major_Projects_Portofolio_AR_Data_March_2024.xlsx,xl/worksheets/sheet1.xml,9,2035-05-01 00:00:00,Exempt under Section 43 of the Freedom of Information Act 2000 (Exempt under Section 43 of the Freedom of Information Act 2000 (Commercial Interests) - Commercial interests.),2035-05-01,
+MOD,MOD_0056_2122-Q3,2024,MOD_Government_Major_Projects_Portofolio_AR_Data_March_2024.xlsx,xl/worksheets/sheet1.xml,10,2027-12-31 00:00:00,1800,2027-12-31,1800
+MOD,MOD_0076_1213-Q1,2024,MOD_Government_Major_Projects_Portofolio_AR_Data_March_2024.xlsx,xl/worksheets/sheet1.xml,11,Exempt under Section 24 of the Freedom of Information Act 2000 (National security),11256,,11256
+MOD,MOD_0078_1213-Q1,2024,MOD_Government_Major_Projects_Portofolio_AR_Data_March_2024.xlsx,xl/worksheets/sheet1.xml,12,2028-04-30 00:00:00,4051,2028-04-30,4051
+MOD,MOD_0079_1213-Q1,2024,MOD_Government_Major_Projects_Portofolio_AR_Data_March_2024.xlsx,xl/worksheets/sheet1.xml,13,2025-12-31 00:00:00,Exempt under Section 43 of the Freedom of Information Act 2000 (Commercial Interests) - Commercial interests.,2025-12-31,
+MOD,MOD_0080_1213-Q1,2024,MOD_Government_Major_Projects_Portofolio_AR_Data_March_2024.xlsx,xl/worksheets/sheet1.xml,14,Exempt under Section 24 of the Freedom of Information Act 2000 (National security),36706,,36706
+MOD,MOD_0091_1415-Q3,2024,MOD_Government_Major_Projects_Portofolio_AR_Data_March_2024.xlsx,xl/worksheets/sheet1.xml,15,2025-04-30 00:00:00,6979,2025-04-30,6979
+MOD,MOD_0100_1516-Q1,2024,MOD_Government_Major_Projects_Portofolio_AR_Data_March_2024.xlsx,xl/worksheets/sheet1.xml,16,2041-12-31 00:00:00,Exempt under Section 43 of the Freedom of Information Act 2000 (Commercial Interests) - Commercial interests.,2041-12-31,
+MOD,MOD_0104_1617-Q1,2024,MOD_Government_Major_Projects_Portofolio_AR_Data_March_2024.xlsx,xl/worksheets/sheet1.xml,17,2030-06-30 00:00:00,1986,2030-06-30,1986
+MOD,MOD_0105_1617-Q1,2024,MOD_Government_Major_Projects_Portofolio_AR_Data_March_2024.xlsx,xl/worksheets/sheet1.xml,18,2035-12-31 00:00:00,13431,2035-12-31,13431
+MOD,MOD_0107_1617-Q1,2024,MOD_Government_Major_Projects_Portofolio_AR_Data_March_2024.xlsx,xl/worksheets/sheet1.xml,19,2026-06-30 00:00:00,1463,2026-06-30,1463
+MOD,MOD_0109_1617-Q2,2024,MOD_Government_Major_Projects_Portofolio_AR_Data_March_2024.xlsx,xl/worksheets/sheet1.xml,20,2029-03-31 00:00:00,1397,2029-03-31,1397
+MOD,MOD_0110_1718-Q1,2024,MOD_Government_Major_Projects_Portofolio_AR_Data_March_2024.xlsx,xl/worksheets/sheet1.xml,21,Exempt under Section 26 of the Freedom of Information Act 2000 (Defence),Exempt under Section 43 of the Freedom of Information Act 2000 (Commercial Interests) - Commercial interests.,,
+MOD,MOD_0111_1718-Q1,2024,MOD_Government_Major_Projects_Portofolio_AR_Data_March_2024.xlsx,xl/worksheets/sheet1.xml,22,Exempt under Section 26 of Freedom of Information Act 2000 (Exempt under Section 26 of the Freedom of Information Act 2000 (Defence)).,Exempt under Section 26 of Freedom of Information Act 2000 (Exempt under Section 26 of the Freedom of Information Act 2000 (Defence)).,,
+MOD,MOD_0112_1718-Q1,2024,MOD_Government_Major_Projects_Portofolio_AR_Data_March_2024.xlsx,xl/worksheets/sheet1.xml,23,2030-05-31 00:00:00,Exempt under Section 43 of the Freedom of Information Act 2000 (Exempt under Section 43 of the Freedom of Information Act 2000 (Commercial Interests) - Commercial interests.),2030-05-31,
+MOD,MOD_0114_1718-Q1,2024,MOD_Government_Major_Projects_Portofolio_AR_Data_March_2024.xlsx,xl/worksheets/sheet1.xml,24,2041-03-31 00:00:00,5208,2041-03-31,5208
+MOD,MOD_0115_1718-Q2,2024,MOD_Government_Major_Projects_Portofolio_AR_Data_March_2024.xlsx,xl/worksheets/sheet1.xml,25,2033-03-31 00:00:00,6967,2033-03-31,6967
+MOD,MOD_0116_1718-Q2,2024,MOD_Government_Major_Projects_Portofolio_AR_Data_March_2024.xlsx,xl/worksheets/sheet1.xml,26,2033-03-31 00:00:00,Exempt under Section 43 of the Freedom of Information Act 2000 (Exempt under Section 43 of the Freedom of Information Act 2000 (Commercial Interests) - Commercial interests.),2033-03-31,
+MOD,MOD_0118_1718-Q3,2024,MOD_Government_Major_Projects_Portofolio_AR_Data_March_2024.xlsx,xl/worksheets/sheet1.xml,27,2032-04-01 00:00:00,1870,2032-04-01,1870
+MOD,MOD_0119_1920-Q2,2024,MOD_Government_Major_Projects_Portofolio_AR_Data_March_2024.xlsx,xl/worksheets/sheet1.xml,28,2028-04-30 00:00:00,Exempt under Section 43 of the Freedom of Information Act 2000 (Commercial Interests) - Commercial interests.,2028-04-30,
+MOD,MOD_0120_2021-Q2,2024,MOD_Government_Major_Projects_Portofolio_AR_Data_March_2024.xlsx,xl/worksheets/sheet1.xml,29,2027-06-01 00:00:00,2053,2027-06-01,2053
+MOD,MOD_0121_2021-Q4,2024,MOD_Government_Major_Projects_Portofolio_AR_Data_March_2024.xlsx,xl/worksheets/sheet1.xml,30,2032-03-31 00:00:00,1981,2032-03-31,1981
+MOD,MOD_0122_2021-Q4,2024,MOD_Government_Major_Projects_Portofolio_AR_Data_March_2024.xlsx,xl/worksheets/sheet1.xml,31,Exempt under Section 26 of the Freedom of Information Act 2000 (Defence),Exempt under Section 26 of the Freedom of Information Act 2000 (Defence),,
+MOD,MOD_0123_2021-Q4,2024,MOD_Government_Major_Projects_Portofolio_AR_Data_March_2024.xlsx,xl/worksheets/sheet1.xml,32,2035-10-29 00:00:00,Exempt under Section 43 of the Freedom of Information Act 2000 (Exempt under Section 43 of the Freedom of Information Act 2000 (Commercial Interests) - Commercial interests.),2035-10-29,
+MOD,MOD_0124_2021-Q4,2024,MOD_Government_Major_Projects_Portofolio_AR_Data_March_2024.xlsx,xl/worksheets/sheet1.xml,33,2034-03-31 00:00:00,Exempt under Section 43 of the Freedom of Information Act 2000 (Exempt under Section 43 of the Freedom of Information Act 2000 (Commercial Interests) - Commercial interests.),2034-03-31,
+MOD,MOD_0125_2021-Q4,2024,MOD_Government_Major_Projects_Portofolio_AR_Data_March_2024.xlsx,xl/worksheets/sheet1.xml,34,2032-09-30 00:00:00,1329,2032-09-30,1329
+MOD,MOD_0126_2021-Q4,2024,MOD_Government_Major_Projects_Portofolio_AR_Data_March_2024.xlsx,xl/worksheets/sheet1.xml,35,2030-12-11 00:00:00,Exempt under Section 43 of the Freedom of Information Act 2000 (Commercial Interests),2030-12-11,
+MOD,MOD_0128_2021-Q4,2024,MOD_Government_Major_Projects_Portofolio_AR_Data_March_2024.xlsx,xl/worksheets/sheet1.xml,36,Exempt under Section 24 of the Freedom of Information Act 2000 (National security),Exempt under Section 24 of the Freedom of Information Act 2000 (National security),,
+MOD,MOD_0132_2122-Q1,2024,MOD_Government_Major_Projects_Portofolio_AR_Data_March_2024.xlsx,xl/worksheets/sheet1.xml,37,Exempt under Sections 24 and 26 of the Freedom of Information Act 2000 ,2744,,2744
+MOD,MOD_0134_2122-Q1,2024,MOD_Government_Major_Projects_Portofolio_AR_Data_March_2024.xlsx,xl/worksheets/sheet1.xml,38,"Exempt under Sections 24, 26 and 27 of the Freedom of Information Act 2000","Exempt under Sections 24, 26 and 27 of the Freedom of Information Act 2000",,
+MOD,MOD_0135_2122-Q1,2024,MOD_Government_Major_Projects_Portofolio_AR_Data_March_2024.xlsx,xl/worksheets/sheet1.xml,39,2027-03-31 00:00:00,362,2027-03-31,362
+MOD,MOD_0136_2122-Q1,2024,MOD_Government_Major_Projects_Portofolio_AR_Data_March_2024.xlsx,xl/worksheets/sheet1.xml,40,2030-03-22 00:00:00,Not Available,2030-03-22,
+MOD,MOD_0137_2122-Q1,2024,MOD_Government_Major_Projects_Portofolio_AR_Data_March_2024.xlsx,xl/worksheets/sheet1.xml,41,2032-08-01 00:00:00,2904,2032-08-01,2904
+MOD,MOD_0138_2122-Q1,2024,MOD_Government_Major_Projects_Portofolio_AR_Data_March_2024.xlsx,xl/worksheets/sheet1.xml,42,2029-12-21 00:00:00,Exempt under Section 43 of the Freedom of Information Act 2000 (Commercial Interests) - Commercial interests.,2029-12-21,
+MOD,MOD_0139_2122-Q1,2024,MOD_Government_Major_Projects_Portofolio_AR_Data_March_2024.xlsx,xl/worksheets/sheet1.xml,43,2037-12-31 00:00:00,Exempt under Section 43 of the Freedom of Information Act 2000 (Commercial Interests) - Commercial interests.,2037-12-31,
+MOD,MOD_0140_2122-Q1,2024,MOD_Government_Major_Projects_Portofolio_AR_Data_March_2024.xlsx,xl/worksheets/sheet1.xml,44,2030-12-31 00:00:00,Exempt under Section 43 of the Freedom of Information Act 2000 (Commercial Interests) - Commercial interests.,2030-12-31,
+MOD,MOD_0141_2122-Q1,2024,MOD_Government_Major_Projects_Portofolio_AR_Data_March_2024.xlsx,xl/worksheets/sheet1.xml,45,2028-12-31 00:00:00,Exempt under Section 43 of the Freedom of Information Act 2000 (Commercial Interests) - Commercial interests.,2028-12-31,
+MOD,MOD_0142_2122-Q1,2024,MOD_Government_Major_Projects_Portofolio_AR_Data_March_2024.xlsx,xl/worksheets/sheet1.xml,46,2025-12-19 00:00:00,Exempt under Section 43 of the Freedom of Information Act 2000 (Commercial Interests) - Commercial interests.,2025-12-19,
+MOD,MOD_0143_2122-Q1,2024,MOD_Government_Major_Projects_Portofolio_AR_Data_March_2024.xlsx,xl/worksheets/sheet1.xml,47,2033-12-31 00:00:00,Exempt under Section 27 of the Freedom of Information Act 2000 (International relations),2033-12-31,
+MOD,MOD_0144_2122-Q1,2024,MOD_Government_Major_Projects_Portofolio_AR_Data_March_2024.xlsx,xl/worksheets/sheet1.xml,48,2033-12-31 00:00:00,2237,2033-12-31,2237
+MOD,MOD_0247_2324-Q1,2024,MOD_Government_Major_Projects_Portofolio_AR_Data_March_2024.xlsx,xl/worksheets/sheet1.xml,49,Exempt under Sections 24 and 26 of the Freedom of Information Act 2000 ,Exempt under Section 22 of the Freedom of Information Act 2000. ,,
+MOD,MOD_0320_2324-Q3,2024,MOD_Government_Major_Projects_Portofolio_AR_Data_March_2024.xlsx,xl/worksheets/sheet1.xml,50,2040-01-31 00:00:00,Exempt under Section 43 of the Freedom of Information Act 2000 (Exempt under Section 43 of the Freedom of Information Act 2000 (Commercial Interests) - Commercial interests.),2040-01-31,
+DFT,DFT_0048_2021-Q3,2022,DFT_Government_Major_Projects_Portfolio_Data_March_2022.xls.xlsx,xl/worksheets/sheet1.xml,2,2026-12-31,"£2,607",2026-12-31,2607
+DFT,DFT_0034_1920-Q2,2022,DFT_Government_Major_Projects_Portfolio_Data_March_2022.xls.xlsx,xl/worksheets/sheet1.xml,3,2028-07-31,"£1,045",2028-07-31,1045
+DFT,DFT_0024_1516-Q4,2022,DFT_Government_Major_Projects_Portfolio_Data_March_2022.xls.xlsx,xl/worksheets/sheet1.xml,4,2033-12-31,"£2,059",2033-12-31,2059
+DFT,DFT_0044_2021-Q2,2022,DFT_Government_Major_Projects_Portfolio_Data_March_2022.xls.xlsx,xl/worksheets/sheet1.xml,5,2027-04-30,Exempt under Section 43 of the Freedom of Information Act 2000 (Commercial Interests) - Commercial interests.,2027-04-30,
+DFT,DFT_0031_1819-Q1,2022,DFT_Government_Major_Projects_Portfolio_Data_March_2022.xls.xlsx,xl/worksheets/sheet1.xml,6,2027-09-09,Exempt under Section 43 of the Freedom of Information Act 2000 (Commercial Interests) - Commercial interests.,2027-09-09,
+DFT,DFT_0047_2021-Q3,2022,DFT_Government_Major_Projects_Portfolio_Data_March_2022.xls.xlsx,xl/worksheets/sheet1.xml,7,2030-03-31,"£1,140",2030-03-31,1140
+DFT,DFT_0001_1112-Q1,2022,DFT_Government_Major_Projects_Portfolio_Data_March_2022.xls.xlsx,xl/worksheets/sheet1.xml,8,2023-05-14,"£18,814",2023-05-14,18814
+DFT,DFT_0038_1920-Q4,2022,DFT_Government_Major_Projects_Portfolio_Data_March_2022.xls.xlsx,xl/worksheets/sheet1.xml,9,2030-10-14,"£3,477",2030-10-14,3477
+DFT,DFT_0033_1819-Q1,2022,DFT_Government_Major_Projects_Portfolio_Data_March_2022.xls.xlsx,xl/worksheets/sheet1.xml,10,2024-12-01,"£1,040",2024-12-01,1040
+DFT,DFT_0046_2021-Q2,2022,DFT_Government_Major_Projects_Portfolio_Data_March_2022.xls.xlsx,xl/worksheets/sheet1.xml,11,2025-09-01,"£1,353",2025-09-01,1353
+DFT,DFT_0052_2122-Q1,2022,DFT_Government_Major_Projects_Portfolio_Data_March_2022.xls.xlsx,xl/worksheets/sheet1.xml,12,"Early planning GMPP project _x000D__x000D_
+_x000D__x000D_
+(The project has not yet passed SOC, or its programme equivalent)","Early planning GMPP project _x000D__x000D_
+_x000D__x000D_
+(The project has not yet passed SOC, or its programme equivalent)",,
+DFT,DFT_0039_2122-Q3,2022,DFT_Government_Major_Projects_Portfolio_Data_March_2022.xls.xlsx,xl/worksheets/sheet1.xml,13,2030-12-31,"£1,468",2030-12-31,1468
+DFT,DFT_0040_2021-Q1,2022,DFT_Government_Major_Projects_Portfolio_Data_March_2022.xls.xlsx,xl/worksheets/sheet1.xml,14,2030-06-30,"£40,295",2030-06-30,40295
+DFT,DFT_0041_2021-Q1,2022,DFT_Government_Major_Projects_Portfolio_Data_March_2022.xls.xlsx,xl/worksheets/sheet1.xml,15,Exempt under Section 22 of the Freedom of Information Act 2000 (Information intended for future publication),Exempt under Section 22 of the Freedom of Information Act 2000 (Information intended for future publication),,
+DFT,DFT_0042_2021-Q1,2022,DFT_Government_Major_Projects_Portfolio_Data_March_2022.xls.xlsx,xl/worksheets/sheet1.xml,16,Exempt under Section 22 of the Freedom of Information Act 2000 (Information intended for future publication),Exempt under Section 22 of the Freedom of Information Act 2000 (Information intended for future publication),,
+DFT,DFT_0022_1415-Q4,2022,DFT_Government_Major_Projects_Portfolio_Data_March_2022.xls.xlsx,xl/worksheets/sheet1.xml,17,2029-05-31,"£6,752",2029-05-31,6752
+DFT,DFT_0027_1617-Q1,2022,DFT_Government_Major_Projects_Portfolio_Data_March_2022.xls.xlsx,xl/worksheets/sheet1.xml,18,2024-12-31,"£1,671",2024-12-31,1671
+DFT,DFT_0043_2021-Q2,2022,DFT_Government_Major_Projects_Portfolio_Data_March_2022.xls.xlsx,xl/worksheets/sheet1.xml,19,2033-06-30,"£1,563",2033-06-30,1563
+DFT,DFT_0050_2021-Q4,2022,DFT_Government_Major_Projects_Portfolio_Data_March_2022.xls.xlsx,xl/worksheets/sheet1.xml,20,2022-10-16,"£14,480",2022-10-16,14480
+DFT,DFT_0054_2122-Q1,2022,DFT_Government_Major_Projects_Portfolio_Data_March_2022.xls.xlsx,xl/worksheets/sheet1.xml,21,2028-04-30,£975,2028-04-30,975
+DFT,DFT_0020_2122-Q2,2022,DFT_Government_Major_Projects_Portfolio_Data_March_2022.xls.xlsx,xl/worksheets/sheet1.xml,22,2025-01-04,"£1,961",2025-01-04,1961
+DFT,DFT_0037_1920-Q3,2022,DFT_Government_Major_Projects_Portfolio_Data_March_2022.xls.xlsx,xl/worksheets/sheet1.xml,23,2041-10-17,"£9,185",2041-10-17,9185
+DFT,DFT_0048_2021-Q3,2023,DFT_Government_Major_Projects_Portofolio_Data_March_2023.xls.xlsx,xl/worksheets/sheet1.xml,2,2026-12-31,1959,2026-12-31,1959
+DFT,DFT_0034_1920-Q2,2023,DFT_Government_Major_Projects_Portofolio_Data_March_2023.xls.xlsx,xl/worksheets/sheet1.xml,3,2028-07-31,Exempt under Section 43 of the Freedom of Information Act 2000 (Commercial Interests) - Commercial interests.,2028-07-31,
+DFT,DFT_0024_1516-Q4,2023,DFT_Government_Major_Projects_Portofolio_Data_March_2023.xls.xlsx,xl/worksheets/sheet1.xml,4,Exempt under Section 43 of the Freedom of Information Act 2000 (Commercial Interests) - Commercial interests.,Exempt under Section 43 of the Freedom of Information Act 2000 (Commercial Interests) - Commercial interests.,,
+DFT,DFT_0044_2021-Q2,2023,DFT_Government_Major_Projects_Portofolio_Data_March_2023.xls.xlsx,xl/worksheets/sheet1.xml,5,2027-08-31,482,2027-08-31,482
+DFT,DFT_0031_1819-Q1,2023,DFT_Government_Major_Projects_Portofolio_Data_March_2023.xls.xlsx,xl/worksheets/sheet1.xml,6,Exempt under Section 43 of the Freedom of Information Act 2000 (Commercial Interests) - Commercial interests.,Exempt under Section 43 of the Freedom of Information Act 2000 (Commercial Interests) - Commercial interests.,,
+DFT,DFT_0047_2021-Q3,2023,DFT_Government_Major_Projects_Portofolio_Data_March_2023.xls.xlsx,xl/worksheets/sheet1.xml,7,2030-03-31,Exempt under Section 43 of the Freedom of Information Act 2000 (Commercial Interests) - Commercial interests.,2030-03-31,
+DFT,DFT_0001_1112-Q1,2023,DFT_Government_Major_Projects_Portofolio_Data_March_2023.xls.xlsx,xl/worksheets/sheet1.xml,8,2023-05-14,18815,2023-05-14,18815
+DFT,DFT_0038_1920-Q4,2023,DFT_Government_Major_Projects_Portofolio_Data_March_2023.xls.xlsx,xl/worksheets/sheet1.xml,9,2030-10-14,3477,2030-10-14,3477
+DFT,DFT_0033_1819-Q1,2023,DFT_Government_Major_Projects_Portofolio_Data_March_2023.xls.xlsx,xl/worksheets/sheet1.xml,10,2024-12-01,1040,2024-12-01,1040
+DFT,DFT_0046_2021-Q2,2023,DFT_Government_Major_Projects_Portofolio_Data_March_2023.xls.xlsx,xl/worksheets/sheet1.xml,11,2025-09-01,1353,2025-09-01,1353
+DFT,DFT_0052_2122-Q1,2023,DFT_Government_Major_Projects_Portofolio_Data_March_2023.xls.xlsx,xl/worksheets/sheet1.xml,12,2030-10-09,3970,2030-10-09,3970
+DFT,DFT_0039_2122-Q3,2023,DFT_Government_Major_Projects_Portofolio_Data_March_2023.xls.xlsx,xl/worksheets/sheet1.xml,13,2030-12-31,1468,2030-12-31,1468
+DFT,DFT_0040_2021-Q1,2023,DFT_Government_Major_Projects_Portofolio_Data_March_2023.xls.xlsx,xl/worksheets/sheet1.xml,14,Exempt under Section 22 of the Freedom of Information Act 2000 (Information intended for future publication),Exempt under Section 22 of the Freedom of Information Act 2000 (Information intended for future publication),,
+DFT,DFT_0041_2021-Q1,2023,DFT_Government_Major_Projects_Portofolio_Data_March_2023.xls.xlsx,xl/worksheets/sheet1.xml,15,Exempt under Section 22 of the Freedom of Information Act 2000 (Information intended for future publication),Exempt under Section 22 of the Freedom of Information Act 2000 (Information intended for future publication),,
+DFT,DFT_0042_2021-Q1,2023,DFT_Government_Major_Projects_Portofolio_Data_March_2023.xls.xlsx,xl/worksheets/sheet1.xml,16,Exempt under Section 22 of the Freedom of Information Act 2000 (Information intended for future publication),Exempt under Section 22 of the Freedom of Information Act 2000 (Information intended for future publication),,
+DFT,DFT_0022_1415-Q4,2023,DFT_Government_Major_Projects_Portofolio_Data_March_2023.xls.xlsx,xl/worksheets/sheet1.xml,17,2032-03-10,8309,2032-03-10,8309
+DFT,DFT_0027_1617-Q1,2023,DFT_Government_Major_Projects_Portofolio_Data_March_2023.xls.xlsx,xl/worksheets/sheet1.xml,18,2024-12-31,1421,2024-12-31,1421
+DFT,DFT_0043_2021-Q2,2023,DFT_Government_Major_Projects_Portofolio_Data_March_2023.xls.xlsx,xl/worksheets/sheet1.xml,19,2033-06-30,1563,2033-06-30,1563
+DFT,DFT_0141_2223-Q1,2023,DFT_Government_Major_Projects_Portofolio_Data_March_2023.xls.xlsx,xl/worksheets/sheet1.xml,20,2045-01-01,17265,2045-01-01,17265
+DFT,DFT_0050_2021-Q4,2023,DFT_Government_Major_Projects_Portofolio_Data_March_2023.xls.xlsx,xl/worksheets/sheet1.xml,21,2024-04-01,17510,2024-04-01,17510
+DFT,DFT_0020_2122-Q2,2023,DFT_Government_Major_Projects_Portofolio_Data_March_2023.xls.xlsx,xl/worksheets/sheet1.xml,22,2025-01-04,1961,2025-01-04,1961
+DFT,DFT_0054_2122-Q1,2023,DFT_Government_Major_Projects_Portofolio_Data_March_2023.xls.xlsx,xl/worksheets/sheet1.xml,23,2028-04-30,975,2028-04-30,975
+DFT,DFT_0037_1920-Q3,2023,DFT_Government_Major_Projects_Portofolio_Data_March_2023.xls.xlsx,xl/worksheets/sheet1.xml,24,2041-10-17,11453,2041-10-17,11453
+DFT,DFT_0048_2021-Q3,2024,DFT_Government_Major_Projects_Portofolio_AR_Data_March_2024.xlsx,xl/worksheets/sheet1.xml,2,2026-12-31,1959,2026-12-31,1959
+DFT,DFT_0034_1920-Q2,2024,DFT_Government_Major_Projects_Portofolio_AR_Data_March_2024.xlsx,xl/worksheets/sheet1.xml,3,2028-07-31,Exempt under Section 43 of the Freedom of Information Act 2000 (Commercial Interests) - Commercial interests.,2028-07-31,
+DFT,DFT_0024_1516-Q4,2024,DFT_Government_Major_Projects_Portofolio_AR_Data_March_2024.xlsx,xl/worksheets/sheet1.xml,4,ARMP adjustments - Project not yet in a position to give cost/schedule,ARMP adjustments - Project not yet in a position to give cost/schedule,,
+DFT,DFT_0044_2021-Q2,2024,DFT_Government_Major_Projects_Portofolio_AR_Data_March_2024.xlsx,xl/worksheets/sheet1.xml,5,2027-08-31,535,2027-08-31,535
+DFT,DFT_0031_1819-Q1,2024,DFT_Government_Major_Projects_Portofolio_AR_Data_March_2024.xlsx,xl/worksheets/sheet1.xml,6,Exempt under Section 43 of the Freedom of Information Act 2000 (Commercial Interests) - Commercial interests.,Exempt under Section 43 of the Freedom of Information Act 2000 (Commercial Interests) - Commercial interests.,,
+DFT,DFT_0047_2021-Q3,2024,DFT_Government_Major_Projects_Portofolio_AR_Data_March_2024.xlsx,xl/worksheets/sheet1.xml,7,2030-03-31,Exempt under Section 43 of the Freedom of Information Act 2000 (Commercial Interests) - Commercial interests.,2030-03-31,
+DFT,DFT_0038_1920-Q4,2024,DFT_Government_Major_Projects_Portofolio_AR_Data_March_2024.xlsx,xl/worksheets/sheet1.xml,8,2030-10-14,3477,2030-10-14,3477
+DFT,DFT_0033_1819-Q1,2024,DFT_Government_Major_Projects_Portofolio_AR_Data_March_2024.xlsx,xl/worksheets/sheet1.xml,9,2025-06-02,1040,2025-06-02,1040
+DFT,DFT_0046_2021-Q2,2024,DFT_Government_Major_Projects_Portofolio_AR_Data_March_2024.xlsx,xl/worksheets/sheet1.xml,10,2025-09-01,1353,2025-09-01,1353
+DFT,DFT_0052_2122-Q1,2024,DFT_Government_Major_Projects_Portofolio_AR_Data_March_2024.xlsx,xl/worksheets/sheet1.xml,11,2030-10-09,3970,2030-10-09,3970
+DFT,DFT_0039_2122-Q3,2024,DFT_Government_Major_Projects_Portofolio_AR_Data_March_2024.xlsx,xl/worksheets/sheet1.xml,12,2032-12-31,1468,2032-12-31,1468
+DFT,DFT_0040_2021-Q1,2024,DFT_Government_Major_Projects_Portofolio_AR_Data_March_2024.xlsx,xl/worksheets/sheet1.xml,13,ARMP adjustments - Project not yet in a position to give cost/schedule,ARMP adjustments - Project not yet in a position to give cost/schedule,,
+DFT,DFT_0022_1415-Q4,2024,DFT_Government_Major_Projects_Portofolio_AR_Data_March_2024.xlsx,xl/worksheets/sheet1.xml,14,2034-04-20,8950,2034-04-20,8950
+DFT,DFT_0027_1617-Q1,2024,DFT_Government_Major_Projects_Portofolio_AR_Data_March_2024.xlsx,xl/worksheets/sheet1.xml,15,2024-12-31,1421,2024-12-31,1421
+DFT,DFT_0043_2021-Q2,2024,DFT_Government_Major_Projects_Portofolio_AR_Data_March_2024.xlsx,xl/worksheets/sheet1.xml,16,2040-12-31,1569,2040-12-31,1569
+DFT,DFT_0141_2223-Q1,2024,DFT_Government_Major_Projects_Portofolio_AR_Data_March_2024.xlsx,xl/worksheets/sheet1.xml,17,2045-12-29,30600,2045-12-29,30600
+DFT,DFT_0020_2122-Q2,2024,DFT_Government_Major_Projects_Portofolio_AR_Data_March_2024.xlsx,xl/worksheets/sheet1.xml,18,"Exempt under Section 35 of the Freedom of Information Act 2000 (Exempt under Section 35 of the Freedom of Information Act 2000 (Formulation of government policy,etc.))","Exempt under Section 35 of the Freedom of Information Act 2000 (Exempt under Section 35 of the Freedom of Information Act 2000 (Formulation of government policy,etc.))",,
+DFT,DFT_0054_2122-Q1,2024,DFT_Government_Major_Projects_Portofolio_AR_Data_March_2024.xlsx,xl/worksheets/sheet1.xml,19,2028-04-30,"Exempt under Section 35 of the Freedom of Information Act 2000 (Exempt under Section 35 of the Freedom of Information Act 2000 (Formulation of government policy,etc.))",2028-04-30,
+DFT,DFT_0037_1920-Q3,2024,DFT_Government_Major_Projects_Portofolio_AR_Data_March_2024.xlsx,xl/worksheets/sheet1.xml,20,2041-10-17,11104,2041-10-17,11104
+DHSC,DHSC_0068_2021-Q4,2022,DHSC_Government_Major_Projects_Portfolio_Data_March_2022.xls.xlsx,xl/worksheets/sheet1.xml,2,2024-03-31,£188,2024-03-31,188
+DHSC,DHSC_0041_2122-Q3,2022,DHSC_Government_Major_Projects_Portfolio_Data_March_2022.xls.xlsx,xl/worksheets/sheet1.xml,3,2031-02-28,Exempt under Section 43 of the Freedom of Information Act 2000 (Commercial Interests) - Commercial interests.,2031-02-28,
+DHSC,DHSC_0071_2122-Q1,2022,DHSC_Government_Major_Projects_Portfolio_Data_March_2022.xls.xlsx,xl/worksheets/sheet1.xml,4,2025-03-31,"£2,610",2025-03-31,2610
+DHSC,DOH_0063_1819-Q3,2022,DHSC_Government_Major_Projects_Portfolio_Data_March_2022.xls.xlsx,xl/worksheets/sheet1.xml,5,2023-03-31,£448,2023-03-31,448
+DHSC,DHSC_0067_2021-Q3,2022,DHSC_Government_Major_Projects_Portfolio_Data_March_2022.xls.xlsx,xl/worksheets/sheet1.xml,6,2024-10-31,£301,2024-10-31,301
+DHSC,DHSC_0066_2021-Q2,2022,DHSC_Government_Major_Projects_Portfolio_Data_March_2022.xls.xlsx,xl/worksheets/sheet1.xml,7,2030-12-31,"Early planning GMPP project _x000D_
+_x000D_
+(The project has not yet passed SOC, or its programme equivalent)",2030-12-31,
+DHSC,DOH_0017_1112-Q1,2022,DHSC_Government_Major_Projects_Portfolio_Data_March_2022.xls.xlsx,xl/worksheets/sheet1.xml,8,2025-06-30,"£2,656",2025-06-30,2656
+DHSC,DHSC_0069_2122-Q1,2022,DHSC_Government_Major_Projects_Portfolio_Data_March_2022.xls.xlsx,xl/worksheets/sheet1.xml,9,2022-03-31,£169,2022-03-31,169
+DHSC,DHSC_0070_2122-Q1,2022,DHSC_Government_Major_Projects_Portfolio_Data_March_2022.xls.xlsx,xl/worksheets/sheet1.xml,10,2024-03-31,£60,2024-03-31,60
+DHSC,DHSC_0068_2021-Q4,2023,DHSC_Government_Major_Projects_Portofolio_Data_March_2023.xls.xlsx,xl/worksheets/sheet1.xml,2,2024-03-31,160,2024-03-31,160
+DHSC,DHSC_0096_2122-Q4,2023,DHSC_Government_Major_Projects_Portofolio_Data_March_2023.xls.xlsx,xl/worksheets/sheet1.xml,3,2025-03-31,2698,2025-03-31,2698
+DHSC,DHSC_0041_2122-Q3,2023,DHSC_Government_Major_Projects_Portofolio_Data_March_2023.xls.xlsx,xl/worksheets/sheet1.xml,4,2031-02-28,Exempt under Section 43 of the Freedom of Information Act 2000 (Commercial Interests) - Commercial interests.,2031-02-28,
+DHSC,DHSC_0071_2122-Q1,2023,DHSC_Government_Major_Projects_Portofolio_Data_March_2023.xls.xlsx,xl/worksheets/sheet1.xml,5,2025-03-31,1982,2025-03-31,1982
+DHSC,DOH_0063_1819-Q3,2023,DHSC_Government_Major_Projects_Portofolio_Data_March_2023.xls.xlsx,xl/worksheets/sheet1.xml,6,2023-03-31,448,2023-03-31,448
+DHSC,DHSC_0067_2021-Q3,2023,DHSC_Government_Major_Projects_Portofolio_Data_March_2023.xls.xlsx,xl/worksheets/sheet1.xml,7,2024-10-31,301,2024-10-31,301
+DHSC,DHSC_0066_2021-Q2,2023,DHSC_Government_Major_Projects_Portofolio_Data_March_2023.xls.xlsx,xl/worksheets/sheet1.xml,8,"Early planning GMPP project _x000D_
+_x000D_
+(The project has not yet passed SOC, or its programme equivalent)","Early planning GMPP project _x000D_
+_x000D_
+(The project has not yet passed SOC, or its programme equivalent)",,
+DHSC,DOH_0017_1112-Q1,2023,DHSC_Government_Major_Projects_Portofolio_Data_March_2023.xls.xlsx,xl/worksheets/sheet1.xml,9,2034-10-20,2656,2034-10-20,2656
+DHSC,DHSC_0068_2021-Q4,2024,DHSC_Government_Major_Projects_Portofolio_AR_Data_March_2024.xlsx,xl/worksheets/sheet1.xml,2,2024-03-31,160,2024-03-31,160
+DHSC,DHSC_0253_2324-Q1,2024,DHSC_Government_Major_Projects_Portofolio_AR_Data_March_2024.xlsx,xl/worksheets/sheet1.xml,3,2025-03-31,191,2025-03-31,191
+DHSC,DHSC_0069_2021-Q4,2024,DHSC_Government_Major_Projects_Portofolio_AR_Data_March_2024.xlsx,xl/worksheets/sheet1.xml,4,2033-03-30,113,2033-03-30,113
+DHSC,DHSC_0096_2122-Q4,2024,DHSC_Government_Major_Projects_Portofolio_AR_Data_March_2024.xlsx,xl/worksheets/sheet1.xml,5,2025-03-31,598,2025-03-31,598
+DHSC,DHSC_0041_2122-Q3,2024,DHSC_Government_Major_Projects_Portofolio_AR_Data_March_2024.xlsx,xl/worksheets/sheet1.xml,6,2031-02-28,Exempt under Section 43 of the Freedom of Information Act 2000 (Commercial Interests) - Commercial interests.,2031-02-28,
+DHSC,DHSC_0252_2324-Q1,2024,DHSC_Government_Major_Projects_Portofolio_AR_Data_March_2024.xlsx,xl/worksheets/sheet1.xml,7,2032-03-31,1042,2032-03-31,1042
+DHSC,DHSC_0071_2122-Q1,2024,DHSC_Government_Major_Projects_Portofolio_AR_Data_March_2024.xlsx,xl/worksheets/sheet1.xml,8,2025-03-31,1982,2025-03-31,1982
+DHSC,DHSC_0067_2021-Q3,2024,DHSC_Government_Major_Projects_Portofolio_AR_Data_March_2024.xlsx,xl/worksheets/sheet1.xml,9,2024-10-31,218,2024-10-31,218
+DHSC,DHSC_0243_2324-Q1,2024,DHSC_Government_Major_Projects_Portofolio_AR_Data_March_2024.xlsx,xl/worksheets/sheet1.xml,10,Exempt under Section 43 of the Freedom of Information Act 2000 (Commercial Interests) - Commercial interests.,Exempt under Section 43 of the Freedom of Information Act 2000 (Commercial Interests) - Commercial interests.,,
+DHSC,DHSC_0066_2021-Q2,2024,DHSC_Government_Major_Projects_Portofolio_AR_Data_March_2024.xlsx,xl/worksheets/sheet1.xml,11,2030-12-31,3690,2030-12-31,3690
+DHSC,DOH_0017_1112-Q1,2024,DHSC_Government_Major_Projects_Portofolio_AR_Data_March_2024.xlsx,xl/worksheets/sheet1.xml,12,ARMP adjustments - Project not yet in a position to give cost/schedule,ARMP adjustments - Project not yet in a position to give cost/schedule,,
+HMRC,HMRC_0030_2122-Q1,2022,HMRC_Government_Major_Projects_Portfolio_Data_March_2022.xls.xlsx,xl/worksheets/sheet1.xml,2,2022-03-31,£410,2022-03-31,410
+HMRC,HMRC_0015_1617-Q1,2022,HMRC_Government_Major_Projects_Portfolio_Data_March_2022.xls.xlsx,xl/worksheets/sheet1.xml,3,2026-03-31,"£2,836",2026-03-31,2836
+HMRC,HMRC_0029_2122-Q3,2022,HMRC_Government_Major_Projects_Portfolio_Data_March_2022.xls.xlsx,xl/worksheets/sheet1.xml,4,2025-03-31,£205,2025-03-31,205
+HMRC,HMRC_0026_2021-Q1,2022,HMRC_Government_Major_Projects_Portfolio_Data_March_2022.xls.xlsx,xl/worksheets/sheet1.xml,5,2022-06-30,£226,2022-06-30,226
+HMRC,HMRC_0032_2122-Q1,2022,HMRC_Government_Major_Projects_Portfolio_Data_March_2022.xls.xlsx,xl/worksheets/sheet1.xml,6,2022-03-31,£85,2022-03-31,85
+HMRC,HMRC_0031_2122-Q1,2022,HMRC_Government_Major_Projects_Portfolio_Data_March_2022.xls.xlsx,xl/worksheets/sheet1.xml,7,2024-12-01,£99,2024-12-01,99
+HMRC,HMRC_0028_2122-Q3,2022,HMRC_Government_Major_Projects_Portfolio_Data_March_2022.xls.xlsx,xl/worksheets/sheet1.xml,8,2025-12-01,£79,2025-12-01,79
+HMRC,HMRC_0033_2122-Q1,2022,HMRC_Government_Major_Projects_Portfolio_Data_March_2022.xls.xlsx,xl/worksheets/sheet1.xml,9,2022-03-31,£29,2022-03-31,29
+HMRC,HMRC_0031_2122-Q3,2022,HMRC_Government_Major_Projects_Portfolio_Data_March_2022.xls.xlsx,xl/worksheets/sheet1.xml,10,2026-12-31,£145,2026-12-31,145
+HMRC,HMRC_0027_2021-Q2,2022,HMRC_Government_Major_Projects_Portfolio_Data_March_2022.xls.xlsx,xl/worksheets/sheet1.xml,11,2025-03-31,£775,2025-03-31,775
+HMRC,HMRC_0017_1617-Q2,2022,HMRC_Government_Major_Projects_Portfolio_Data_March_2022.xls.xlsx,xl/worksheets/sheet1.xml,12,2025-04-01,£885,2025-04-01,885
+HMRC,HMRC_0027_2122-Q2,2022,HMRC_Government_Major_Projects_Portfolio_Data_March_2022.xls.xlsx,xl/worksheets/sheet1.xml,13,2026-03-31,£108,2026-03-31,108
+HMRC,HMRC_0028_2021-Q3,2022,HMRC_Government_Major_Projects_Portfolio_Data_March_2022.xls.xlsx,xl/worksheets/sheet1.xml,14,2022-05-31,£115,2022-05-31,115
+HMRC,HMRC_0020_1819-Q3,2022,HMRC_Government_Major_Projects_Portfolio_Data_March_2022.xls.xlsx,xl/worksheets/sheet1.xml,15,2022-06-30,£312,2022-06-30,312
+HMRC,HMRC_0032_2122-Q3,2022,HMRC_Government_Major_Projects_Portfolio_Data_March_2022.xls.xlsx,xl/worksheets/sheet1.xml,16,2026-03-31,£129,2026-03-31,129
+HMRC,CO_0035_2122-Q1,2022,HMRC_Government_Major_Projects_Portfolio_Data_March_2022.xls.xlsx,xl/worksheets/sheet1.xml,17,2027-03-31,£198,2027-03-31,198
+HMRC,HMRC_0025_2021-Q1,2022,HMRC_Government_Major_Projects_Portfolio_Data_March_2022.xls.xlsx,xl/worksheets/sheet1.xml,18,2025-12-31,"£7,085",2025-12-31,7085
+HMRC,HMRC_0029_2021-Q3,2022,HMRC_Government_Major_Projects_Portfolio_Data_March_2022.xls.xlsx,xl/worksheets/sheet1.xml,19,2022-12-31,£379,2022-12-31,379
+HMRC,HMRC_0033_2122-Q3,2022,HMRC_Government_Major_Projects_Portfolio_Data_March_2022.xls.xlsx,xl/worksheets/sheet1.xml,20,2026-07-01,£140,2026-07-01,140
+HMRC,HMRC_0015_1617-Q1,2023,HMRC_Government_Major_Projects_Portofolio_Data_March_2023.xls.xlsx,xl/worksheets/sheet1.xml,2,2026-03-31,2836,2026-03-31,2836
+HMRC,HMRC_0026_2021-Q1,2023,HMRC_Government_Major_Projects_Portofolio_Data_March_2023.xls.xlsx,xl/worksheets/sheet1.xml,3,2022-06-30,236,2022-06-30,236
+HMRC,HMRC_0032_2122-Q1,2023,HMRC_Government_Major_Projects_Portofolio_Data_March_2023.xls.xlsx,xl/worksheets/sheet1.xml,4,2025-03-31,341,2025-03-31,341
+HMRC,HMRC_0029_2122-Q3,2023,HMRC_Government_Major_Projects_Portofolio_Data_March_2023.xls.xlsx,xl/worksheets/sheet1.xml,5,2025-03-31,85,2025-03-31,85
+HMRC,HMRC_0031_2122-Q1,2023,HMRC_Government_Major_Projects_Portofolio_Data_March_2023.xls.xlsx,xl/worksheets/sheet1.xml,6,2023-03-31,136,2023-03-31,136
+HMRC,HMRC_0028_2122-Q3,2023,HMRC_Government_Major_Projects_Portofolio_Data_March_2023.xls.xlsx,xl/worksheets/sheet1.xml,7,2025-12-01,102,2025-12-01,102
+HMRC,HMRC_0033_2122-Q1,2023,HMRC_Government_Major_Projects_Portofolio_Data_March_2023.xls.xlsx,xl/worksheets/sheet1.xml,8,2025-03-31,142,2025-03-31,142
+HMRC,HMRC_0164_2223-Q3,2023,HMRC_Government_Major_Projects_Portofolio_Data_March_2023.xls.xlsx,xl/worksheets/sheet1.xml,9,2025-03-31,388,2025-03-31,388
+HMRC,HMRC_0027_2021-Q2,2023,HMRC_Government_Major_Projects_Portofolio_Data_March_2023.xls.xlsx,xl/worksheets/sheet1.xml,10,2025-03-31,533,2025-03-31,533
+HMRC,HMRC_0017_1617-Q2,2023,HMRC_Government_Major_Projects_Portofolio_Data_March_2023.xls.xlsx,xl/worksheets/sheet1.xml,11,2028-03-31,885,2028-03-31,885
+HMRC,HMRC_0027_2122-Q2,2023,HMRC_Government_Major_Projects_Portofolio_Data_March_2023.xls.xlsx,xl/worksheets/sheet1.xml,12,2026-03-31,149,2026-03-31,149
+HMRC,HMRC_0095_2122-Q4,2023,HMRC_Government_Major_Projects_Portofolio_Data_March_2023.xls.xlsx,xl/worksheets/sheet1.xml,13,2027-03-31,113,2027-03-31,113
+HMRC,HMRC_0028_2021-Q3,2023,HMRC_Government_Major_Projects_Portofolio_Data_March_2023.xls.xlsx,xl/worksheets/sheet1.xml,14,2023-09-05,235,2023-09-05,235
+HMRC,HMRC_0020_1819-Q3,2023,HMRC_Government_Major_Projects_Portofolio_Data_March_2023.xls.xlsx,xl/worksheets/sheet1.xml,15,2024-03-31,499,2024-03-31,499
+HMRC,HMRC_0032_2122-Q3,2023,HMRC_Government_Major_Projects_Portofolio_Data_March_2023.xls.xlsx,xl/worksheets/sheet1.xml,16,2026-03-31,126,2026-03-31,126
+HMRC,HMRC_0159_2223-Q2,2023,HMRC_Government_Major_Projects_Portofolio_Data_March_2023.xls.xlsx,xl/worksheets/sheet1.xml,17,2025-03-31,243,2025-03-31,243
+HMRC,CO_0035_2122-Q1,2023,HMRC_Government_Major_Projects_Portofolio_Data_March_2023.xls.xlsx,xl/worksheets/sheet1.xml,18,2027-03-31,198,2027-03-31,198
+HMRC,HMRC_0025_2021-Q1,2023,HMRC_Government_Major_Projects_Portofolio_Data_March_2023.xls.xlsx,xl/worksheets/sheet1.xml,19,2025-12-31,6855,2025-12-31,6855
+HMRC,HMRC_0029_2021-Q3,2023,HMRC_Government_Major_Projects_Portofolio_Data_March_2023.xls.xlsx,xl/worksheets/sheet1.xml,20,2023-12-31,532,2023-12-31,532
+HMRC,HMRC_0033_2122-Q3,2023,HMRC_Government_Major_Projects_Portofolio_Data_March_2023.xls.xlsx,xl/worksheets/sheet1.xml,21,2024-05-07,96,2024-05-07,96
+HMRC,HMRC_0031_2122-Q3,2023,HMRC_Government_Major_Projects_Portofolio_Data_March_2023.xls.xlsx,xl/worksheets/sheet1.xml,22,2026-12-31,214,2026-12-31,214
+HMRC,HMRC_0015_1617-Q1,2024,HMRC_Government_Major_Projects_Portofolio_AR_Data_March_2024.xlsx,xl/worksheets/sheet1.xml,2,2031-04-05,2836,2031-04-05,2836
+HMRC,HMRC_0292_2324-Q3,2024,HMRC_Government_Major_Projects_Portofolio_AR_Data_March_2024.xlsx,xl/worksheets/sheet1.xml,3,2030-03-31,290,2030-03-31,290
+HMRC,HMRC_0164_2223-Q3,2024,HMRC_Government_Major_Projects_Portofolio_AR_Data_March_2024.xlsx,xl/worksheets/sheet1.xml,4,2025-03-31,498,2025-03-31,498
+HMRC,HMRC_0017_1617-Q2,2024,HMRC_Government_Major_Projects_Portofolio_AR_Data_March_2024.xlsx,xl/worksheets/sheet1.xml,5,2028-03-31,1272,2028-03-31,1272
+HMRC,HMRC_0095_2122-Q4,2024,HMRC_Government_Major_Projects_Portofolio_AR_Data_March_2024.xlsx,xl/worksheets/sheet1.xml,6,2028-03-31,119,2028-03-31,119
+HMRC,HMRC_0028_2021-Q3,2024,HMRC_Government_Major_Projects_Portofolio_AR_Data_March_2024.xlsx,xl/worksheets/sheet1.xml,7,2023-09-04,269,2023-09-04,269
+HMRC,HMRC_0032_2122-Q3,2024,HMRC_Government_Major_Projects_Portofolio_AR_Data_March_2024.xlsx,xl/worksheets/sheet1.xml,8,2025-06-30,126,2025-06-30,126
+HMRC,HMRC_0159_2223-Q2,2024,HMRC_Government_Major_Projects_Portofolio_AR_Data_March_2024.xlsx,xl/worksheets/sheet1.xml,9,2025-03-31,309,2025-03-31,309
+HMRC,CO_0035_2122-Q1,2024,HMRC_Government_Major_Projects_Portofolio_AR_Data_March_2024.xlsx,xl/worksheets/sheet1.xml,10,2027-03-31,342,2027-03-31,342
+HMRC,HMRC_0033_2122-Q1,2024,HMRC_Government_Major_Projects_Portofolio_AR_Data_March_2024.xlsx,xl/worksheets/sheet1.xml,11,2025-03-31,246,2025-03-31,246
+HMRC,HMRC_0029_2021-Q3,2024,HMRC_Government_Major_Projects_Portofolio_AR_Data_March_2024.xlsx,xl/worksheets/sheet1.xml,12,2024-12-31,630,2024-12-31,630
+HMRC,HMRC_0033_2122-Q3,2024,HMRC_Government_Major_Projects_Portofolio_AR_Data_March_2024.xlsx,xl/worksheets/sheet1.xml,13,2025-03-31,81,2025-03-31,81
+HMRC,HMRC_0031_2122-Q3,2024,HMRC_Government_Major_Projects_Portofolio_AR_Data_March_2024.xlsx,xl/worksheets/sheet1.xml,14,2027-03-31,437,2027-03-31,437

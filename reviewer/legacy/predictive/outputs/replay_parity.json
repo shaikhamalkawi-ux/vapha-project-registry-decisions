@@ -1,0 +1,108 @@
+{
+  "status": "PASS",
+  "comparisons": [
+    {
+      "file": "benchmark_summary.csv",
+      "rows": 224,
+      "columns": 12,
+      "exact_bytes": true,
+      "max_abs_diff": 0.0,
+      "numeric_values": 2016,
+      "tolerance_abs": 1e-07,
+      "tolerance_rel": 1e-09
+    },
+    {
+      "file": "chronology_admission.csv",
+      "rows": 40,
+      "columns": 11,
+      "exact_bytes": true,
+      "max_abs_diff": 0.0,
+      "numeric_values": 280,
+      "tolerance_abs": 1e-07,
+      "tolerance_rel": 1e-09
+    },
+    {
+      "file": "common_window_chronology.csv",
+      "rows": 168,
+      "columns": 9,
+      "exact_bytes": true,
+      "max_abs_diff": 0.0,
+      "numeric_values": 1008,
+      "tolerance_abs": 1e-07,
+      "tolerance_rel": 1e-09
+    },
+    {
+      "file": "deletion_sensitivity.csv",
+      "rows": 364,
+      "columns": 8,
+      "exact_bytes": true,
+      "max_abs_diff": 0.0,
+      "numeric_values": 1456,
+      "tolerance_abs": 1e-07,
+      "tolerance_rel": 1e-09
+    },
+    {
+      "file": "paired_bounds.csv",
+      "rows": 5070,
+      "columns": 10,
+      "exact_bytes": true,
+      "max_abs_diff": 0.0,
+      "numeric_values": 25350,
+      "tolerance_abs": 1e-07,
+      "tolerance_rel": 1e-09
+    },
+    {
+      "file": "paired_summary.csv",
+      "rows": 1040,
+      "columns": 16,
+      "exact_bytes": true,
+      "max_abs_diff": 0.0,
+      "numeric_values": 12480,
+      "tolerance_abs": 1e-07,
+      "tolerance_rel": 1e-09
+    },
+    {
+      "file": "prediction_ledger.csv.gz",
+      "rows": 126000,
+      "columns": 9,
+      "exact_bytes": true,
+      "max_abs_diff": 0.0,
+      "numeric_values": 500864,
+      "tolerance_abs": 1e-07,
+      "tolerance_rel": 1e-09
+    },
+    {
+      "file": "stage_reference_cards.csv",
+      "rows": 149,
+      "columns": 13,
+      "exact_bytes": true,
+      "max_abs_diff": 0.0,
+      "numeric_values": 1639,
+      "tolerance_abs": 1e-07,
+      "tolerance_rel": 1e-09
+    },
+    {
+      "file": "stage_reference_envelopes.csv",
+      "rows": 30,
+      "columns": 21,
+      "exact_bytes": true,
+      "max_abs_diff": 0.0,
+      "numeric_values": 390,
+      "tolerance_abs": 1e-07,
+      "tolerance_rel": 1e-09
+    },
+    {
+      "file": "window_scores.csv",
+      "rows": 1092,
+      "columns": 19,
+      "exact_bytes": true,
+      "max_abs_diff": 0.0,
+      "numeric_values": 16380,
+      "tolerance_abs": 1e-07,
+      "tolerance_rel": 1e-09
+    }
+  ],
+  "total_numeric_values": 561863,
+  "input_units": 14954,
+  "method": "Refit from archived selected fields with the pinned original environment; no target tuning"
+}

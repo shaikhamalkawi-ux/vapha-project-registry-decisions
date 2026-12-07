@@ -1,0 +1,7 @@
+reference,metric,paths,missed_paths,mean_missed_pp,affected_mean_missed_pp,missed_fraction_of_actual_loss_pct,source
+all3,count,26,2,0.012647056581,0.164411735554,43.475655558512,"Archived endpoint-model enumeration, independently replayed in reference_replay; actual loss independently rebuilt here."
+all3,MW,26,3,0.021637038332,0.187520998880,55.635081301009,"Archived endpoint-model enumeration, independently replayed in reference_replay; actual loss independently rebuilt here."
+all3,combined_equal_path,52,5,0.017142047457,0.178277293549,50.431899242210,"Archived endpoint-model enumeration, independently replayed in reference_replay; actual loss independently rebuilt here."
+pair,count,26,3,0.019756398256,0.171222118219,38.523527757938,"Archived endpoint-model enumeration, independently replayed in reference_replay; actual loss independently rebuilt here."
+pair,MW,26,4,0.021724747736,0.141210860286,30.865938409760,"Archived endpoint-model enumeration, independently replayed in reference_replay; actual loss independently rebuilt here."
+pair,combined_equal_path,52,7,0.020740572996,0.154072827972,34.093664984453,"Archived endpoint-model enumeration, independently replayed in reference_replay; actual loss independently rebuilt here."

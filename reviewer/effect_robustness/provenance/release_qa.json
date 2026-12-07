@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "computational_files_identical_to_fresh_run": 41,
+  "text_and_gzip_payloads_scanned": 49,
+  "private_locator_violations": [],
+  "clinical_inputs_included": false,
+  "scope": "EIA labels and derived aggregates only; computed-code/input bytes unchanged after clean-directory reproduction."
+}

@@ -1,0 +1,13 @@
+{
+  "R36_private_parent": {
+    "sha256": "c6270632c2a0fb86caa14715c73edf160b19cb739fd45a21bc4a07eebb31c6d3"
+  },
+  "R47E3_private_parent": {
+    "sha256": "669fddd5d8ee1723f70380887f2c7f01a48f260d5684a2d93056765bad4c6b71"
+  },
+  "R46_public_snapshot": {
+    "sha256": "fc2327bdc0457a7fd16b71386dab6ee226c8c2997e93a6e8947cb8fd1c7f132f",
+    "git_commit": "39b9aea29e6476b2c7460d01f23a2e738a76c7d5"
+  },
+  "transformation": "Identical four-lag labels and exact baseline weights checked against frozen parent ledgers; stable groups collapsed to count/weight totals; changed groups retain multiplicities; 12 off-model witnesses assigned six local identity codes. Private source transformation script retained author-side."
+}

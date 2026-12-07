@@ -1,0 +1,179 @@
+{
+  "checked_date": "2026-12-07",
+  "evidence_level": "Primary documentary sources; AI-assisted visual and computational audit, not independent human validation.",
+  "sources": [
+    {
+      "id": "S01",
+      "title": "51 U.S.C. §30104: Baselines and cost controls",
+      "publisher": "US House of Representatives, Office of the Law Revision Counsel",
+      "url": "https://uscode.house.gov/us/usc/t51/s30104/",
+      "version_date": "Laws in effect through Public Law 119-149 (2026-11-23); consulted 2026-12-07",
+      "unit": "Eligible NASA major program; milestone and development-cost comparison against its Baseline Report",
+      "status": "KEEP",
+      "access": "Official current text opened and sections (a),(c),(d),(e),(f) read.",
+      "license": "US statutory text; public domain. Linked and paraphrased.",
+      "verified_use": "§30104(d)(1)(B): reasonable-cause milestone delay >=6 months; (d)(1)(A): development-cost estimate likely >=15% over Baseline Report. Only schedule branch executed.",
+      "limit": "A GAO original baseline or Table 9 replacement is not automatically the governing statutory Baseline Report. Notification history and timing were not established.",
+      "web_ref": "turn827985654view1"
+    },
+    {
+      "id": "S02",
+      "title": "NPR 7120.5F, with Change 4, Chapter 2",
+      "publisher": "NASA",
+      "url": "https://nodis3.gsfc.nasa.gov/displayDir.cfm?Internal_ID=N_PR_7120_005F_&page_name=Chapter2",
+      "version_date": "Effective 2021-08-03; expires 2027-02-03; consulted 2026-12-07",
+      "unit": "NASA program/project Agency Baseline Commitment and approved rebaseline",
+      "status": "KEEP",
+      "access": "Official current chapter opened; §§2.4.1.5, 2.4.1.8 checked.",
+      "license": "Official federal directive cited and linked; no NASA logos, illustrations or third-party material redistributed.",
+      "verified_use": "ABC and rebaseline context; supports retaining approval documents and versioned milestone definitions.",
+      "limit": "Do not substitute NPR development-cost rebaseline conditions for the statutory notification rule.",
+      "web_ref": "turn319023043view0"
+    },
+    {
+      "id": "S03",
+      "title": "NASA: Assessments of Major Projects, GAO-26-108556",
+      "publisher": "US Government Accountability Office",
+      "url": "https://www.gao.gov/products/gao-26-108556",
+      "data_url": "https://www.gao.gov/assets/gao-26-108556.pdf",
+      "version_date": "Published/released 2026-07-23; estimates generally as of January 2026, subject to explicit subsequent qualifications",
+      "unit": "18 projects in development; original and approved cost/schedule comparison records",
+      "status": "KEEP",
+      "access": "Official landing verified; exact 119-page PDF admitted from existing source archive; Tables 7-9 and 11 inspected visually at 150 dpi and text read.",
+      "sha256": "e6802a955c9fcd80f105867bbca3f702f258af205d43b2991b30e9fab99d2174",
+      "bytes": 14881023,
+      "license": "PDF printed vi states US government work not subject to copyright in the US; third-party images may have separate rights. This module distributes attributed derived table fields, no images.",
+      "verified_use": "Source cells, footnotes, approved anchors and baseline weights; source bindings preserved per row.",
+      "limit": "Not a current NASA operational system, physical-outcome audit or legal compliance evaluation.",
+      "web_ref": "turn356961474view1"
+    },
+    {
+      "id": "S04",
+      "title": "Preliminary Monthly Electric Generator Inventory (EIA-860M)",
+      "publisher": "US Energy Information Administration",
+      "url": "https://www.eia.gov/electricity/data/eia860m/",
+      "version_date": "Index consulted 2026-12-07; selected vintages Dec2022, Jun/Jul/Sep2023",
+      "unit": "Generating units at plants with combined nameplate capacity >=1 MW; parser uses the four standard tabs only",
+      "status": "KEEP",
+      "access": "Official index opened and four exact archived file URLs verified.",
+      "license": "Public-domain EIA data, attributed by source and vintage; see S05.",
+      "verified_use": "Archive identity, survey scope, provisional nature and revision of inventory records.",
+      "limit": "Inventory estimates are not capacity commitments; retrieval and Last-Modified do not prove first-publication dates; Puerto Rico-specific tabs excluded.",
+      "web_ref": "turn356961474view2"
+    },
+    {
+      "id": "S05",
+      "title": "Copyrights and Reuse",
+      "publisher": "US Energy Information Administration",
+      "url": "https://www.eia.gov/about/copyrights_reuse.php",
+      "version_date": "Consulted 2026-12-07",
+      "unit": "EIA data/files and permitted attribution",
+      "status": "KEEP",
+      "access": "Official policy opened.",
+      "license": "EIA government information products may be used/distributed with source and date acknowledgment; protected third-party material and trademarks have separate restrictions.",
+      "verified_use": "Reuse of attributed data and source-field extracts.",
+      "limit": "No EIA logo, trademark, photograph or contributed protected resource included.",
+      "web_ref": "turn827985654view0"
+    },
+    {
+      "id": "S06",
+      "title": "december_generator2022.xlsx",
+      "publisher": "US Energy Information Administration",
+      "url": "https://www.eia.gov/electricity/data/eia860m/archive/xls/december_generator2022.xlsx",
+      "version_date": "december 2022.xlsx",
+      "retrieval_utc": "2026-12-07T09:50:06.048913+00:00",
+      "last_modified": "Wed, 25 Jan 2023 21:08:06 GMT",
+      "unit": "Generator records across Operating, Planned, Retired, Canceled or Postponed standard tabs",
+      "status": "KEEP",
+      "access": "HTTP 200 direct official download; ZIP CRC, protocol SHA-256, schema and executable replay passed.",
+      "bytes": 9373381,
+      "sha256": "dfae882d0a5c082c0bf3a8701c87d31eaba7664267f95222b1a7a67eeada6a20",
+      "license": "Public-domain EIA data, attributed by source and inventory vintage under S05.",
+      "verified_use": "Fixed December 2022 H6 temporal-transfer case; source fields retained losslessly for parser replay.",
+      "limit": "Historical retrieval today, not an authenticated first-publication snapshot; December 2022 baseline had prior annual use."
+    },
+    {
+      "id": "S07",
+      "title": "june_generator2023.xlsx",
+      "publisher": "US Energy Information Administration",
+      "url": "https://www.eia.gov/electricity/data/eia860m/archive/xls/june_generator2023.xlsx",
+      "version_date": "june 2023.xlsx",
+      "retrieval_utc": "2026-12-07T09:50:06.049563+00:00",
+      "last_modified": "Tue, 25 Jul 2023 16:06:05 GMT",
+      "unit": "Generator records across Operating, Planned, Retired, Canceled or Postponed standard tabs",
+      "status": "KEEP",
+      "access": "HTTP 200 direct official download; ZIP CRC, protocol SHA-256, schema and executable replay passed.",
+      "bytes": 9632502,
+      "sha256": "a3ced50d8fff795c56123627a261604624113862b622c72d108c31a6df511e84",
+      "license": "Public-domain EIA data, attributed by source and inventory vintage under S05.",
+      "verified_use": "Fixed December 2022 H6 temporal-transfer case; source fields retained losslessly for parser replay.",
+      "limit": "Historical retrieval today, not an authenticated first-publication snapshot; December 2022 baseline had prior annual use."
+    },
+    {
+      "id": "S08",
+      "title": "july_generator2023.xlsx",
+      "publisher": "US Energy Information Administration",
+      "url": "https://www.eia.gov/electricity/data/eia860m/archive/xls/july_generator2023.xlsx",
+      "version_date": "july 2023.xlsx",
+      "retrieval_utc": "2026-12-07T09:50:06.050098+00:00",
+      "last_modified": "Wed, 23 Aug 2023 21:10:40 GMT",
+      "unit": "Generator records across Operating, Planned, Retired, Canceled or Postponed standard tabs",
+      "status": "KEEP",
+      "access": "HTTP 200 direct official download; ZIP CRC, protocol SHA-256, schema and executable replay passed.",
+      "bytes": 9671474,
+      "sha256": "9a7b3f4051f1edb55f4d6508a1b963d2b344d687de6ea464ac538f2929122510",
+      "license": "Public-domain EIA data, attributed by source and inventory vintage under S05.",
+      "verified_use": "Fixed December 2022 H6 temporal-transfer case; source fields retained losslessly for parser replay.",
+      "limit": "Historical retrieval today, not an authenticated first-publication snapshot; December 2022 baseline had prior annual use."
+    },
+    {
+      "id": "S09",
+      "title": "september_generator2023.xlsx",
+      "publisher": "US Energy Information Administration",
+      "url": "https://www.eia.gov/electricity/data/eia860m/archive/xls/september_generator2023.xlsx",
+      "version_date": "september 2023.xlsx",
+      "retrieval_utc": "2026-12-07T09:50:06.050525+00:00",
+      "last_modified": "Tue, 24 Oct 2023 15:58:12 GMT",
+      "unit": "Generator records across Operating, Planned, Retired, Canceled or Postponed standard tabs",
+      "status": "KEEP",
+      "access": "HTTP 200 direct official download; ZIP CRC, protocol SHA-256, schema and executable replay passed.",
+      "bytes": 9716365,
+      "sha256": "97f03360bd5d8d2741d47584eba4b9f004e100a5334c806a30dfd5d6f0891b86",
+      "license": "Public-domain EIA data, attributed by source and inventory vintage under S05.",
+      "verified_use": "Fixed December 2022 H6 temporal-transfer case; source fields retained losslessly for parser replay.",
+      "limit": "Historical retrieval today, not an authenticated first-publication snapshot; December 2022 baseline had prior annual use."
+    }
+  ],
+  "hold": [
+    {
+      "item": "NASA statutory development-cost trigger execution",
+      "reason": "Current comparable development-cost baseline not established; approved replacement LCC must not substitute for development cost."
+    },
+    {
+      "item": "Operational adoption or decision-outcome evaluation",
+      "reason": "No institutional deployment, decision logs or stakeholder outcome evidence supplied."
+    },
+    {
+      "item": "Source-independent validation",
+      "reason": "New EIA observations come from the same source; 136 generator identities overlap. GAO case translates existing evidence."
+    },
+    {
+      "item": "GAO 2025 holdout",
+      "reason": "Earlier lineage contains historical GAO transcriptions; no claim of blind/unseen holdout made."
+    }
+  ],
+  "remove": [
+    {
+      "item": "50% as government trigger",
+      "reason": "No such rule established; 50% remains only an illustrative fraction threshold for EIA comparisons."
+    },
+    {
+      "item": "Notification noncompliance or new statutory breach",
+      "reason": "Not inferable from cross-sectional GAO dates without controlling baseline and notification history."
+    },
+    {
+      "item": "Prospective preregistration or independent physical validation",
+      "reason": "Case selected retrospectively; freeze preceded new row inspection only."
+    }
+  ]
+}

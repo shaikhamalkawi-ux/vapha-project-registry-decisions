@@ -1,0 +1,27 @@
+{
+  "release": "R51-SR1",
+  "date": "2026-12-07",
+  "source_policy": "Explicit field projection and selected code, not wholesale private archive release.",
+  "projection_rules": {
+    "clinical": [
+      "cohort",
+      "enrollment",
+      "first_post_roster",
+      "history_date_unverified_semantics",
+      "last_update_post",
+      "last_update_submit_date",
+      "nct_id",
+      "overall_status",
+      "phases",
+      "primary_completion_date",
+      "sponsor_class",
+      "study_completion_date",
+      "study_first_post",
+      "study_start_date",
+      "study_type",
+      "version"
+    ],
+    "uk": "project ID, department, source cell locator, approved end-date and positive baseline-cost fields",
+    "EIA": "public generator identifiers, fixed weights, classified states and worksheet locators"
+  }
+}

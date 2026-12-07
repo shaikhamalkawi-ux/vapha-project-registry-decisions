@@ -1,0 +1,30 @@
+{
+  "origin": "R14/R16 selected normalized EIA fields; frozen baseline status, monthly outcomes and HTTP metadata",
+  "archive_sha256": {
+    "R14": "efb2944c1fb7e0cbf59a1fe2fc7c68a5fdaf1c28acfdd0ee48e26c171c49651d",
+    "R16": "2e555439055532752e15286a6b1d0e27263991c118d78bb46ae8af5dcd64336f"
+  },
+  "panel_rows": 14954,
+  "files": [
+    {
+      "path": "inputs/baseline_stage.csv",
+      "sha256": "f1e5796e1b09c335b292cbd6fb8e6b9f8b41704158cb92d2631726577af2ea97",
+      "bytes": 160638
+    },
+    {
+      "path": "inputs/forecast_panel.csv.gz",
+      "sha256": "872c5a9c193530e8287174d456b85ccbaa875ce049d7ab8784476b95370d7ca8",
+      "bytes": 107143
+    },
+    {
+      "path": "inputs/http_metadata_chronology.csv",
+      "sha256": "0588ba024142ff98c3e1fac9e58892fa2fb41eada0274672f5c57a0873781a2a",
+      "bytes": 6570
+    },
+    {
+      "path": "inputs/training_admission.csv",
+      "sha256": "e82046b1ab0e7df7c7c912cfe6725608c812b09bed9a8e65ad34d7fc2cc9438a",
+      "bytes": 587
+    }
+  ]
+}

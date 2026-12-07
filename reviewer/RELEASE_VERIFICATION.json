@@ -1,0 +1,85 @@
+{
+  "status": "PASS",
+  "version": "R51-SR1",
+  "python": "3.12.16",
+  "release_files_verified": 290,
+  "modules": [
+    {
+      "module": "aggregate",
+      "exit_code": 0,
+      "log": "run_logs/aggregate.txt"
+    },
+    {
+      "module": "ledger",
+      "exit_code": 0,
+      "log": "run_logs/ledger.txt"
+    },
+    {
+      "module": "monthly",
+      "exit_code": 0,
+      "log": "run_logs/monthly.txt"
+    },
+    {
+      "module": "effect_robustness",
+      "exit_code": 0,
+      "log": "run_logs/effect_robustness.txt"
+    },
+    {
+      "module": "institutional",
+      "exit_code": 0,
+      "log": "run_logs/institutional.txt"
+    },
+    {
+      "module": "temporal_transfer",
+      "exit_code": 0,
+      "log": "run_logs/temporal_transfer.txt"
+    },
+    {
+      "module": "uk",
+      "exit_code": 0,
+      "log": "run_logs/uk.txt"
+    },
+    {
+      "module": "clinical",
+      "exit_code": 0,
+      "log": "run_logs/clinical.txt"
+    },
+    {
+      "module": "matched_abstention",
+      "exit_code": 0,
+      "log": "run_logs/matched_abstention.txt"
+    },
+    {
+      "module": "mathematics",
+      "exit_code": 0,
+      "log": "run_logs/mathematics.txt"
+    },
+    {
+      "module": "legacy_full",
+      "exit_code": 0,
+      "log": "run_logs/legacy_full.txt"
+    }
+  ],
+  "ledger_reference_tables": [
+    "card_point_comparison.csv",
+    "card_reconciliation.csv",
+    "label_transition_audit.csv",
+    "same_vintage_summary.csv",
+    "temporal_path_comparison.csv",
+    "temporal_summary.csv",
+    "threshold_partitions.csv"
+  ],
+  "matched_abstention_reference_tables": [
+    "policy_paths.csv",
+    "policy_summary.csv",
+    "threshold_partitions.csv"
+  ],
+  "institutional_transfer_files_unchanged": 13,
+  "mathematical_assertions": 296506,
+  "predictive_refit": true,
+  "gem_original_source_replay": false,
+  "browser_tests": "archived code and logs supplied; not run",
+  "eia_22_original_workbooks": "optional parser supplied; not run by this command",
+  "scope": "Selected-field, derived-label and aggregate calculations; not independent institutional or outcome validation.",
+  "run_date": "2026-12-07"
+}

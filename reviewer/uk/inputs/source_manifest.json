@@ -1,0 +1,134 @@
+[
+  {
+    "department": "MOD",
+    "year": "2022",
+    "sha256": "3e6af78efb9ba1f55ac5c4763f59179b1011ace7629ae0d589b7cc760f8b16b4",
+    "bytes": "31129",
+    "local_filename": "MOD_Government_Major_Projects_Portfolio_Data_March_2022.xls.xlsx",
+    "local_sha256": "3e6af78efb9ba1f55ac5c4763f59179b1011ace7629ae0d589b7cc760f8b16b4",
+    "sha256_match": "PASS",
+    "identity_rows": "52",
+    "header_match": "PASS"
+  },
+  {
+    "department": "MOD",
+    "year": "2023",
+    "sha256": "9c05a1b3b896b39c0c9fe8f6bf48487558dbb3abee0eb54dd8017313e8d56129",
+    "bytes": "32355",
+    "local_filename": "MOD_Government_Major_Projects_Portofolio_Data_March_2023.xls.xlsx",
+    "local_sha256": "9c05a1b3b896b39c0c9fe8f6bf48487558dbb3abee0eb54dd8017313e8d56129",
+    "sha256_match": "PASS",
+    "identity_rows": "52",
+    "header_match": "PASS"
+  },
+  {
+    "department": "MOD",
+    "year": "2024",
+    "sha256": "494dd4556da5d80781cba5e98a97c8f53ed94c7d3852b8061c27d1be55f8447b",
+    "bytes": "38408",
+    "local_filename": "MOD_Government_Major_Projects_Portofolio_AR_Data_March_2024.xlsx",
+    "local_sha256": "494dd4556da5d80781cba5e98a97c8f53ed94c7d3852b8061c27d1be55f8447b",
+    "sha256_match": "PASS",
+    "identity_rows": "49",
+    "header_match": "PASS"
+  },
+  {
+    "department": "DFT",
+    "year": "2022",
+    "sha256": "4a57d22368f79c397881048404c9c5a9c1bc37bd697d12f7418dfb59d9f68673",
+    "bytes": "25584",
+    "local_filename": "DFT_Government_Major_Projects_Portfolio_Data_March_2022.xls.xlsx",
+    "local_sha256": "4a57d22368f79c397881048404c9c5a9c1bc37bd697d12f7418dfb59d9f68673",
+    "sha256_match": "PASS",
+    "identity_rows": "22",
+    "header_match": "PASS"
+  },
+  {
+    "department": "DFT",
+    "year": "2023",
+    "sha256": "9228025e290a596e8e4b7aa4196fc7acdd84a129a4fb010e630633c85ac7cb9b",
+    "bytes": "25755",
+    "local_filename": "DFT_Government_Major_Projects_Portofolio_Data_March_2023.xls.xlsx",
+    "local_sha256": "9228025e290a596e8e4b7aa4196fc7acdd84a129a4fb010e630633c85ac7cb9b",
+    "sha256_match": "PASS",
+    "identity_rows": "23",
+    "header_match": "PASS"
+  },
+  {
+    "department": "DFT",
+    "year": "2024",
+    "sha256": "bfca646741fde299e7285e9c79c6d0b7f0e5e1596ccc9e644b4a6507073a1367",
+    "bytes": "20449",
+    "local_filename": "DFT_Government_Major_Projects_Portofolio_AR_Data_March_2024.xlsx",
+    "local_sha256": "bfca646741fde299e7285e9c79c6d0b7f0e5e1596ccc9e644b4a6507073a1367",
+    "sha256_match": "PASS",
+    "identity_rows": "19",
+    "header_match": "PASS"
+  },
+  {
+    "department": "DHSC",
+    "year": "2022",
+    "sha256": "e40c45f57fc93089cf663648c7fbfe4c4b22a6be2b204c17317e87dec70e0aaa",
+    "bytes": "12728",
+    "local_filename": "DHSC_Government_Major_Projects_Portfolio_Data_March_2022.xls.xlsx",
+    "local_sha256": "e40c45f57fc93089cf663648c7fbfe4c4b22a6be2b204c17317e87dec70e0aaa",
+    "sha256_match": "PASS",
+    "identity_rows": "9",
+    "header_match": "PASS"
+  },
+  {
+    "department": "DHSC",
+    "year": "2023",
+    "sha256": "7001e111412d5266fe1e0c2d5f08149c014acc8ef5393dc513cdb341fab9f75f",
+    "bytes": "12926",
+    "local_filename": "DHSC_Government_Major_Projects_Portofolio_Data_March_2023.xls.xlsx",
+    "local_sha256": "7001e111412d5266fe1e0c2d5f08149c014acc8ef5393dc513cdb341fab9f75f",
+    "sha256_match": "PASS",
+    "identity_rows": "8",
+    "header_match": "PASS"
+  },
+  {
+    "department": "DHSC",
+    "year": "2024",
+    "sha256": "51ad1cfa0fba450e0e513c3e78dfae60cca409a1bb1175d49f5804ca6ce2cedf",
+    "bytes": "15221",
+    "local_filename": "DHSC_Government_Major_Projects_Portofolio_AR_Data_March_2024.xlsx",
+    "local_sha256": "51ad1cfa0fba450e0e513c3e78dfae60cca409a1bb1175d49f5804ca6ce2cedf",
+    "sha256_match": "PASS",
+    "identity_rows": "11",
+    "header_match": "PASS"
+  },
+  {
+    "department": "HMRC",
+    "year": "2022",
+    "sha256": "fac2b51ced4405f9ec245e847d491d5c77133f4c69c08e6ace399308fd5a91ab",
+    "bytes": "20474",
+    "local_filename": "HMRC_Government_Major_Projects_Portfolio_Data_March_2022.xls.xlsx",
+    "local_sha256": "fac2b51ced4405f9ec245e847d491d5c77133f4c69c08e6ace399308fd5a91ab",
+    "sha256_match": "PASS",
+    "identity_rows": "19",
+    "header_match": "PASS"
+  },
+  {
+    "department": "HMRC",
+    "year": "2023",
+    "sha256": "23c09f3fcb6b982319b59c0bb2452db3d1afe94e81f64a4136b64f045e524380",
+    "bytes": "25932",
+    "local_filename": "HMRC_Government_Major_Projects_Portofolio_Data_March_2023.xls.xlsx",
+    "local_sha256": "23c09f3fcb6b982319b59c0bb2452db3d1afe94e81f64a4136b64f045e524380",
+    "sha256_match": "PASS",
+    "identity_rows": "21",
+    "header_match": "PASS"
+  },
+  {
+    "department": "HMRC",
+    "year": "2024",
+    "sha256": "946bb8c07c3b38110fc9fbabd9f99532344c7ab6d303406023b43a18fe2da33b",
+    "bytes": "17693",
+    "local_filename": "HMRC_Government_Major_Projects_Portofolio_AR_Data_March_2024.xlsx",
+    "local_sha256": "946bb8c07c3b38110fc9fbabd9f99532344c7ab6d303406023b43a18fe2da33b",
+    "sha256_match": "PASS",
+    "identity_rows": "13",
+    "header_match": "PASS"
+  }
+]

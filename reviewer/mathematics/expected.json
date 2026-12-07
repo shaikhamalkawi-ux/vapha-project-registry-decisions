@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "scope": "exhaustive small synthetic formal checks, not new source data, empirical replication or independent human review",
+  "assertions": {
+    "weighted_hull": 7260,
+    "width": 7260,
+    "paired_contrast": 7260,
+    "paired_Brier": 7260,
+    "minimum_width": 16652,
+    "threshold_boundary": 47928,
+    "point_rule": 44628,
+    "directional_budget": 95856,
+    "conditional_ratio_undefined": 39,
+    "conditional_ratio_sharp": 3576,
+    "reversal": 7000,
+    "extra_vintage_loss": 7000,
+    "extra_vintage_opposite": 7000,
+    "direct_edit_reachability": 20439,
+    "joint_pattern_support": 17344,
+    "hull_not_continuous": 1,
+    "upper_tie_unresolved": 1,
+    "lower_tie_certified": 1,
+    "zero_threshold": 1
+  },
+  "total": 296506
+}

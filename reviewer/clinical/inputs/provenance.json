@@ -1,0 +1,12 @@
+{
+  "source": "ClinicalTrials.gov archived response fields",
+  "acquisition_run": "20261204T045935646937Z",
+  "selected_studies": 300,
+  "selected_versions": 1889,
+  "reported_manifest_sha256": "864207901351865860b23366c712db5a178bb9bfcaade6d65e4c921043b8a7a8",
+  "preserved_manifest_sha256": "9ab6b61fbccd22b2d0c09ccc5253e312bd8f398f9e394a25b13e323b6f77fc7c",
+  "manifest_discrepancy_status": "cause not established",
+  "public_projection": "selected registry fields; no original response ZIPs or contact fields",
+  "flag_scope": "14 flagged versions in 11 studies; version flags re-extracted from those 11 archived histories and reconciled to the frozen 300-study diagnostic counts",
+  "historic_clock": "recorded posting/submission dates; not independent proof of historical public accessibility"
+}

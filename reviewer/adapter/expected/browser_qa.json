@@ -1,0 +1,9 @@
+{
+  "engine_cases": 7086,
+  "gate_truth_table_cases": 448,
+  "ui_assertions": 21,
+  "browser": "Chromium",
+  "page_errors": [],
+  "source": "actual browser set_content; local offline HTML",
+  "scope": "Automated functional checks, not human usability or decision effectiveness"
+}

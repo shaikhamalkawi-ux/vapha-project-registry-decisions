@@ -1,0 +1,27 @@
+{
+  "access_mode": "requires original provider files; exact historical bytes are specified",
+  "records": [
+    {
+      "filename": "Global Integrated Power August 2026.xlsx",
+      "url": "https://raw.githubusercontent.com/GlobalEnergyMonitor/gipt-dashboard/06587e9b6c4e332e646347f6e62af54b10df5ef3/Global%20Integrated%20Power%20August%202026.xlsx",
+      "source_page": "https://github.com/GlobalEnergyMonitor/gipt-dashboard/blob/06587e9b6c4e332e646347f6e62af54b10df5ef3/Global%20Integrated%20Power%20August%202026.xlsx",
+      "snapshot": "2026-08",
+      "publisher": "GEM or named repository mirror",
+      "retrieved_utc": "2026-12-03T08:51:22.101253+00:00",
+      "sha256": "8a5b3c361b195cbe1cb1430d42e6f557f765e528d4ccbe4574c0e0edd1c4a421",
+      "size": "28785579"
+    },
+    {
+      "filename": "Global-Solar-Power-Tracker-February-2026.xlsx",
+      "url": "https://raw.githubusercontent.com/GlobalEnergyMonitor/gipt-dashboard/06587e9b6c4e332e646347f6e62af54b10df5ef3/Global-Solar-Power-Tracker-February-2026.xlsx",
+      "source_page": "https://github.com/GlobalEnergyMonitor/gipt-dashboard/blob/06587e9b6c4e332e646347f6e62af54b10df5ef3/Global-Solar-Power-Tracker-February-2026.xlsx",
+      "snapshot": "2026-02",
+      "publisher": "GEM or named repository mirror",
+      "retrieved_utc": "2026-12-03T08:51:28.186470+00:00",
+      "sha256": "99f44fd162faff436cbc7c1edf7a8a486c4e32746a9786778362ca4688d39959",
+      "size": "16516689"
+    }
+  ],
+  "raw_workbooks_included": false,
+  "record_level_projections_included": false
+}

@@ -1,0 +1,115 @@
+{
+  "protocol_id": "EIA_TEMPORAL_TRANSFER_2022DEC_H6_V1",
+  "frozen_utc": "2026-12-07T09:58:15.393712+00:00",
+  "source_rows_opened_before_freeze": false,
+  "authorization": "Parent approved fixed earlier temporal-transfer case after lineage review on 2026-12-07.",
+  "selection_reason": "Earliest complete preceding six-month cohort with official original files obtained: December 2022 baseline, June/July/September 2023 readouts.",
+  "design": "One retrospectively selected temporal-transfer cohort; not prospective preregistration or source-independent validation.",
+  "baseline": "2022-12",
+  "horizon_months": 6,
+  "readouts": {
+    "0": "2023-06",
+    "1": "2023-07",
+    "3": "2023-09"
+  },
+  "freeze": {
+    "population": "Unique plant-ID/generator-ID record in four standard tabs, Planned at baseline, operation month in Jan-Jun 2023, nonnegative valid baseline nameplate MW; missing technology retained and classified unresolved.",
+    "classify": "Frozen R23 primary logic: exact ID and technology matching; operating within original window=P; planned/canceled or dated operation after horizon but by readout=N; absent, duplicate, changed/missing technology, invalid/before-baseline date, or other sheet=U.",
+    "estimands": [
+      "count",
+      "fixed baseline nameplate MW"
+    ],
+    "uncertainty": "All binary completions of unresolved labels; exact rational arithmetic; shared labels for metric contrasts.",
+    "outputs": [
+      "source-field ledger",
+      "six marginal bounds",
+      "three sharp shared-label contrasts",
+      "three pairwise 3x3 transition tables",
+      "all-threshold persistent opposition interval",
+      "illustrative fixed 50% states",
+      "generator-ID overlap with existing panel"
+    ],
+    "threshold_policy": "No tuning. Report full exact threshold intervals; 50% is an illustrative existing threshold, not an EIA decision rule.",
+    "negative_findings": "Retain all results including absence of forced opposition, loss of support, or nonmonotonic missingness.",
+    "no_pooling": "Do not add to original 26 cohorts or 54 paths; no retraining or refitting.",
+    "scope": "Four standard workbook tabs only; Puerto Rico-specific tabs omitted consistently with parent."
+  },
+  "lineage": {
+    "primary_ledger_sha256": "e1918a1c7b19d43966c50e30794e59d617120f5d732e1bacf8f55435d7790b9b",
+    "primary_baselines": [
+      "2023-12",
+      "2024-03",
+      "2024-06",
+      "2024-09",
+      "2024-12",
+      "2025-03",
+      "2025-06",
+      "2025-09",
+      "2025-12",
+      "2026-03"
+    ],
+    "primary_readouts": [
+      "2024-03",
+      "2024-04",
+      "2024-06",
+      "2024-07",
+      "2024-09",
+      "2024-10",
+      "2024-12",
+      "2025-01",
+      "2025-03",
+      "2025-04",
+      "2025-06",
+      "2025-07",
+      "2025-09",
+      "2025-10",
+      "2025-12",
+      "2026-01",
+      "2026-03",
+      "2026-04",
+      "2026-06",
+      "2026-07",
+      "2026-09"
+    ],
+    "R23_manifest_sha256": "c7c6f2ff7fcfe6e57c285fd8bca0e1088d02b32de52dacaa624d3d339bf9c1ab",
+    "R23_manifest_files": 22,
+    "prior_use": "December 2022 used in annual comparisons. Selected 2023 monthly readings absent from fixed primary and forecasting panels.",
+    "claim_limit": "No claim of unseen sector, independent physical outcomes, or project ignorance."
+  },
+  "sources": [
+    {
+      "filename": "december_generator2022.xlsx",
+      "url": "https://www.eia.gov/electricity/data/eia860m/archive/xls/december_generator2022.xlsx",
+      "sha256": "dfae882d0a5c082c0bf3a8701c87d31eaba7664267f95222b1a7a67eeada6a20",
+      "bytes": 9373381,
+      "retrieval_utc": "2026-12-07T09:50:06.048913+00:00",
+      "last_modified": "Wed, 25 Jan 2023 21:08:06 GMT"
+    },
+    {
+      "filename": "june_generator2023.xlsx",
+      "url": "https://www.eia.gov/electricity/data/eia860m/archive/xls/june_generator2023.xlsx",
+      "sha256": "a3ced50d8fff795c56123627a261604624113862b622c72d108c31a6df511e84",
+      "bytes": 9632502,
+      "retrieval_utc": "2026-12-07T09:50:06.049563+00:00",
+      "last_modified": "Tue, 25 Jul 2023 16:06:05 GMT"
+    },
+    {
+      "filename": "july_generator2023.xlsx",
+      "url": "https://www.eia.gov/electricity/data/eia860m/archive/xls/july_generator2023.xlsx",
+      "sha256": "9a7b3f4051f1edb55f4d6508a1b963d2b344d687de6ea464ac538f2929122510",
+      "bytes": 9671474,
+      "retrieval_utc": "2026-12-07T09:50:06.050098+00:00",
+      "last_modified": "Wed, 23 Aug 2023 21:10:40 GMT"
+    },
+    {
+      "filename": "september_generator2023.xlsx",
+      "url": "https://www.eia.gov/electricity/data/eia860m/archive/xls/september_generator2023.xlsx",
+      "sha256": "97f03360bd5d8d2741d47584eba4b9f004e100a5334c806a30dfd5d6f0891b86",
+      "bytes": 9716365,
+      "retrieval_utc": "2026-12-07T09:50:06.050525+00:00",
+      "last_modified": "Tue, 24 Oct 2023 15:58:12 GMT"
+    }
+  ],
+  "parser_sha256": "cb2f64b855d00cc3fcc697eee21e1790e982a1b5529bd9e3d0b3c2bcccaad097",
+  "primary_logic_sha256": "5fe368a5d948eed90eacc471ca26328751711ddc496964c27bb30f89c31ae328"
+}

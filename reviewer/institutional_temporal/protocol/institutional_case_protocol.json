@@ -1,0 +1,71 @@
+{
+  "protocol_id": "GAO_2026_SIX_MONTH_DOCUMENTARY_TRIAGE_V1",
+  "frozen_utc": "2026-12-07T09:58:15.393712+00:00",
+  "design_status": "Retrospective institutional translation of existing admitted GAO evidence; labels already known.",
+  "purpose": "Map six-month project schedule comparisons to a reproducible document-review queue and named evidence requests.",
+  "unit": "18 projects in GAO-26-108556 Table 11; CCP Boeing/SpaceX excluded because Table 8 reports no equivalent baseline.",
+  "event": "Current committed key milestone at least six calendar months later than a specified comparison anchor.",
+  "anchors": [
+    "original KDP-C/equivalent milestone",
+    "latest approved milestone in Table 9 when available; otherwise original comparator with legal baseline identity still to be verified"
+  ],
+  "qualifications": [
+    "Canceled EPFD = HOLD",
+    "Paused/stopped Gateway, ML2, SLS Block 1B = HOLD",
+    "HLS and SEP schedules under review = HOLD",
+    "Roman uses committed May 2027 readiness; August 2026 target recorded separately",
+    "Unfinalized development-cost revisions for LBFD/NEO/Roman do not erase valid schedule comparisons"
+  ],
+  "actions": {
+    "P": "REVIEW_COMPARISON: documented >=6-month comparison; retrieve governing Baseline Report, milestone mapping and prior notification records before any legal or operational conclusion.",
+    "N": "BELOW_COMPARISON: documented <6-month comparison only; retain baseline/date provenance, not a certificate of compliance.",
+    "U": "HOLD_DOCUMENTS: listed qualifications prevent a supported classification; request project-specific status/scope/schedule evidence."
+  },
+  "weights": [
+    "one per project",
+    "original baseline life-cycle cost, USD million",
+    "original baseline development cost, USD million"
+  ],
+  "outputs": [
+    "18 project cards",
+    "literal vs qualified action counts and weight shares",
+    "original vs approved-comparator month shifts",
+    "named missing-document queue",
+    "source links, printed/physical pages, hash and visual inspection evidence"
+  ],
+  "institutional_alignment": "51 USC 30104(d)(1)(B) uses a 6-month-or-more milestone delay relative to the Baseline Report, with reasonable-cause and notification conditions. This card identifies documentary review priorities only.",
+  "legal_guard": "Original or Table 9 approved comparison anchors are not asserted to be the current statutory Baseline Report. No determination of NASA notification compliance, new breach, or avoided loss is made.",
+  "cost_branch": "HOLD: current comparable approved development-cost baselines and governing documents are not established by Tables 7-9; replacement LCC is not substituted for development cost.",
+  "no_portfolio_rule": "No 50% portfolio trigger is attributed to law or NASA.",
+  "source": {
+    "url": "https://www.gao.gov/assets/gao-26-108556.pdf",
+    "publication_date": "2026-07-23",
+    "data_reference": "generally January 2026, subject to explicit source qualifications",
+    "sha256": "e6802a955c9fcd80f105867bbca3f702f258af205d43b2991b30e9fab99d2174",
+    "tables": {
+      "7": {
+        "printed": 95,
+        "physical": 103
+      },
+      "8": {
+        "printed": 96,
+        "physical": 104
+      },
+      "9": {
+        "printed": 97,
+        "physical": 105
+      },
+      "11": {
+        "printed": [
+          101,
+          102
+        ],
+        "physical": [
+          109,
+          110
+        ]
+      }
+    },
+    "visual_review": "AI visual inspection of all five pages at 150 dpi on 2026-12-07; not independent human transcription review."
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "status": "PASS",
+  "protocol_sha256": "8cf1c22c82c0c1e386b71316e6698c5dc69a28689c9a69a86970085a93111f1b",
+  "source_fields_sha256": "37af3442caa565a852400cb01db643d74634115ff3b80fc8b053b7e76f40f3f8",
+  "source_fields_gzip_sha256": "3abbbfd0201a20b7d750cab7cf21cc134ea90046253ddb686efe3cf0069863eb",
+  "source_fields_gzip_mtime": 0,
+  "records": 1413,
+  "marginal_bounds": 6,
+  "sharp_contrasts": 3,
+  "sharp_witness_checks": [
+    {
+      "lag": 0,
+      "extremum": "lower",
+      "constructed_exact": "14124263/134494050",
+      "target_exact": "14124263/134494050",
+      "status": "PASS"
+    },
+    {
+      "lag": 0,
+      "extremum": "upper",
+      "constructed_exact": "10570016/67247025",
+      "target_exact": "10570016/67247025",
+      "status": "PASS"
+    },
+    {
+      "lag": 1,
+      "extremum": "lower",
+      "constructed_exact": "2528632/22415675",
+      "target_exact": "2528632/22415675",
+      "status": "PASS"
+    },
+    {
+      "lag": 1,
+      "extremum": "upper",
+      "constructed_exact": "6956361/44831350",
+      "target_exact": "6956361/44831350",
+      "status": "PASS"
+    },
+    {
+      "lag": 3,
+      "extremum": "lower",
+      "constructed_exact": "2528632/22415675",
+      "target_exact": "2528632/22415675",
+      "status": "PASS"
+    },
+    {
+      "lag": 3,
+      "extremum": "upper",
+      "constructed_exact": "6956361/44831350",
+      "target_exact": "6956361/44831350",
+      "status": "PASS"
+    }
+  ],
+  "transition_conservation": "PASS",
+  "baseline_technology_missing": 0,
+  "scope": "Executable consistency and exact arithmetic; not independent human validation."
+}

@@ -1,0 +1,48 @@
+{
+  "all_records": {
+    "cohort_record_instances": 14954,
+    "distinct_generator_keys": 2343,
+    "repeated_instance_MW_exact": "10760143/10",
+    "distinct_key_sum_min_baseline_MW_exact": "871337/5",
+    "distinct_key_sum_max_baseline_MW_exact": "1758141/10",
+    "distinct_keys_with_baseline_weight_variation": 56,
+    "interpretation": "Repeated cohort appearances and baseline weights; neither national unique installed capacity nor lost capacity."
+  },
+  "off_endpoint_records": {
+    "cohort_record_instances": 12,
+    "distinct_generator_keys": 6,
+    "repeated_instance_MW_exact": "1707/5",
+    "distinct_key_sum_min_baseline_MW_exact": "1197/10",
+    "distinct_key_sum_max_baseline_MW_exact": "1197/10",
+    "distinct_keys_with_baseline_weight_variation": 0,
+    "interpretation": "Repeated cohort appearances and baseline weights; neither national unique installed capacity nor lost capacity."
+  },
+  "time_block_counts": {
+    "early_cohorts": 17,
+    "later_cohorts": 9,
+    "unique_early": 1621,
+    "unique_later": 1577,
+    "shared": 855,
+    "later_not_early": 722
+  },
+  "technology_categories": [
+    "",
+    "All Other",
+    "Batteries",
+    "Conventional Hydroelectric",
+    "Geothermal",
+    "Landfill Gas",
+    "Natural Gas Fired Combined Cycle",
+    "Natural Gas Fired Combustion Turbine",
+    "Natural Gas Internal Combustion Engine",
+    "Natural Gas Steam Turbine",
+    "Nuclear",
+    "Offshore Wind Turbine",
+    "Onshore Wind Turbine",
+    "Other Natural Gas",
+    "Other Waste Biomass",
+    "Petroleum Liquids",
+    "Solar Photovoltaic",
+    "Wood/Wood Waste Biomass"
+  ]
+}

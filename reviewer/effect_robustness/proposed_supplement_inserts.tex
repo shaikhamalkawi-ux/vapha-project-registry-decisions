@@ -1,0 +1,85 @@
+\section{Magnitude and composition sensitivity of intermediate-readout certificate loss}\label{sec:sr1-magnitude}
+The extension below uses the admitted four-readout EIA panel without changing its cohort definitions, labels, baseline weights, or completion set. A retrospective analysis protocol was frozen before the new derived calculations, after the previously reported aggregate result was known. Exact arithmetic independently reproduced all 156 original cards, all 52 intermediate interval pairs, and the archived loss geometry. A separate compact implementation reproduced the endpoint-model results. This is arithmetic reproduction from the admitted labels, not a new extraction of the monthly workbooks.
+
+\paragraph{Magnitude and target relevance.}
+The primary reference is a common certificate at the three original readouts (lags 0, 1, and 3); loss occurs where lag 2 is unresolved. The 52 paths are two metrics for 26 overlapping cohorts. Eleven affected paths belong to seven cohorts. Table~\ref{tab:sr1-magnitude} separates the all-path mean from summaries conditional on a positive lost-domain width. Percentage points describe lengths on the threshold scale. They are not decision-error probabilities. The affected-only interquartile range is 0.1128--0.1924 percentage points (type-7 descriptive quantiles); the largest three paths account for 41.79\% of summed lost-domain length. No original path develops an opposite-side certificate anywhere in the threshold domain.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Original-portfolio loss magnitudes. ``Affected mean'' and median condition on positive loss; all-path means retain zero-loss paths. Combined rows give equal descriptive weight to the two metrics and do not represent independent observations. Widths are percentage points.}\label{tab:sr1-magnitude}
+\begin{tabular}{llrrrrrr}
+\toprule
+Reference & Metric & Paths & Affected & All mean & Affected mean & Median & Maximum\\
+\midrule
+Three readouts & Count & 26 & 4 & 0.0291 & 0.1891 & 0.1921 & 0.2551\\
+Three readouts & MW & 26 & 7 & 0.0389 & 0.1445 & 0.1426 & 0.2716\\
+Three readouts & Combined & 52 & 11 & 0.0340 & 0.1607 & 0.1483 & 0.2716\\
+Endpoint pair & Count & 26 & 7 & 0.0513 & 0.1905 & 0.1848 & 0.2551\\
+Endpoint pair & MW & 26 & 9 & 0.0704 & 0.2033 & 0.1483 & 0.5240\\
+Endpoint pair & Combined & 52 & 16 & 0.0608 & 0.1977 & 0.1727 & 0.5240\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The 12 all-three loss components are disjoint in this panel; their union has length 1.7675 percentage points. Full exact interval lists, including endpoint inclusion, are released in \texttt{threshold\_intervals.csv}. The nearest component to 50\% is the September-2025 H3 MW interval $(50.0463\%,50.1550\%]$, so none contains the original illustrative target. All 48 original common certificates at 50\% remain certified. On the predeclared display grid $0\%,5\%,\ldots,100\%$, only 45\% encounters loss (one path); this grid has no asserted policy meaning. The previously selected 51.8\% illustration also encounters one loss, while 56\% does not under the three-readout reference. Exact full-domain analysis remains primary.
+
+Multiplying a path's lost-domain width by its fixed denominator gives a numerator-scale equivalent: one generator-count unit for each of the four affected count paths and 33.7--110.1 baseline-MW units for the seven affected MW paths. These quantities are certification-margin scales, not physical lost capacity. The underlying label audit contains 62 changes from lag 1 to 2 and 54 from lag 2 to 3. Its 12 off-endpoint record instances represent six distinct generator keys and 341.4 repeated-instance baseline MW; the six distinct keys have 119.7 baseline MW in their observed appearances. Repeated cohorts must not be added as distinct installed capacity.
+
+\paragraph{Temporal and horizon sensitivity.}
+The prespecified time split uses the final original readout: before January 2026 versus January 2026 onward. The blocks contain 17 and nine cohorts and share 855 generator keys (of 1,621 and 1,577 unique keys respectively). Excluding every earlier-block key from the later cohorts leaves 2,288 cohort-record instances and 722 distinct keys; all nine later cohorts retain positive count and MW support. The resulting five affected paths show that loss persists after this exclusion, but the changed subpopulation and shared reporting sources prevent an independent-validation interpretation. The strong difference between early and later results also limits any stable-frequency claim (Table~\ref{tab:sr1-robustness}). Only three of ten intermediate reporting months show loss: February 2025 (1/6 paths), February 2026 (5/6), and August 2026 (5/6); the other seven months contribute zero.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Descriptive three-readout loss by horizon and time block. Original portfolios and the identity-purged later subpopulation are distinct estimands. All means retain zero-loss paths. No listed group has loss or opposite-side certification at 50\%.}\label{tab:sr1-robustness}
+\begin{tabular}{lrrrrr}
+\toprule
+Group & Cohorts & Paths & Affected & All mean (pp) & Affected mean (pp)\\
+\midrule
+Original H3 & 10 & 20 & 4 & 0.0424 & 0.2118\\
+Original H6 & 9 & 18 & 3 & 0.0222 & 0.1335\\
+Original H12 & 7 & 14 & 4 & 0.0371 & 0.1299\\
+Final readout before 2026 & 17 & 34 & 1 & 0.0026 & 0.0873\\
+Final readout from 2026 & 9 & 18 & 10 & 0.0933 & 0.1680\\
+Later, earlier keys excluded & 9 & 18 & 5 & 0.0763 & 0.2746\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+All three horizon groups contain loss, but their units overlap heavily: the H3/H6, H3/H12, and H6/H12 groups share 1,870, 1,670, and 1,814 generator keys respectively. Group/complement summaries and every baseline-year stratum are provided in the released tables; they are descriptive transport sensitivities, not train/test performance estimates.
+
+\paragraph{Portfolio composition.}
+Every recorded baseline technology was retained, including the missing-label category. Technology-specific portfolios and all leave-one-technology-out portfolios preserve each remaining record's labels and baseline weight at all four readouts. Table~\ref{tab:sr1-technology} reports all categories, including zero results. Technology-specific support is restricted only by an empty or zero denominator, as recorded in \texttt{technology\_support.csv}. These changes define different portfolios; they do not isolate causal technology effects.
+
+\begin{table}[htbp]
+\centering\scriptsize
+\caption{Complete technology sensitivity, combining count and MW paths with equal descriptive weight. ``Only'' restricts each cohort to that technology; ``without'' removes it. Affected counts refer to three-readout loss. All widths are percentage points. The last column counts loss at 50\% after removal, not in the original portfolio.}\label{tab:sr1-technology}
+\begin{tabular}{p{0.32\textwidth}rrrrrr}
+\toprule
+Technology & Only paths & Only affected & Only mean & Without affected & Without mean & Loss at 50\%\\
+\midrule
+Missing label & 4 & 0 & 0.0000 & 11 & 0.0340 & 0\\
+All Other & 14 & 0 & 0.0000 & 11 & 0.0340 & 0\\
+Batteries & 52 & 15 & 0.2394 & 0 & 0.0000 & 0\\
+Conventional Hydroelectric & 50 & 0 & 0.0000 & 11 & 0.0343 & 0\\
+Geothermal & 4 & 0 & 0.0000 & 11 & 0.0340 & 0\\
+Landfill Gas & 40 & 0 & 0.0000 & 11 & 0.0340 & 0\\
+Natural Gas Fired Combined Cycle & 50 & 0 & 0.0000 & 11 & 0.0348 & 0\\
+Natural Gas Fired Combustion Turbine & 52 & 0 & 0.0000 & 11 & 0.0354 & 0\\
+Natural Gas Internal Combustion Engine & 52 & 0 & 0.0000 & 11 & 0.0351 & 0\\
+Natural Gas Steam Turbine & 34 & 0 & 0.0000 & 13 & 0.0343 & 0\\
+Nuclear & 12 & 0 & 0.0000 & 11 & 0.0340 & 0\\
+Offshore Wind Turbine & 40 & 0 & 0.0000 & 11 & 0.0344 & 0\\
+Onshore Wind Turbine & 52 & 0 & 0.0000 & 11 & 0.0530 & 0\\
+Other Natural Gas & 6 & 0 & 0.0000 & 11 & 0.0340 & 0\\
+Other Waste Biomass & 52 & 0 & 0.0000 & 13 & 0.0437 & 1\\
+Petroleum Liquids & 52 & 0 & 0.0000 & 11 & 0.0342 & 0\\
+Solar Photovoltaic & 52 & 4 & 0.0178 & 11 & 0.0939 & 0\\
+Wood/Wood Waste Biomass & 28 & 0 & 0.0000 & 11 & 0.0340 & 0\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Removing batteries eliminates three-readout loss from all 52 retained original-cohort paths. Batteries alone yield 15/52 affected paths and solar alone 4/52; the other 16 recorded categories yield none. The presence of solar-only loss alongside zero loss in the full non-battery portfolio illustrates that certification-domain geometry can change under aggregation. The original 50\% null result is also composition-specific: removing Other Waste Biomass yields one count-path loss in September-2025 H3. Its original-readout lower bounds are $1/2$, $195/386$, and $1/2$, while the intermediate lower bound is $96/193<1/2$; the intermediate interval therefore becomes unresolved exactly at the illustrative target. No opposite-side certificates occur in these sensitivity analyses.
+
+\paragraph{Scope of the updating recommendation.}
+Absolute and conditional widths, the seven zero-loss reporting months, the battery-removal null, and the altered-portfolio 50\% exception should be considered together. The results support dated reassessment for a user with a declared threshold inside or near an affected interval. They do not establish a universal update frequency, economic benefit, or stable effect across technologies and periods. The endpoint model misses 50.43\% of the observed lost-domain length under the three-readout reference, but the missed width averages only 0.01714 percentage points across all paths (0.17828 across the five paths with missed loss). The percentage is geometric coverage of an already small domain, not a failure rate. No external policy rule is assigned to the 50\% illustrative target.

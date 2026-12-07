@@ -1,0 +1,27 @@
+start,horizon_months,unresolved_n,review_budget,baseline_mw,ideal_width_reduction_pp,later_known_selected_n,later_known_selected_mw,later_known_all_mw,later_known_selected_weight_pp,random_expected_later_known_weight_pp,top_vs_random,scope
+2023-12,3,6,2,19558.5,0.8845259094511337,0,0.0,0.0,0.0,0.0,equal,later readout availability only; not successful resolution of earlier vintage
+2023-12,6,10,3,37410.6,0.7056823467145675,0,0.0,0.0,0.0,0.0,equal,later readout availability only; not successful resolution of earlier vintage
+2023-12,12,16,4,63032.2,0.5060905378520819,0,0.0,24.0,0.0,0.009518944285619096,lower,later readout availability only; not successful resolution of earlier vintage
+2024-03,3,1,1,24769.8,0.014533827483467772,0,0.0,0.0,0.0,0.0,equal,later readout availability only; not successful resolution of earlier vintage
+2024-03,6,4,1,34495.6,0.21712914110785145,0,0.0,0.0,0.0,0.0,equal,later readout availability only; not successful resolution of earlier vintage
+2024-03,12,12,3,59885.0,0.834432662603323,0,0.0,1.4,0.0,0.0005844535359438924,lower,later readout availability only; not successful resolution of earlier vintage
+2024-06,3,4,1,21142.3,0.3542660921470228,0,0.0,0.0,0.0,0.0,equal,later readout availability only; not successful resolution of earlier vintage
+2024-06,6,10,3,42812.1,0.9924764260571194,1,74.9,153.9,0.17495053968387442,0.10784334335386492,higher,later readout availability only; not successful resolution of earlier vintage
+2024-06,12,12,3,63234.5,1.027919885505539,0,0.0,0.0,0.0,0.0,equal,later readout availability only; not successful resolution of earlier vintage
+2024-09,3,8,2,33100.6,1.0573826456318012,0,0.0,9.0,0.0,0.006797459864775865,lower,later readout availability only; not successful resolution of earlier vintage
+2024-09,6,14,4,41693.0,2.0626963758904373,1,200.0,200.0,0.47969683160242726,0.1370562376006935,higher,later readout availability only; not successful resolution of earlier vintage
+2024-09,12,20,5,61925.1,1.5496139691336792,0,0.0,2.3,0.0,0.0009285410923841867,lower,later readout availability only; not successful resolution of earlier vintage
+2024-12,3,9,3,20303.8,0.24428924634797428,0,0.0,0.0,0.0,0.0,equal,later readout availability only; not successful resolution of earlier vintage
+2024-12,6,12,3,35835.2,0.3837009420904585,0,0.0,0.0,0.0,0.0,equal,later readout availability only; not successful resolution of earlier vintage
+2024-12,12,16,4,63665.7,0.5294844790837139,0,0.0,0.0,0.0,0.0,equal,later readout availability only; not successful resolution of earlier vintage
+2025-03,3,1,1,24316.6,0.012337251095959139,0,0.0,0.0,0.0,0.0,equal,later readout availability only; not successful resolution of earlier vintage
+2025-03,6,3,1,35683.3,0.05632887092841749,0,0.0,2.3,0.0,0.002148530731929689,lower,later readout availability only; not successful resolution of earlier vintage
+2025-03,12,12,3,65825.3,1.12722615772355,0,0.0,67.6,0.0,0.02567401895623719,lower,later readout availability only; not successful resolution of earlier vintage
+2025-06,3,16,4,22831.3,0.5930455120820978,0,0.0,2.3,0.0,0.0025184724479114197,lower,later readout availability only; not successful resolution of earlier vintage
+2025-06,6,22,6,42247.6,2.3629744648216704,0,0.0,0.0,0.0,0.0,equal,later readout availability only; not successful resolution of earlier vintage
+2025-06,12,34,9,72214.1,2.033259432714664,1,140.3,140.3,0.19428338787023586,0.05142795561270949,higher,later readout availability only; not successful resolution of earlier vintage
+2025-09,3,8,2,31295.0,1.5657453267295096,0,0.0,0.0,0.0,0.0,equal,later readout availability only; not successful resolution of earlier vintage
+2025-09,6,14,4,43851.1,1.692089822148133,0,0.0,67.0,0.0,0.04365422336693297,lower,later readout availability only; not successful resolution of earlier vintage
+2025-12,3,9,3,27744.5,3.2438861756384147,0,0.0,67.6,0.0,0.08121729832339142,lower,later readout availability only; not successful resolution of earlier vintage
+2025-12,6,13,4,49221.0,2.5021840271428863,0,0.0,140.3,0.0,0.08770490394187597,lower,later readout availability only; not successful resolution of earlier vintage
+2026-03,3,4,1,37920.5,0.874461043498899,0,0.0,0.0,0.0,0.0,equal,later readout availability only; not successful resolution of earlier vintage

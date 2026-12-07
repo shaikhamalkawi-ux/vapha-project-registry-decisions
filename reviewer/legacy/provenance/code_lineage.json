@@ -1,0 +1,49 @@
+[
+  {
+    "module": "R16_predictive",
+    "original_sha256": "3a2a9c1f837a452e80ae38027914b90fa13da3c30cb2de7134035045739d6ad4",
+    "public_sha256": "15ea8df40f9cededfa1c9456ad0467dedaee6a17c23ca53e31ea07dbc318862c",
+    "identical_source": false,
+    "patch": "R16_predictive.patch",
+    "additional_original_source": {
+      "filename": "R16/code/finalize.py",
+      "sha256": "ad63b41a7d564666470ace26e88bcde636bbe0d2a094415c3be4d54baf9b0e98",
+      "retained": "stage envelopes and common-window chronology summaries",
+      "excluded": "private archive integrity loop"
+    }
+  },
+  {
+    "module": "R49_restored",
+    "original_sha256": "7ed76017274bac569a48a0848bf0fd4a082916f7acac265d03aa571cc7979be8",
+    "public_sha256": "1af32131b80191a44680dcb3df14cb1e9a288441d3f8ab53ff02edb310726cf2",
+    "identical_source": false,
+    "patch": "R49_restored.patch"
+  },
+  {
+    "module": "R13_GEM",
+    "original_sha256": "5623c0d31f4891879f376e5431aebc9e1f24a097524cebf62b94945c895c1586",
+    "public_sha256": "5623c0d31f4891879f376e5431aebc9e1f24a097524cebf62b94945c895c1586",
+    "identical_source": true,
+    "patch": "R13_GEM.patch"
+  },
+  {
+    "module": "R19_information_recovery_build.py",
+    "original_sha256": "82833a053c6de9d6045a2fd2c5a0b026ba527c98838014a38c1ad143455a1b83",
+    "public_sha256": "82833a053c6de9d6045a2fd2c5a0b026ba527c98838014a38c1ad143455a1b83",
+    "identical_source": true
+  },
+  {
+    "module": "R19_information_recovery_verify.py",
+    "original_sha256": "21aed98299137880bb971005fee283681ea96ac4845ddde20222bd1b27ff54cb",
+    "public_sha256": "21aed98299137880bb971005fee283681ea96ac4845ddde20222bd1b27ff54cb",
+    "identical_source": true
+  },
+  {
+    "module": "R15_raw_replay",
+    "original_sha256": "1d1876bd3cf6580fe9b049ba80609f3535a8e4a6ddaf6bafcae7ecf73bf19902",
+    "public_sha256": "bcb79bbd2879c6957dfecc99da2778d2ba60af1986d6c8ab46ba2e38a0a49253",
+    "identical_source": false,
+    "patch": "R15_raw_replay.patch",
+    "change": "Replace nested private R14 archive access with the identical standalone frozen ledger. Workbook parsing, matching, classification and checks are unchanged."
+  }
+]

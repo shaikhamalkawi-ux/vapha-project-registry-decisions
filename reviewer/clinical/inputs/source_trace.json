@@ -1,0 +1,101 @@
+[
+  {
+    "nct_id": "NCT03796676",
+    "archive_sha256": "1e96fa4a51673a850b3f4963d243da75993a568d781a37c11035056f5fb4aefa",
+    "history_sha256": "762db58580b18678763345d003da0da3e8f3a3f775ca26b6883f399ab1450993",
+    "source_url": "https://clinicaltrials.gov/api/int/studies/NCT03796676?history=true",
+    "retrieved_utc": "2026-12-04T05:09:06.299450+00:00",
+    "history_versions": 31,
+    "review_not_passed_versions": 1
+  },
+  {
+    "nct_id": "NCT03800979",
+    "archive_sha256": "2a734efbf76349418f78df3eb9899a24ecc0b204de3651ef9e4e58e8de754db8",
+    "history_sha256": "07e973756a9fcd9c7e785c8364da0dd79b8fc94b9ac611f71ac00e84db44dc99",
+    "source_url": "https://clinicaltrials.gov/api/int/studies/NCT03800979?history=true",
+    "retrieved_utc": "2026-12-04T05:36:48.885937+00:00",
+    "history_versions": 8,
+    "review_not_passed_versions": 1
+  },
+  {
+    "nct_id": "NCT03801369",
+    "archive_sha256": "733b168879f4782d34bbeed3000d6b43fade86c291dc41d357a45b92e59b6854",
+    "history_sha256": "554e01e2dc4f3df3f95dc8fc4f20fb6bd17b2077234c71a222efa43f4366683d",
+    "source_url": "https://clinicaltrials.gov/api/int/studies/NCT03801369?history=true",
+    "retrieved_utc": "2026-12-04T05:20:55.324038+00:00",
+    "history_versions": 16,
+    "review_not_passed_versions": 1
+  },
+  {
+    "nct_id": "NCT03808558",
+    "archive_sha256": "9d51a998fe71bc5209bf1fdda826b9ceb3809247f2df507f8fa116f2beec0a3e",
+    "history_sha256": "d13f0a31fab2b76565c1a00767e85bee7a0aa57337236569e0e799f8b814a0e9",
+    "source_url": "https://clinicaltrials.gov/api/int/studies/NCT03808558?history=true",
+    "retrieved_utc": "2026-12-04T05:38:44.323078+00:00",
+    "history_versions": 16,
+    "review_not_passed_versions": 1
+  },
+  {
+    "nct_id": "NCT03818191",
+    "archive_sha256": "f70a12b0043ff9086dd5e58743fea63bf4e9477f05446fabe5e39256d76a1659",
+    "history_sha256": "4fefe2ce80e1ccb6d8eca6ec2a0f49e2240a65ce6630071d3c25d95ad3450728",
+    "source_url": "https://clinicaltrials.gov/api/int/studies/NCT03818191?history=true",
+    "retrieved_utc": "2026-12-04T05:16:53.864502+00:00",
+    "history_versions": 14,
+    "review_not_passed_versions": 1
+  },
+  {
+    "nct_id": "NCT05186818",
+    "archive_sha256": "ec047c5f87b0cc48160d1753865463483545cb13aad36fa3337b035b6f7591b6",
+    "history_sha256": "18e3363306a3f60e6b45ebf28bf8cecf7a9d1950d76d82cbcb979376b59b7ef2",
+    "source_url": "https://clinicaltrials.gov/api/int/studies/NCT05186818?history=true",
+    "retrieved_utc": "2026-12-04T05:47:29.083530+00:00",
+    "history_versions": 36,
+    "review_not_passed_versions": 1
+  },
+  {
+    "nct_id": "NCT05191472",
+    "archive_sha256": "5d743d04134d0e86442a9249e209131d0221a3a04fb59a6fc48a0292bf0c4813",
+    "history_sha256": "ca2f99098bf84659383a4ca2b3d6b89228c0517188d7c8b9decb19b5d6a12dd0",
+    "source_url": "https://clinicaltrials.gov/api/int/studies/NCT05191472?history=true",
+    "retrieved_utc": "2026-12-04T05:56:32.066263+00:00",
+    "history_versions": 8,
+    "review_not_passed_versions": 1
+  },
+  {
+    "nct_id": "NCT05198518",
+    "archive_sha256": "176dd29bcb4cb887c17c876b77c97f074546e27af77404c369ef76035f06f440",
+    "history_sha256": "b4dd1023d22548ce767d7f7c9871b38ee686cd1d4651aced7a2952a13aa2ac95",
+    "source_url": "https://clinicaltrials.gov/api/int/studies/NCT05198518?history=true",
+    "retrieved_utc": "2026-12-04T06:02:19.294954+00:00",
+    "history_versions": 6,
+    "review_not_passed_versions": 1
+  },
+  {
+    "nct_id": "NCT05198843",
+    "archive_sha256": "2b2c33d7390a2cedf19eea496c6426c61ee77d8fcd0f179f7071948c59a486a9",
+    "history_sha256": "2500ceb62b99ce80869e1fee5b34123138cb71773bf6d97f16e634e514a8e24c",
+    "source_url": "https://clinicaltrials.gov/api/int/studies/NCT05198843?history=true",
+    "retrieved_utc": "2026-12-04T06:16:13.376198+00:00",
+    "history_versions": 16,
+    "review_not_passed_versions": 1
+  },
+  {
+    "nct_id": "NCT05210101",
+    "archive_sha256": "08c2bb22b4809faa41c72b23f8c1399a90ac14ba175c0ccce809a96a87b63940",
+    "history_sha256": "59d4dac6f49fb5ce89da748d9d829be864296a50fc50eced1f9b2c43b89122d4",
+    "source_url": "https://clinicaltrials.gov/api/int/studies/NCT05210101?history=true",
+    "retrieved_utc": "2026-12-04T06:16:00.433475+00:00",
+    "history_versions": 6,
+    "review_not_passed_versions": 3
+  },
+  {
+    "nct_id": "NCT05212363",
+    "archive_sha256": "140c08fdb1752ec8c7e34c4f51b2f835609190d4c4d0e032dfc09b18ff824ae7",
+    "history_sha256": "dd437681421d01fb19bdb83ba920ac91ceedfcf55765f0c7a0db25734003dece",
+    "source_url": "https://clinicaltrials.gov/api/int/studies/NCT05212363?history=true",
+    "retrieved_utc": "2026-12-04T05:57:14.843820+00:00",
+    "history_versions": 4,
+    "review_not_passed_versions": 2
+  }
+]

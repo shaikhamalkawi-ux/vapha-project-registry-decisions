@@ -1,0 +1,7 @@
+scope,group,constituent_release_month,prospective_phase_or_unit_rows,known_start_year,unknown_start_year,known_pct,known_with_start_year_le_2030,within_horizon_pct_of_known,within_horizon_lower_pct_all,within_horizon_upper_pct_all,interpretation
+solar_scope_sensitivity,All prospective utility-scale rows,2026-02,18651,3292,15359,17.65052812,3102,94.22843256,16.63181599,98.98128787,single-snapshot field coverage; NOT revision or realized probability
+solar_scope_sensitivity,Reported capacity >20 MW (native rating),2026-02,13461,2522,10939,18.73560657,2332,92.46629659,17.32412154,98.58851497,single-snapshot field coverage; NOT revision or realized probability
+solar_scope_sensitivity,Reported capacity 1–20 MW (native rating),2026-02,5190,770,4420,14.83622351,770,100.0,14.83622351,100.0,single-snapshot field coverage; NOT revision or realized probability
+solar_scope_sensitivity,Other or unavailable reported capacity,2026-02,0,0,0,,0,,,,single-snapshot field coverage; NOT revision or realized probability
+solar_scope_sensitivity,Without detected TZ/WKSL marker,2026-02,18522,3261,15261,17.60609006,3071,94.17356639,16.58028291,98.97419285,single-snapshot field coverage; NOT revision or realized probability
+solar_scope_sensitivity,Reported capacity >20 MW without detected TZ/WKSL marker,2026-02,13346,2493,10853,18.67975423,2303,92.37866025,17.2561067,98.57635247,single-snapshot field coverage; NOT revision or realized probability

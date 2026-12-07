@@ -1,0 +1,1414 @@
+cohort,baseline,horizon,lag,ascertainment,plant_id,generator_id,technology,baseline_mw,baseline_raw_mw,baseline_row,baseline_planned_month_index,label,reason,endpoint_matches,endpoint_sheet,endpoint_row,endpoint_month_index,endpoint_technology
+2022-12_H6,2022-12,6,0,2023-06,10444,LOC1,Solar Photovoltaic,80,80,244,24278,N,Planned,1,Planned,8,24282,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,10554,3ST1,Natural Gas Fired Combined Cycle,40,40,35,24276,P,operating_in_horizon,1,Operating,8901,24276,Natural Gas Fired Combined Cycle
+2022-12_H6,2022-12,6,0,2023-06,10554,3TBG1,Natural Gas Fired Combined Cycle,102,102,36,24276,P,operating_in_horizon,1,Operating,8902,24276,Natural Gas Fired Combined Cycle
+2022-12_H6,2022-12,6,0,2023-06,10554,3TBG2,Natural Gas Fired Combined Cycle,102,102,37,24276,P,operating_in_horizon,1,Operating,8903,24276,Natural Gas Fired Combined Cycle
+2022-12_H6,2022-12,6,0,2023-06,136,CT1,Natural Gas Fired Combined Cycle,1921/5,384.2,237,24278,P,operating_in_horizon,1,Operating,290,24279,Natural Gas Fired Combined Cycle
+2022-12_H6,2022-12,6,0,2023-06,136,CT2,Natural Gas Fired Combined Cycle,1921/5,384.2,238,24278,P,operating_in_horizon,1,Operating,291,24279,Natural Gas Fired Combined Cycle
+2022-12_H6,2022-12,6,0,2023-06,136,ST,Natural Gas Fired Combined Cycle,2074/5,414.8,239,24278,P,operating_in_horizon,1,Operating,292,24279,Natural Gas Fired Combined Cycle
+2022-12_H6,2022-12,6,0,2023-06,1966,8,Petroleum Liquids,9/5,1.8,34,24276,P,operating_in_horizon,1,Operating,3044,24277,Petroleum Liquids
+2022-12_H6,2022-12,6,0,2023-06,2351,GEN5,Conventional Hydroelectric,23/5,4.5999999999999996,383,24280,N,Planned,1,Planned,251,24284,Conventional Hydroelectric
+2022-12_H6,2022-12,6,0,2023-06,260,BAT3,Batteries,350,350,437,24281,P,operating_in_horizon,1,Operating,467,24281,Batteries
+2022-12_H6,2022-12,6,0,2023-06,2678,ENG13,Landfill Gas,3,3,152,24277,N,Planned,1,Planned,320,24285,Landfill Gas
+2022-12_H6,2022-12,6,0,2023-06,2790,4,Natural Gas Fired Combustion Turbine,88,88,384,24280,N,Planned,1,Planned,252,24284,Natural Gas Fired Combustion Turbine
+2022-12_H6,2022-12,6,0,2023-06,3045,7,Conventional Hydroelectric,9,9,242,24278,P,operating_in_horizon,1,Operating,4550,24276,Conventional Hydroelectric
+2022-12_H6,2022-12,6,0,2023-06,3045,8,Conventional Hydroelectric,9,9,243,24278,P,operating_in_horizon,1,Operating,4551,24276,Conventional Hydroelectric
+2022-12_H6,2022-12,6,0,2023-06,3456,6,Natural Gas Fired Combustion Turbine,1139/5,227.8,438,24281,N,Planned,1,Planned,253,24284,Natural Gas Fired Combustion Turbine
+2022-12_H6,2022-12,6,0,2023-06,492,A1,Natural Gas Fired Combustion Turbine,203/5,40.6,240,24278,P,operating_in_horizon,1,Operating,857,24281,Natural Gas Fired Combustion Turbine
+2022-12_H6,2022-12,6,0,2023-06,492,A2,Natural Gas Fired Combustion Turbine,203/5,40.6,312,24279,P,operating_in_horizon,1,Operating,858,24281,Natural Gas Fired Combustion Turbine
+2022-12_H6,2022-12,6,0,2023-06,492,A3,Natural Gas Fired Combustion Turbine,203/5,40.6,313,24279,P,operating_in_horizon,1,Operating,859,24281,Natural Gas Fired Combustion Turbine
+2022-12_H6,2022-12,6,0,2023-06,492,A4,Natural Gas Fired Combustion Turbine,203/5,40.6,314,24279,P,operating_in_horizon,1,Operating,860,24281,Natural Gas Fired Combustion Turbine
+2022-12_H6,2022-12,6,0,2023-06,492,A5,Natural Gas Fired Combustion Turbine,203/5,40.6,315,24279,P,operating_in_horizon,1,Operating,861,24281,Natural Gas Fired Combustion Turbine
+2022-12_H6,2022-12,6,0,2023-06,492,A6,Natural Gas Fired Combustion Turbine,203/5,40.6,316,24279,P,operating_in_horizon,1,Operating,862,24281,Natural Gas Fired Combustion Turbine
+2022-12_H6,2022-12,6,0,2023-06,52148,GEN8,Natural Gas Internal Combustion Engine,2,2,245,24278,N,Planned,1,Planned,136,24283,Natural Gas Internal Combustion Engine
+2022-12_H6,2022-12,6,0,2023-06,52149,GEN18,Natural Gas Internal Combustion Engine,5/2,2.5,385,24280,N,Planned,1,Planned,137,24283,Natural Gas Internal Combustion Engine
+2022-12_H6,2022-12,6,0,2023-06,54296,EG-1H,Natural Gas Internal Combustion Engine,3/2,1.5,38,24276,P,operating_in_horizon,1,Operating,10656,24277,Natural Gas Internal Combustion Engine
+2022-12_H6,2022-12,6,0,2023-06,54808,DE1,Petroleum Liquids,5/2,2.5,246,24278,N,Planned,1,Planned,254,24284,Petroleum Liquids
+2022-12_H6,2022-12,6,0,2023-06,54808,GR1,Natural Gas Internal Combustion Engine,13/5,2.6,318,24279,N,Planned,1,Planned,255,24284,Natural Gas Internal Combustion Engine
+2022-12_H6,2022-12,6,0,2023-06,54809,TG3,Natural Gas Steam Turbine,3,3,319,24279,N,Planned,1,Planned,256,24284,Natural Gas Steam Turbine
+2022-12_H6,2022-12,6,0,2023-06,55044,STG2,Wood/Wood Waste Biomass,144/5,28.8,39,24276,P,operating_in_horizon,1,Operating,11619,24277,Wood/Wood Waste Biomass
+2022-12_H6,2022-12,6,0,2023-06,56,LEC1,Natural Gas Fired Combined Cycle,459,459,381,24280,N,Planned,1,Planned,134,24283,Natural Gas Fired Combined Cycle
+2022-12_H6,2022-12,6,0,2023-06,56,LEC2,Natural Gas Fired Combined Cycle,2737/10,273.7,382,24280,N,Planned,1,Planned,135,24283,Natural Gas Fired Combined Cycle
+2022-12_H6,2022-12,6,0,2023-06,56615,G200,Conventional Hydroelectric,43/10,4.3,439,24281,N,Planned,1,Planned,377,24286,Conventional Hydroelectric
+2022-12_H6,2022-12,6,0,2023-06,57504,GTG2,Natural Gas Fired Combustion Turbine,50,50,440,24281,N,Planned,1,Planned,322,24285,Natural Gas Fired Combustion Turbine
+2022-12_H6,2022-12,6,0,2023-06,59118,SABAL,Batteries,24,24,441,24281,N,Planned,1,Planned,140,24283,Batteries
+2022-12_H6,2022-12,6,0,2023-06,59572,PV1,Solar Photovoltaic,16,16,247,24278,N,Planned,1,Planned,455,24287,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,59596,PV1,Solar Photovoltaic,20,20,386,24280,N,Planned,1,Planned,785,24293,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,59966,ES1,Batteries,11,11,320,24279,P,operating_in_horizon,1,Operating,18680,24278,Batteries
+2022-12_H6,2022-12,6,0,2023-06,60020,PV1,Solar Photovoltaic,49/10,4.9000000000000004,387,24280,N,Planned,1,Planned,257,24284,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,60028,PV1,Solar Photovoltaic,89/10,8.9,388,24280,N,Planned,1,Planned,258,24284,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,60192,NFCP1,Other Waste Biomass,2,2,442,24281,N,Planned,1,Planned,378,24286,Other Waste Biomass
+2022-12_H6,2022-12,6,0,2023-06,60325,GEN01,Solar Photovoltaic,72,72,321,24279,U,absent,0,,,,
+2022-12_H6,2022-12,6,0,2023-06,60387,GEN3,Natural Gas Fired Combustion Turbine,190,190,248,24278,P,operating_in_horizon,1,Operating,19118,24279,Natural Gas Fired Combustion Turbine
+2022-12_H6,2022-12,6,0,2023-06,60387,GEN4,Natural Gas Fired Combustion Turbine,190,190,249,24278,P,operating_in_horizon,1,Operating,19119,24279,Natural Gas Fired Combustion Turbine
+2022-12_H6,2022-12,6,0,2023-06,60466,WTHF,Conventional Hydroelectric,1,1,250,24278,N,Planned,1,Planned,324,24285,Conventional Hydroelectric
+2022-12_H6,2022-12,6,0,2023-06,60596,1,Onshore Wind Turbine,130,130,40,24276,P,operating_in_horizon,1,Operating,19330,24277,Onshore Wind Turbine
+2022-12_H6,2022-12,6,0,2023-06,6061,MOR1,Natural Gas Fired Combined Cycle,550,550,317,24279,P,operating_in_horizon,1,Operating,6141,24278,Natural Gas Fired Combined Cycle
+2022-12_H6,2022-12,6,0,2023-06,60850,PV1,Solar Photovoltaic,5,5,389,24280,N,Planned,1,Planned,9,24282,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,60988,HY1,Conventional Hydroelectric,7/5,1.4,443,24281,N,Planned,1,Planned,456,24287,Conventional Hydroelectric
+2022-12_H6,2022-12,6,0,2023-06,61037,APPL,Solar Photovoltaic,2,2,444,24281,N,Planned,1,Planned,457,24287,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,61364,HHB,Other Waste Biomass,36,36,445,24281,N,Planned,1,Planned,946,24299,Other Waste Biomass
+2022-12_H6,2022-12,6,0,2023-06,61365,FBES,Batteries,40,40,41,24276,P,operating_in_horizon,1,Operating,20162,24278,Batteries
+2022-12_H6,2022-12,6,0,2023-06,61446,PV2,Solar Photovoltaic,45,45,153,24277,P,operating_in_horizon,1,Operating,20298,24280,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,61447,PV3,Solar Photovoltaic,20,20,154,24277,P,operating_in_horizon,1,Operating,20299,24280,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,61448,PV4,Solar Photovoltaic,20,20,155,24277,P,operating_in_horizon,1,Operating,20300,24280,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,61449,PV5,Solar Photovoltaic,20,20,156,24277,P,operating_in_horizon,1,Operating,20301,24280,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,61743,MMH2,Other Natural Gas,37/10,3.7,42,24276,U,other_or_invalid_operating_date,1,Operating,20725,24275,Other Natural Gas
+2022-12_H6,2022-12,6,0,2023-06,61743,MMH3,Other Natural Gas,37/10,3.7,43,24276,U,other_or_invalid_operating_date,1,Operating,20726,24275,Other Natural Gas
+2022-12_H6,2022-12,6,0,2023-06,61801,10002,Batteries,25,25,322,24279,N,Planned,1,Planned,146,24283,Batteries
+2022-12_H6,2022-12,6,0,2023-06,61803,10003,Batteries,10,10,251,24278,N,Planned,1,Planned,259,24284,Batteries
+2022-12_H6,2022-12,6,0,2023-06,61852,ESMSF,Solar Photovoltaic,300,300,323,24279,P,operating_in_horizon,1,Operating,20850,24280,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,61910,YEOM,Solar Photovoltaic,44/5,8.8000000000000007,446,24281,N,Planned,1,Planned,787,24293,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,62113,ST-CA,Onshore Wind Turbine,191/2,95.5,324,24279,N,Planned,1,Planned,260,24284,Onshore Wind Turbine
+2022-12_H6,2022-12,6,0,2023-06,62248,2,Batteries,75,75,447,24281,N,Planned,1,Planned,148,24283,Batteries
+2022-12_H6,2022-12,6,0,2023-06,62460,DESI2,Batteries,7/5,1.4,157,24277,U,other_or_invalid_operating_date,1,Operating,21464,24237,Batteries
+2022-12_H6,2022-12,6,0,2023-06,62517,1142,Solar Photovoltaic,23/10,2.2999999999999998,325,24279,U,other_or_invalid_operating_date,1,Operating,21514,24275,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,62518,1181,Solar Photovoltaic,23/10,2.2999999999999998,326,24279,U,other_or_invalid_operating_date,1,Operating,21515,24275,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,62519,1244,Solar Photovoltaic,23/10,2.2999999999999998,327,24279,U,other_or_invalid_operating_date,1,Operating,21516,24275,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,62541,ES1,Batteries,173/10,17.3,44,24276,P,operating_in_horizon,1,Operating,21533,24277,Batteries
+2022-12_H6,2022-12,6,0,2023-06,62546,ALMND,Solar Photovoltaic,199/10,19.899999999999999,328,24279,N,Planned,1,Planned,149,24283,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,62561,BA,Batteries,50,50,45,24276,N,Planned,1,Planned,10,24282,Batteries
+2022-12_H6,2022-12,6,0,2023-06,62562,BA,Batteries,50,50,46,24276,P,operating_in_horizon,1,Operating,21553,24281,Batteries
+2022-12_H6,2022-12,6,0,2023-06,62729,PAIN1,Batteries,10,10,329,24279,N,Planned,1,Planned,330,24285,Batteries
+2022-12_H6,2022-12,6,0,2023-06,62771,DBS1,Solar Photovoltaic,10,10,330,24279,N,Planned,1,Planned,150,24283,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,62771,DBS2,Solar Photovoltaic,10,10,331,24279,N,Planned,1,Planned,151,24283,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,62771,DBS3,Solar Photovoltaic,10,10,332,24279,N,Planned,1,Planned,152,24283,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,62771,DBS4,Solar Photovoltaic,10,10,333,24279,N,Planned,1,Planned,153,24283,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,62783,BLKJK,Onshore Wind Turbine,1198/5,239.6,252,24278,P,operating_in_horizon,1,Operating,21832,24280,Onshore Wind Turbine
+2022-12_H6,2022-12,6,0,2023-06,62854,SJS,Solar Photovoltaic,20,20,158,24277,P,operating_in_horizon,1,Operating,21883,24277,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,62949,GPS1,Natural Gas Fired Combined Cycle,685,685,159,24277,P,operating_in_horizon,1,Operating,21975,24277,Natural Gas Fired Combined Cycle
+2022-12_H6,2022-12,6,0,2023-06,62949,GPS2,Natural Gas Fired Combined Cycle,685,685,160,24277,P,operating_in_horizon,1,Operating,21976,24277,Natural Gas Fired Combined Cycle
+2022-12_H6,2022-12,6,0,2023-06,62949,GPS3,Natural Gas Fired Combined Cycle,685,685,253,24278,P,operating_in_horizon,1,Operating,21977,24279,Natural Gas Fired Combined Cycle
+2022-12_H6,2022-12,6,0,2023-06,62964,EL50M,Batteries,50,50,161,24277,P,operating_in_horizon,1,Operating,21991,24277,Batteries
+2022-12_H6,2022-12,6,0,2023-06,62971,SYWEB,Batteries,29/10,2.9,47,24276,P,operating_in_horizon,1,Operating,22000,24277,Batteries
+2022-12_H6,2022-12,6,0,2023-06,62974,SYMIB,Batteries,19/5,3.8,48,24276,P,operating_in_horizon,1,Operating,22006,24277,Batteries
+2022-12_H6,2022-12,6,0,2023-06,63172,ARESS,Batteries,150,150,162,24277,N,Planned,1,Planned,11,24282,Batteries
+2022-12_H6,2022-12,6,0,2023-06,63194,GEN1,Solar Photovoltaic,300,300,334,24279,N,Planned,1,Planned,154,24283,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,63195,ACP3,Solar Photovoltaic,13/5,2.6,254,24278,P,operating_in_horizon,1,Operating,22220,24279,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,63233,UNIT1,Solar Photovoltaic,108,108,163,24277,P,operating_in_horizon,1,Operating,22253,24278,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,63238,WB1,Batteries,20,20,255,24278,N,Planned,1,Planned,264,24284,Batteries
+2022-12_H6,2022-12,6,0,2023-06,63339,09751,Batteries,3,3,49,24276,N,Planned,1,Planned,12,24282,Batteries
+2022-12_H6,2022-12,6,0,2023-06,63342,BKII,Onshore Wind Turbine,1621/10,162.1,50,24276,N,Planned,1,Planned,155,24283,Onshore Wind Turbine
+2022-12_H6,2022-12,6,0,2023-06,63441,S1,Solar Photovoltaic,162,162,256,24278,P,operating_in_horizon,1,Operating,22464,24279,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,63491,OEC1,Geothermal,37,37,164,24277,P,operating_in_horizon,1,Operating,22523,24279,Geothermal
+2022-12_H6,2022-12,6,0,2023-06,63551,PGR21,Solar Photovoltaic,2,2,165,24277,N,Planned,1,Planned,13,24282,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,63559,GT1,Natural Gas Fired Combustion Turbine,65,65,448,24281,N,Planned,1,Planned,14,24282,Natural Gas Fired Combustion Turbine
+2022-12_H6,2022-12,6,0,2023-06,63622,OES01,Other Waste Biomass,13/10,1.3,257,24278,N,Planned,1,Planned,265,24284,Other Waste Biomass
+2022-12_H6,2022-12,6,0,2023-06,63622,OES02,Other Waste Biomass,13/10,1.3,258,24278,N,Planned,1,Planned,266,24284,Other Waste Biomass
+2022-12_H6,2022-12,6,0,2023-06,63731,NT125,Batteries,125,125,449,24281,P,operating_in_horizon,1,Operating,22834,24281,Batteries
+2022-12_H6,2022-12,6,0,2023-06,63731,NT325,Solar Photovoltaic,325,325,450,24281,P,operating_in_horizon,1,Operating,22835,24281,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,63757,MAD01,Batteries,100,100,166,24277,P,operating_in_horizon,1,Operating,22861,24278,Batteries
+2022-12_H6,2022-12,6,0,2023-06,63766,ARHA1,Solar Photovoltaic,95,95,335,24279,N,Planned,1,Planned,15,24282,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,63776,TW100,Batteries,100,100,390,24280,P,operating_in_horizon,1,Operating,22886,24281,Batteries
+2022-12_H6,2022-12,6,0,2023-06,63776,TW300,Solar Photovoltaic,248,248,391,24280,P,operating_in_horizon,1,Operating,22887,24281,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,63787,PHILL,Solar Photovoltaic,20,20,392,24280,N,Planned,1,Planned,16,24282,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,63789,ENSH2,Solar Photovoltaic,26,26,393,24280,N,Planned,1,Planned,17,24282,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,63797,GER01,Solar Photovoltaic,80,80,336,24279,N,Planned,1,Planned,158,24283,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,63808,PGR30,Solar Photovoltaic,75,75,51,24276,P,operating_in_horizon,1,Operating,22909,24276,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,63827,95,Solar Photovoltaic,50,50,337,24279,N,Planned,1,Planned,18,24282,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,63845,DEPUE,Solar Photovoltaic,20,20,167,24277,P,operating_in_horizon,1,Operating,22938,24277,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,63882,GEN1,Solar Photovoltaic,200,200,451,24281,N,Planned,1,Planned,160,24283,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,63884,GEN1,Solar Photovoltaic,310,310,452,24281,N,Planned,1,Planned,161,24283,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,63900,KLOAB,Batteries,30,30,168,24277,P,operating_in_horizon,1,Operating,22965,24279,Batteries
+2022-12_H6,2022-12,6,0,2023-06,63900,YKLOA,Solar Photovoltaic,30,30,169,24277,P,operating_in_horizon,1,Operating,22966,24279,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,63909,OTTER,Solar Photovoltaic,60,60,52,24276,N,Planned,1,Planned,332,24285,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,63931,GEN1,Natural Gas Fired Combined Cycle,650,650,394,24280,P,operating_in_horizon,1,Operating,22993,24281,Natural Gas Fired Combined Cycle
+2022-12_H6,2022-12,6,0,2023-06,63931,GEN2,Natural Gas Fired Combined Cycle,650,650,395,24280,P,operating_in_horizon,1,Operating,22994,24281,Natural Gas Fired Combined Cycle
+2022-12_H6,2022-12,6,0,2023-06,63985,FBS,Solar Photovoltaic,145,145,338,24279,N,Planned,1,Planned,21,24282,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,64005,MMR-1,Other Waste Biomass,14/5,2.8,259,24278,N,Planned,1,Planned,22,24282,Other Waste Biomass
+2022-12_H6,2022-12,6,0,2023-06,64032,MTSUN,Solar Photovoltaic,80,80,53,24276,P,operating_in_horizon,1,Operating,23094,24276,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,64050,CMABS,Batteries,2,2,170,24277,P,operating_in_horizon,1,Operating,23108,24277,Batteries
+2022-12_H6,2022-12,6,0,2023-06,64050,CMAPV,Solar Photovoltaic,1,1,171,24277,P,operating_in_horizon,1,Operating,23109,24277,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,64075,TAYG2,Solar Photovoltaic,1019/5,203.8,260,24278,N,Planned,1,Planned,23,24282,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,64077,ALBNY,Solar Photovoltaic,20,20,396,24280,N,Planned,1,Planned,271,24284,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,64086,NORG,Solar Photovoltaic,20,20,397,24280,N,Planned,1,Planned,472,24287,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,64088,WT2,Onshore Wind Turbine,401/2,200.5,54,24276,P,operating_in_horizon,1,Operating,23139,24280,Onshore Wind Turbine
+2022-12_H6,2022-12,6,0,2023-06,64089,IGN01,Batteries,100,100,172,24277,P,operating_in_horizon,1,Operating,23140,24278,Batteries
+2022-12_H6,2022-12,6,0,2023-06,64098,3,Solar Photovoltaic,1,1,55,24276,N,Planned,1,Planned,473,24287,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,64134,ENX09,Solar Photovoltaic,80,80,261,24278,N,Planned,1,Planned,891,24297,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,64136,SYSO,Solar Photovoltaic,42,42,173,24277,P,operating_in_horizon,1,Operating,23194,24278,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,64155,2001,Solar Photovoltaic,2,2,56,24276,P,operating_in_horizon,1,Operating,23216,24277,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,64164,ASWBE,Batteries,120,120,57,24276,N,Planned,1,Planned,162,24283,Batteries
+2022-12_H6,2022-12,6,0,2023-06,64164,ASWWT,Onshore Wind Turbine,1751/5,350.2,58,24276,P,operating_in_horizon,1,Operating,23221,24279,Onshore Wind Turbine
+2022-12_H6,2022-12,6,0,2023-06,64189,RSNAK,Solar Photovoltaic,80,80,453,24281,N,Planned,1,Planned,24,24282,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,64231,09170,Batteries,1,1,398,24280,N,Planned,1,Planned,25,24282,Batteries
+2022-12_H6,2022-12,6,0,2023-06,64233,80995,Solar Photovoltaic,500,500,339,24279,N,Planned,1,Planned,631,24289,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,64252,RICH6,Solar Photovoltaic,53/10,5.3,262,24278,N,Planned,1,Planned,165,24283,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,64259,OCICR,Solar Photovoltaic,100,100,263,24278,N,Planned,1,Planned,166,24283,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,64260,OCISO,Solar Photovoltaic,100,100,264,24278,N,Planned,1,Planned,167,24283,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,64427,CSP1,Solar Photovoltaic,5,5,340,24279,N,Planned,1,Planned,333,24285,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,64429,19001,Solar Photovoltaic,13/5,2.6,59,24276,P,operating_in_horizon,1,Operating,23463,24278,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,64484,SCRDR,Solar Photovoltaic,1,1,174,24277,P,operating_in_horizon,1,Operating,23524,24276,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,64485,CRLNE,Solar Photovoltaic,1,1,341,24279,P,operating_in_horizon,1,Operating,23525,24280,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,64489,GEN1,Solar Photovoltaic,138,138,399,24280,N,Planned,1,Planned,26,24282,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,64489,GEN2,Batteries,115,115,400,24280,N,Planned,1,Planned,27,24282,Batteries
+2022-12_H6,2022-12,6,0,2023-06,64505,LFGE2,Landfill Gas,8/5,1.6,342,24279,N,Planned,1,Planned,168,24283,Landfill Gas
+2022-12_H6,2022-12,6,0,2023-06,64509,BAT1,Batteries,3/5,0.6,175,24277,P,operating_in_horizon,1,Operating,23542,24278,Batteries
+2022-12_H6,2022-12,6,0,2023-06,64509,SOL1,Solar Photovoltaic,1/2,0.5,176,24277,P,operating_in_horizon,1,Operating,23543,24278,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,64510,BAT1,Batteries,51/10,5.0999999999999996,177,24277,P,operating_in_horizon,1,Operating,23544,24278,Batteries
+2022-12_H6,2022-12,6,0,2023-06,64510,SOL1,Solar Photovoltaic,5,5,178,24277,P,operating_in_horizon,1,Operating,23545,24278,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,64511,BAT1,Batteries,5/2,2.5,179,24277,P,operating_in_horizon,1,Operating,23546,24278,Batteries
+2022-12_H6,2022-12,6,0,2023-06,64511,SOL1,Solar Photovoltaic,2,2,180,24277,P,operating_in_horizon,1,Operating,23547,24278,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,64512,BAT1,Batteries,1/2,0.5,181,24277,P,operating_in_horizon,1,Operating,23548,24278,Batteries
+2022-12_H6,2022-12,6,0,2023-06,64512,SOL1,Solar Photovoltaic,1/2,0.5,182,24277,P,operating_in_horizon,1,Operating,23549,24278,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,64513,BAT1,Batteries,3/5,0.6,183,24277,P,operating_in_horizon,1,Operating,23550,24278,Batteries
+2022-12_H6,2022-12,6,0,2023-06,64513,SOL1,Solar Photovoltaic,1/2,0.5,184,24277,P,operating_in_horizon,1,Operating,23551,24278,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,64532,NORTN,Solar Photovoltaic,7/5,1.4,60,24276,P,operating_in_horizon,1,Operating,23578,24278,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,64544,WT2,Onshore Wind Turbine,148,148,61,24276,N,Planned,1,Planned,334,24285,Onshore Wind Turbine
+2022-12_H6,2022-12,6,0,2023-06,64545,BA,Batteries,73,73,62,24276,N,Planned,1,Planned,169,24283,Batteries
+2022-12_H6,2022-12,6,0,2023-06,64551,WT2,Onshore Wind Turbine,1149/10,114.9,63,24276,N,Planned,1,Planned,335,24285,Onshore Wind Turbine
+2022-12_H6,2022-12,6,0,2023-06,64567,CMCTY,Solar Photovoltaic,20,20,64,24276,P,operating_in_horizon,1,Operating,23601,24276,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,64619,FUU,Solar Photovoltaic,1,1,65,24276,P,operating_in_horizon,1,Operating,23652,24278,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,64619,UUBAT,Batteries,4/5,0.8,66,24276,P,operating_in_horizon,1,Operating,23653,24278,Batteries
+2022-12_H6,2022-12,6,0,2023-06,64635,GEN01,Solar Photovoltaic,196,196,265,24278,N,Planned,1,Planned,170,24283,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,64656,UHBES,Batteries,25/2,12.5,454,24281,N,Planned,1,Planned,273,24284,Batteries
+2022-12_H6,2022-12,6,0,2023-06,64656,UHWO,Solar Photovoltaic,25/2,12.5,455,24281,N,Planned,1,Planned,274,24284,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,64672,BLUEJ,Solar Photovoltaic,210,210,67,24276,N,Planned,1,Planned,28,24282,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,64672,BLUJS,Batteries,210,210,68,24276,P,operating_in_horizon,1,Operating,23695,24281,Batteries
+2022-12_H6,2022-12,6,0,2023-06,64683,GEN01,Solar Photovoltaic,100,100,401,24280,N,Planned,1,Planned,29,24282,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,64695,BESS,Batteries,3,3,69,24276,N,Planned,1,Planned,30,24282,Batteries
+2022-12_H6,2022-12,6,0,2023-06,64695,TMEF1,Solar Photovoltaic,49/5,9.8000000000000007,70,24276,N,Planned,1,Planned,31,24282,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,64706,ACNT1,Solar Photovoltaic,1,1,456,24281,N,Planned,1,Planned,32,24282,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,64707,ACNT2,Solar Photovoltaic,1,1,457,24281,N,Planned,1,Planned,33,24282,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,64709,GSF01,Solar Photovoltaic,20,20,71,24276,P,operating_in_horizon,1,Operating,23722,24278,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,64711,GSF01,Solar Photovoltaic,20,20,72,24276,P,operating_in_horizon,1,Operating,23724,24276,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,64728,FROLE,Solar Photovoltaic,1,1,402,24280,N,Planned,1,Planned,275,24284,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,64729,MLBRT,Solar Photovoltaic,1,1,403,24280,N,Planned,1,Planned,336,24285,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,64752,ES1,Batteries,5/2,2.5,458,24281,N,Planned,1,Planned,171,24283,Batteries
+2022-12_H6,2022-12,6,0,2023-06,64752,PV1,Solar Photovoltaic,1,1,459,24281,N,Planned,1,Planned,172,24283,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,64759,OLD,Solar Photovoltaic,5,5,73,24276,P,operating_in_horizon,1,Operating,23766,24276,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,64759,OLDBA,Batteries,9/2,4.5,74,24276,P,operating_in_horizon,1,Operating,23767,24276,Batteries
+2022-12_H6,2022-12,6,0,2023-06,64811,UPT1,Batteries,31/10,3.1,75,24276,N,Planned,1,Planned,34,24282,Batteries
+2022-12_H6,2022-12,6,0,2023-06,64811,UPT2,Batteries,31/10,3.1,76,24276,U,absent,0,,,,
+2022-12_H6,2022-12,6,0,2023-06,64811,UPT3,Batteries,31/10,3.1,77,24276,U,absent,0,,,,
+2022-12_H6,2022-12,6,0,2023-06,64811,UPT4,Batteries,31/10,3.1,78,24276,U,absent,0,,,,
+2022-12_H6,2022-12,6,0,2023-06,64811,UPT5,Batteries,31/10,3.1,79,24276,U,absent,0,,,,
+2022-12_H6,2022-12,6,0,2023-06,64811,UPT6,Batteries,31/10,3.1,80,24276,U,absent,0,,,,
+2022-12_H6,2022-12,6,0,2023-06,64811,UPT7,Batteries,31/10,3.1,81,24276,U,absent,0,,,,
+2022-12_H6,2022-12,6,0,2023-06,64811,UPT8,Batteries,31/10,3.1,82,24276,U,absent,0,,,,
+2022-12_H6,2022-12,6,0,2023-06,64832,YELLO,Solar Photovoltaic,274,274,266,24278,P,operating_in_horizon,1,Operating,23899,24281,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,64844,TRB,Batteries,7/5,1.4,460,24281,N,Planned,1,Planned,601,24288,Batteries
+2022-12_H6,2022-12,6,0,2023-06,64844,TRS,Solar Photovoltaic,4,4,461,24281,N,Planned,1,Planned,602,24288,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,64853,NMS1,Solar Photovoltaic,35,35,185,24277,N,Planned,1,Planned,173,24283,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,64853,NMS2,Solar Photovoltaic,65,65,186,24277,N,Planned,1,Planned,174,24283,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,64856,65009,Solar Photovoltaic,200,200,267,24278,U,other_or_invalid_operating_date,1,Operating,23910,24275,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,64859,IPRAD,Solar Photovoltaic,300,300,83,24276,P,operating_in_horizon,1,Operating,23911,24280,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,64864,CHAPS,Solar Photovoltaic,102,102,268,24278,P,operating_in_horizon,1,Operating,23916,24278,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,64865,BLILE,Solar Photovoltaic,1,1,404,24280,N,Planned,1,Planned,493,24287,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,64882,PV1,Solar Photovoltaic,5,5,187,24277,N,Planned,1,Planned,495,24287,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,649,3,Nuclear,1114,1114,241,24278,N,Planned,1,Planned,7,24282,Nuclear
+2022-12_H6,2022-12,6,0,2023-06,64914,71466,Solar Photovoltaic,2,2,269,24278,P,operating_in_horizon,1,Operating,24003,24279,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,64996,PV1,Solar Photovoltaic,100,100,462,24281,N,Planned,1,Planned,388,24286,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65004,MOORE,Solar Photovoltaic,1,1,405,24280,N,Planned,1,Planned,176,24283,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65006,BOHU1,Solar Photovoltaic,1,1,406,24280,N,Planned,1,Planned,500,24287,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65012,PV1,Solar Photovoltaic,75,75,407,24280,N,Planned,1,Planned,342,24285,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65014,COT1,Solar Photovoltaic,31/10,3.1,408,24280,N,Planned,1,Planned,37,24282,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65014,COT1B,Batteries,5/2,2.5,409,24280,N,Planned,1,Planned,38,24282,Batteries
+2022-12_H6,2022-12,6,0,2023-06,65024,BROCK,Solar Photovoltaic,1,1,410,24280,N,Planned,1,Planned,343,24285,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65025,SWNSN,Solar Photovoltaic,1,1,411,24280,N,Planned,1,Planned,344,24285,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65027,PV1,Solar Photovoltaic,2,2,412,24280,P,operating_in_horizon,1,Operating,24174,24278,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65028,ROSEB,Batteries,591/10,59.1,84,24276,N,Planned,1,Planned,39,24282,Batteries
+2022-12_H6,2022-12,6,0,2023-06,65028,ROSES,Solar Photovoltaic,500,500,85,24276,N,Planned,1,Planned,501,24287,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65031,INBF1,Solar Photovoltaic,305/2,152.5,86,24276,P,operating_in_horizon,1,Operating,24177,24277,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65035,ESSFH,Batteries,15/2,7.5,343,24279,N,Planned,1,Planned,40,24282,Batteries
+2022-12_H6,2022-12,6,0,2023-06,65044,DBES,Batteries,20,20,344,24279,N,Planned,1,Planned,276,24284,Batteries
+2022-12_H6,2022-12,6,0,2023-06,65046,VCP15,Solar Photovoltaic,2,2,463,24281,N,Planned,1,Planned,503,24287,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65047,VCP07,Solar Photovoltaic,4,4,464,24281,N,Planned,1,Planned,504,24287,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65058,WAIBA,Batteries,36,36,87,24276,P,operating_in_horizon,1,Operating,24201,24276,Batteries
+2022-12_H6,2022-12,6,0,2023-06,65058,WAIPV,Solar Photovoltaic,36,36,88,24276,P,operating_in_horizon,1,Operating,24202,24276,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65061,VCP08,Solar Photovoltaic,1,1,465,24281,N,Planned,1,Planned,1010,24299,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65064,VCP03,Solar Photovoltaic,14/5,2.8,466,24281,N,Planned,1,Planned,1011,24299,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65066,1,Solar Photovoltaic,499/10,49.9,467,24281,N,Planned,1,Planned,177,24283,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65067,DEK3,Solar Photovoltaic,33/10,3.3,89,24276,N,Planned,1,Planned,178,24283,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65070,A04,Solar Photovoltaic,19/10,1.9,413,24280,N,Planned,1,Planned,642,24289,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65070,B05,Solar Photovoltaic,1,1,468,24281,N,Planned,1,Planned,391,24286,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65070,B07,Solar Photovoltaic,19/10,1.9,469,24281,N,Planned,1,Planned,345,24285,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65070,C01,Solar Photovoltaic,19/10,1.9,270,24278,N,Planned,1,Planned,179,24283,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65070,C02,Solar Photovoltaic,19/10,1.9,470,24281,N,Planned,1,Planned,180,24283,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65072,GA3,Solar Photovoltaic,13/10,1.3,345,24279,N,Planned,1,Planned,505,24287,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65072,GVSRS,Solar Photovoltaic,2/5,0.4,346,24279,N,Planned,1,Planned,506,24287,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65072,STAMP,Solar Photovoltaic,6/5,1.2,347,24279,N,Planned,1,Planned,507,24287,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65072,VSRS,Solar Photovoltaic,2/5,0.4,348,24279,N,Planned,1,Planned,508,24287,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65073,PV1,Solar Photovoltaic,32/5,6.4,90,24276,N,Planned,1,Planned,181,24283,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65077,PACT2,Solar Photovoltaic,20,20,414,24280,N,Planned,1,Planned,392,24286,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65090,CORT3,Solar Photovoltaic,5,5,188,24277,P,operating_in_horizon,1,Operating,24216,24276,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65101,HLTMN,Solar Photovoltaic,1,1,471,24281,N,Planned,1,Planned,393,24286,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65102,LNDGR,Solar Photovoltaic,1,1,472,24281,N,Planned,1,Planned,394,24286,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65104,15111,Solar Photovoltaic,2,2,189,24277,N,Planned,1,Planned,184,24283,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65105,15111,Solar Photovoltaic,4,4,349,24279,N,Planned,1,Planned,278,24284,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65106,PGR33,Solar Photovoltaic,394/5,78.8,91,24276,P,operating_in_horizon,1,Operating,24224,24276,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65115,ECHT3,Solar Photovoltaic,1,1,473,24281,N,Planned,1,Planned,395,24286,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65121,GEN1,Solar Photovoltaic,20,20,92,24276,P,operating_in_horizon,1,Operating,24231,24278,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65123,GEN1,Solar Photovoltaic,20,20,190,24277,P,operating_in_horizon,1,Operating,24233,24278,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65142,BL1,Solar Photovoltaic,5,5,350,24279,N,Planned,1,Planned,396,24286,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65147,VCP01,Solar Photovoltaic,3,3,474,24281,N,Planned,1,Planned,1013,24299,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65148,VCP13,Solar Photovoltaic,2,2,475,24281,N,Planned,1,Planned,717,24291,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65151,ENX13,Solar Photovoltaic,23/2,11.5,351,24279,N,Planned,1,Planned,185,24283,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65155,DEK2,Solar Photovoltaic,3,3,93,24276,N,Planned,1,Planned,42,24282,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65156,DEK1,Solar Photovoltaic,5,5,94,24276,N,Planned,1,Planned,43,24282,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65157,GOV1,Solar Photovoltaic,3/2,1.5,191,24277,N,Planned,1,Planned,186,24283,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65158,GOV2,Solar Photovoltaic,4,4,95,24276,N,Planned,1,Planned,187,24283,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65159,VOL1,Solar Photovoltaic,5,5,96,24276,N,Planned,1,Planned,44,24282,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65160,CSG,Solar Photovoltaic,1,1,415,24280,N,Planned,1,Planned,45,24282,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65161,CLA1,Solar Photovoltaic,13/10,1.3,192,24277,N,Planned,1,Planned,188,24283,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65164,GRIN,Solar Photovoltaic,39/10,3.9,193,24277,N,Planned,1,Planned,189,24283,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65165,ONSUN,Solar Photovoltaic,12/5,2.4,194,24277,P,operating_in_horizon,1,Operating,24254,24277,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65170,PV1,Solar Photovoltaic,749/10,74.900000000000006,352,24279,P,operating_in_horizon,1,Operating,24259,24278,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65171,PV1,Solar Photovoltaic,749/10,74.900000000000006,271,24278,P,operating_in_horizon,1,Operating,24260,24279,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65173,PV1,Solar Photovoltaic,749/10,74.900000000000006,353,24279,P,operating_in_horizon,1,Operating,24262,24279,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65179,IRNWD,Solar Photovoltaic,11/10,1.1000000000000001,272,24278,N,Canceled or Postponed,1,Canceled or Postponed,1361,,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65180,CHKWL,Solar Photovoltaic,21/10,2.1,273,24278,N,Canceled or Postponed,1,Canceled or Postponed,1362,,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65181,CSLNO,Solar Photovoltaic,51/10,5.0999999999999996,476,24281,N,Planned,1,Planned,190,24283,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65214,GCHOS,Solar Photovoltaic,20,20,354,24279,P,operating_in_horizon,1,Operating,24302,24281,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65220,PHSPV,Solar Photovoltaic,20,20,274,24278,P,operating_in_horizon,1,Operating,24306,24281,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65221,WSPV,Solar Photovoltaic,20,20,275,24278,P,operating_in_horizon,1,Operating,24307,24278,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65223,CGS,Solar Photovoltaic,9/10,0.9,477,24281,N,Planned,1,Planned,347,24285,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65224,ENX15,Solar Photovoltaic,93/5,18.600000000000001,478,24281,N,Planned,1,Planned,279,24284,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65240,BAT1,Batteries,5,5,195,24277,N,Planned,1,Planned,399,24286,Batteries
+2022-12_H6,2022-12,6,0,2023-06,65241,BAT1,Batteries,5,5,196,24277,N,Planned,1,Planned,400,24286,Batteries
+2022-12_H6,2022-12,6,0,2023-06,65243,BAT1,Batteries,5/2,2.5,197,24277,N,Planned,1,Planned,401,24286,Batteries
+2022-12_H6,2022-12,6,0,2023-06,65244,BAT1,Batteries,5/2,2.5,198,24277,N,Planned,1,Planned,402,24286,Batteries
+2022-12_H6,2022-12,6,0,2023-06,65245,BAT1,Batteries,5,5,199,24277,N,Planned,1,Planned,403,24286,Batteries
+2022-12_H6,2022-12,6,0,2023-06,65246,BAT1,Batteries,5,5,200,24277,N,Planned,1,Planned,404,24286,Batteries
+2022-12_H6,2022-12,6,0,2023-06,65247,BAT1,Batteries,5,5,201,24277,N,Planned,1,Planned,405,24286,Batteries
+2022-12_H6,2022-12,6,0,2023-06,65248,BAT1,Batteries,5/2,2.5,202,24277,N,Planned,1,Planned,406,24286,Batteries
+2022-12_H6,2022-12,6,0,2023-06,65249,BAT1,Batteries,5,5,203,24277,N,Planned,1,Planned,407,24286,Batteries
+2022-12_H6,2022-12,6,0,2023-06,65250,BAT1,Batteries,5,5,204,24277,N,Planned,1,Planned,408,24286,Batteries
+2022-12_H6,2022-12,6,0,2023-06,65282,WT,Onshore Wind Turbine,458/5,91.6,205,24277,P,operating_in_horizon,1,Operating,24368,24279,Onshore Wind Turbine
+2022-12_H6,2022-12,6,0,2023-06,65296,HAW10,Solar Photovoltaic,10,10,97,24276,P,operating_in_horizon,1,Operating,24380,24276,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65302,SOLAR,Solar Photovoltaic,499/10,49.9,276,24278,P,operating_in_horizon,1,Operating,24385,24280,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65305,SOLAR,Solar Photovoltaic,70,70,206,24277,N,Planned,1,Planned,46,24282,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65309,532,Solar Photovoltaic,5,5,98,24276,P,operating_in_horizon,1,Operating,24390,24278,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65315,GASC2,Solar Photovoltaic,9/5,1.8,99,24276,P,operating_in_horizon,1,Operating,24392,24276,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65316,65011,Onshore Wind Turbine,1299/5,259.8,207,24277,P,operating_in_horizon,1,Operating,24393,24277,Onshore Wind Turbine
+2022-12_H6,2022-12,6,0,2023-06,65320,SEBE,Solar Photovoltaic,20,20,355,24279,N,Planned,1,Planned,673,24290,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65328,1,Onshore Wind Turbine,225,225,208,24277,P,operating_in_horizon,1,Operating,24399,24279,Onshore Wind Turbine
+2022-12_H6,2022-12,6,0,2023-06,65337,MAYBK,Solar Photovoltaic,5,5,100,24276,P,operating_in_horizon,1,Operating,24406,24277,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65342,GS1,Solar Photovoltaic,5,5,277,24278,N,Planned,1,Planned,524,24287,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65348,OLIVE,Solar Photovoltaic,99/5,19.8,101,24276,P,operating_in_horizon,1,Operating,24411,24276,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65362,UXBRD,Solar Photovoltaic,4,4,209,24277,P,operating_in_horizon,1,Operating,24422,24277,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65365,17024,Solar Photovoltaic,13/5,2.6,102,24276,N,Planned,1,Planned,47,24282,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65373,CTG-3,Natural Gas Fired Combustion Turbine,121/2,60.5,278,24278,P,operating_in_horizon,1,Operating,24435,24280,Natural Gas Fired Combustion Turbine
+2022-12_H6,2022-12,6,0,2023-06,65374,GEN1,Petroleum Liquids,3/2,1.5,279,24278,P,operating_in_horizon,1,Operating,24439,24281,Petroleum Liquids
+2022-12_H6,2022-12,6,0,2023-06,65374,GEN2,Petroleum Liquids,3/2,1.5,280,24278,P,operating_in_horizon,1,Operating,24440,24281,Petroleum Liquids
+2022-12_H6,2022-12,6,0,2023-06,65386,HOWRD,Solar Photovoltaic,3,3,281,24278,N,Planned,1,Planned,48,24282,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65397,SP1,Batteries,30,30,282,24278,N,Planned,1,Planned,280,24284,Batteries
+2022-12_H6,2022-12,6,0,2023-06,65410,SPUT,Batteries,190,190,210,24277,N,Planned,1,Planned,49,24282,Batteries
+2022-12_H6,2022-12,6,0,2023-06,65420,1,Solar Photovoltaic,149/2,74.5,103,24276,P,operating_in_horizon,1,Operating,24476,24276,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65421,1,Solar Photovoltaic,149/2,74.5,211,24277,P,operating_in_horizon,1,Operating,24477,24277,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65422,1,Solar Photovoltaic,149/2,74.5,104,24276,P,operating_in_horizon,1,Operating,24478,24276,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65423,1,Solar Photovoltaic,149/2,74.5,105,24276,P,operating_in_horizon,1,Operating,24479,24276,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65424,1,Solar Photovoltaic,149/2,74.5,106,24276,P,operating_in_horizon,1,Operating,24480,24276,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65426,GEN1,Solar Photovoltaic,15/2,7.5,283,24278,N,Planned,1,Planned,409,24286,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65427,1,Solar Photovoltaic,149/2,74.5,107,24276,P,operating_in_horizon,1,Operating,24481,24276,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65428,1,Solar Photovoltaic,149/2,74.5,108,24276,P,operating_in_horizon,1,Operating,24482,24276,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65429,1,Solar Photovoltaic,149/2,74.5,212,24277,P,operating_in_horizon,1,Operating,24483,24277,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65430,1,Solar Photovoltaic,149/2,74.5,213,24277,P,operating_in_horizon,1,Operating,24484,24277,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65431,1,Solar Photovoltaic,149/2,74.5,109,24276,P,operating_in_horizon,1,Operating,24485,24276,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65432,1,Solar Photovoltaic,149/2,74.5,110,24276,P,operating_in_horizon,1,Operating,24486,24276,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65433,1,Solar Photovoltaic,149/2,74.5,111,24276,P,operating_in_horizon,1,Operating,24487,24276,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65438,1,Solar Photovoltaic,149/2,74.5,112,24276,P,operating_in_horizon,1,Operating,24491,24276,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65439,USSFS,Solar Photovoltaic,1,1,113,24276,P,operating_in_horizon,1,Operating,24492,24276,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65440,USSCF,Solar Photovoltaic,1,1,114,24276,P,operating_in_horizon,1,Operating,24493,24276,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65442,USSMS,Solar Photovoltaic,1,1,115,24276,P,operating_in_horizon,1,Operating,24496,24276,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65443,USSWC,Solar Photovoltaic,1,1,116,24276,P,operating_in_horizon,1,Operating,24497,24276,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65447,19032,Solar Photovoltaic,3/2,1.5,214,24277,U,other_or_invalid_operating_date,1,Operating,24499,24275,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65456,SEPAR,Batteries,225/2,112.5,356,24279,N,Planned,1,Planned,191,24283,Batteries
+2022-12_H6,2022-12,6,0,2023-06,65457,CATH1,Batteries,100,100,357,24279,N,Planned,1,Planned,281,24284,Batteries
+2022-12_H6,2022-12,6,0,2023-06,65457,CATH2,Batteries,100,100,358,24279,N,Planned,1,Planned,282,24284,Batteries
+2022-12_H6,2022-12,6,0,2023-06,65458,ANOD1,Batteries,225/2,112.5,416,24280,N,Planned,1,Planned,412,24286,Batteries
+2022-12_H6,2022-12,6,0,2023-06,65458,ANOD2,Batteries,225/2,112.5,417,24280,N,Planned,1,Planned,413,24286,Batteries
+2022-12_H6,2022-12,6,0,2023-06,65486,LOVLN,Solar Photovoltaic,9/5,1.8,284,24278,N,Planned,1,Planned,283,24284,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65488,CROKT,Batteries,99/10,9.9,479,24281,N,Planned,1,Planned,604,24288,Batteries
+2022-12_H6,2022-12,6,0,2023-06,65489,DIKNS,Batteries,200,200,480,24281,N,Planned,1,Planned,643,24289,Batteries
+2022-12_H6,2022-12,6,0,2023-06,65490,HYDRA,Batteries,200,200,481,24281,N,Planned,1,Planned,529,24287,Batteries
+2022-12_H6,2022-12,6,0,2023-06,65491,PALEO,Batteries,200,200,482,24281,N,Planned,1,Planned,644,24289,Batteries
+2022-12_H6,2022-12,6,0,2023-06,65492,PAVO,Batteries,175,175,483,24281,N,Planned,1,Planned,530,24287,Batteries
+2022-12_H6,2022-12,6,0,2023-06,65493,TORTO,Batteries,50,50,484,24281,N,Planned,1,Planned,531,24287,Batteries
+2022-12_H6,2022-12,6,0,2023-06,65495,BALLH,Onshore Wind Turbine,215/2,107.5,485,24281,N,Planned,1,Planned,284,24284,Onshore Wind Turbine
+2022-12_H6,2022-12,6,0,2023-06,65496,BLUES,Onshore Wind Turbine,559/5,111.8,215,24277,N,Planned,1,Planned,285,24284,Onshore Wind Turbine
+2022-12_H6,2022-12,6,0,2023-06,65507,VCGSP,Solar Photovoltaic,23/10,2.2999999999999998,285,24278,N,Planned,1,Planned,532,24287,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65511,44444,Solar Photovoltaic,250,250,117,24276,U,technology_changed,1,Operating,24542,24276,Onshore Wind Turbine
+2022-12_H6,2022-12,6,0,2023-06,65514,13260,Solar Photovoltaic,1,1,286,24278,P,operating_in_horizon,1,Operating,24544,24277,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65522,65013,Onshore Wind Turbine,106,106,216,24277,P,operating_in_horizon,1,Operating,24550,24280,Onshore Wind Turbine
+2022-12_H6,2022-12,6,0,2023-06,65523,14057,Solar Photovoltaic,11/5,2.2000000000000002,217,24277,P,operating_in_horizon,1,Operating,24551,24280,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65524,14069,Solar Photovoltaic,8/5,1.6,418,24280,N,Planned,1,Planned,606,24288,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65525,14068,Solar Photovoltaic,33/10,3.3,287,24278,N,Planned,1,Planned,192,24283,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65526,15112,Solar Photovoltaic,2,2,288,24278,N,Planned,1,Planned,50,24282,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65527,17024,Solar Photovoltaic,5/2,2.5,289,24278,N,Planned,1,Planned,533,24287,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65531,BESS1,Batteries,5,5,218,24277,P,operating_in_horizon,1,Operating,24554,24276,Batteries
+2022-12_H6,2022-12,6,0,2023-06,65546,WINER,Onshore Wind Turbine,301,301,118,24276,P,operating_in_horizon,1,Operating,24705,24276,Onshore Wind Turbine
+2022-12_H6,2022-12,6,0,2023-06,65562,ABFSP,Solar Photovoltaic,43/10,4.3,290,24278,N,Planned,1,Planned,51,24282,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65562,ABSBA,Batteries,8/5,1.6,291,24278,N,Planned,1,Planned,52,24282,Batteries
+2022-12_H6,2022-12,6,0,2023-06,65592,1,Solar Photovoltaic,149/2,74.5,359,24279,P,operating_in_horizon,1,Operating,24858,24279,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65593,1,Solar Photovoltaic,149/2,74.5,360,24279,P,operating_in_horizon,1,Operating,24859,24279,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65594,1,Solar Photovoltaic,149/2,74.5,361,24279,P,operating_in_horizon,1,Operating,24860,24279,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65615,19009,Solar Photovoltaic,6/5,1.2,362,24279,N,Planned,1,Planned,193,24283,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65616,20031,Solar Photovoltaic,13/5,2.6,119,24276,N,Planned,1,Planned,752,24292,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65629,SRMCK,Solar Photovoltaic,70,70,120,24276,N,Planned,1,Planned,53,24282,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65630,SRBEL,Solar Photovoltaic,35,35,219,24277,N,Planned,1,Planned,54,24282,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65633,BESS1,Batteries,18/5,3.6,292,24278,N,Planned,1,Planned,55,24282,Batteries
+2022-12_H6,2022-12,6,0,2023-06,65656,HEORG,Batteries,20,20,486,24281,N,Planned,1,Planned,416,24286,Batteries
+2022-12_H6,2022-12,6,0,2023-06,65657,HESJG,Batteries,65,65,487,24281,N,Planned,1,Planned,417,24286,Batteries
+2022-12_H6,2022-12,6,0,2023-06,65664,GENBA,Batteries,477/5,95.4,293,24278,N,Canceled or Postponed,1,Canceled or Postponed,1369,,Batteries
+2022-12_H6,2022-12,6,0,2023-06,65677,BESS,Batteries,103/5,20.6,363,24279,N,Planned,1,Planned,57,24282,Batteries
+2022-12_H6,2022-12,6,0,2023-06,65692,NY6,Batteries,20,20,419,24280,P,operating_in_horizon,1,Operating,24921,24280,Batteries
+2022-12_H6,2022-12,6,0,2023-06,65697,1A,Batteries,3/2,1.5,220,24277,N,Planned,1,Planned,58,24282,Batteries
+2022-12_H6,2022-12,6,0,2023-06,65697,1B,Solar Photovoltaic,3/2,1.5,221,24277,N,Planned,1,Planned,59,24282,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65699,TX19,Batteries,50,50,294,24278,N,Planned,1,Planned,60,24282,Batteries
+2022-12_H6,2022-12,6,0,2023-06,65700,TX21,Batteries,50,50,295,24278,N,Planned,1,Planned,61,24282,Batteries
+2022-12_H6,2022-12,6,0,2023-06,65702,GEN01,Solar Photovoltaic,200,200,364,24279,P,operating_in_horizon,1,Operating,24926,24281,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65705,CANOE,Solar Photovoltaic,63/10,6.3,121,24276,P,operating_in_horizon,1,Operating,24927,24276,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65714,32004,Onshore Wind Turbine,100,100,122,24276,P,operating_in_horizon,1,Operating,24931,24276,Onshore Wind Turbine
+2022-12_H6,2022-12,6,0,2023-06,65715,GPFWF,Onshore Wind Turbine,1122/5,224.4,123,24276,P,operating_in_horizon,1,Operating,24932,24277,Onshore Wind Turbine
+2022-12_H6,2022-12,6,0,2023-06,65729,GABR,Solar Photovoltaic,9/5,1.8,124,24276,P,operating_in_horizon,1,Operating,24945,24276,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65734,OBIBS,Batteries,140,140,488,24281,N,Planned,1,Planned,288,24284,Batteries
+2022-12_H6,2022-12,6,0,2023-06,65734,OBIPV,Solar Photovoltaic,1491/5,298.2,489,24281,N,Planned,1,Planned,289,24284,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65741,SRW2,Onshore Wind Turbine,1003/10,100.3,420,24280,N,Planned,1,Planned,197,24283,Onshore Wind Turbine
+2022-12_H6,2022-12,6,0,2023-06,65742,DWF02,Onshore Wind Turbine,1121/10,112.1,222,24277,P,operating_in_horizon,1,Operating,24951,24278,Onshore Wind Turbine
+2022-12_H6,2022-12,6,0,2023-06,65749,LS22,Solar Photovoltaic,14/5,2.8,421,24280,N,Planned,1,Planned,351,24285,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65758,AHERN,Solar Photovoltaic,2,2,296,24278,P,operating_in_horizon,1,Operating,24964,24280,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65760,ELSAU,Onshore Wind Turbine,301,301,365,24279,N,Planned,1,Planned,292,24284,Onshore Wind Turbine
+2022-12_H6,2022-12,6,0,2023-06,65790,CGWIN,Onshore Wind Turbine,984/5,196.8,223,24277,N,Planned,1,Planned,62,24282,Onshore Wind Turbine
+2022-12_H6,2022-12,6,0,2023-06,65793,CVS,Solar Photovoltaic,864/5,172.8,125,24276,P,operating_in_horizon,1,Operating,24996,24280,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65796,BAIL1,Solar Photovoltaic,2,2,297,24278,N,Planned,1,Planned,199,24283,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65797,ELBA,Solar Photovoltaic,2,2,224,24277,P,operating_in_horizon,1,Operating,24998,24277,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65798,ESTON,Solar Photovoltaic,33/10,3.3,298,24278,N,Planned,1,Planned,63,24282,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65799,DKLB1,Solar Photovoltaic,2,2,366,24279,N,Planned,1,Planned,64,24282,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65800,DKLB2,Solar Photovoltaic,2,2,367,24279,N,Planned,1,Planned,65,24282,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65803,BARAS,Solar Photovoltaic,2,2,490,24281,N,Planned,1,Planned,66,24282,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65806,528,Solar Photovoltaic,9/2,4.5,126,24276,P,operating_in_horizon,1,Operating,25000,24277,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65812,FRMVL,Batteries,99/10,9.9,422,24280,N,Planned,1,Planned,352,24285,Batteries
+2022-12_H6,2022-12,6,0,2023-06,65814,GOMEZ,Batteries,99/10,9.9,368,24279,P,operating_in_horizon,1,Operating,25005,24280,Batteries
+2022-12_H6,2022-12,6,0,2023-06,65820,OWS,Solar Photovoltaic,103/2,51.5,299,24278,N,Planned,1,Planned,67,24282,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65829,HOLCO,Batteries,99/10,9.9,127,24276,P,operating_in_horizon,1,Operating,25011,24276,Batteries
+2022-12_H6,2022-12,6,0,2023-06,65830,JUNCT,Batteries,99/10,9.9,369,24279,N,Planned,1,Planned,201,24283,Batteries
+2022-12_H6,2022-12,6,0,2023-06,65832,OLNEY,Batteries,99/10,9.9,370,24279,P,operating_in_horizon,1,Operating,25013,24280,Batteries
+2022-12_H6,2022-12,6,0,2023-06,65835,SCRWB,Batteries,99/10,9.9,225,24277,P,operating_in_horizon,1,Operating,25016,24276,Batteries
+2022-12_H6,2022-12,6,0,2023-06,65837,VALVR,Batteries,99/10,9.9,371,24279,N,Planned,1,Planned,353,24285,Batteries
+2022-12_H6,2022-12,6,0,2023-06,65839,GEN1,Solar Photovoltaic,20,20,372,24279,P,operating_in_horizon,1,Operating,25019,24281,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65890,BAIL2,Solar Photovoltaic,2,2,300,24278,N,Planned,1,Planned,203,24283,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65896,GUCS1,Solar Photovoltaic,13/5,2.6,491,24281,N,Planned,1,Planned,204,24283,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65933,1,Batteries,80,80,301,24278,P,operating_in_horizon,1,Operating,25025,24280,Batteries
+2022-12_H6,2022-12,6,0,2023-06,65940,SCSP1,Solar Photovoltaic,3/2,1.5,226,24277,N,Planned,1,Planned,544,24287,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65940,SCSPB,Batteries,1/2,0.5,227,24277,N,Planned,1,Planned,545,24287,Batteries
+2022-12_H6,2022-12,6,0,2023-06,65945,GENS,Natural Gas Internal Combustion Engine,9/5,1.8,128,24276,P,operating_in_horizon,1,Operating,25028,24278,Natural Gas Internal Combustion Engine
+2022-12_H6,2022-12,6,0,2023-06,65949,SMITH,Solar Photovoltaic,8,8,129,24276,P,operating_in_horizon,1,Operating,25031,24279,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65950,SOBAT,Batteries,9/5,1.8,130,24276,P,operating_in_horizon,1,Operating,25032,24280,Batteries
+2022-12_H6,2022-12,6,0,2023-06,65950,SOH,Solar Photovoltaic,19/5,3.8,131,24276,P,operating_in_horizon,1,Operating,25033,24280,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65951,BG1,Batteries,12,12,132,24276,P,operating_in_horizon,1,Operating,25034,24280,Batteries
+2022-12_H6,2022-12,6,0,2023-06,65952,AD1,Batteries,20,20,228,24277,P,operating_in_horizon,1,Operating,25035,24281,Batteries
+2022-12_H6,2022-12,6,0,2023-06,65953,HW1,Batteries,7,7,229,24277,P,operating_in_horizon,1,Operating,25036,24278,Batteries
+2022-12_H6,2022-12,6,0,2023-06,65956,STORY,Solar Photovoltaic,88,88,492,24281,N,Planned,1,Planned,546,24287,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65958,GEN1,Solar Photovoltaic,11/10,1.1000000000000001,230,24277,N,Planned,1,Planned,207,24283,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65961,GEN1,Solar Photovoltaic,17/10,1.7,302,24278,N,Planned,1,Planned,68,24282,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65962,MS4,Solar Photovoltaic,105/2,52.5,493,24281,N,Planned,1,Planned,547,24287,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65962,MS4B,Batteries,10,10,494,24281,N,Planned,1,Planned,548,24287,Batteries
+2022-12_H6,2022-12,6,0,2023-06,65963,MS5,Solar Photovoltaic,60,60,495,24281,N,Planned,1,Planned,549,24287,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65963,MS5B,Batteries,60,60,496,24281,N,Planned,1,Planned,550,24287,Batteries
+2022-12_H6,2022-12,6,0,2023-06,65970,1,Solar Photovoltaic,3,3,373,24279,N,Planned,1,Planned,208,24283,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65971,WT1,Onshore Wind Turbine,3017/10,301.7,133,24276,P,operating_in_horizon,1,Operating,25041,24278,Onshore Wind Turbine
+2022-12_H6,2022-12,6,0,2023-06,65980,WCBS,Batteries,131,131,231,24277,P,operating_in_horizon,1,Operating,25047,24281,Batteries
+2022-12_H6,2022-12,6,0,2023-06,65985,461,Solar Photovoltaic,19/5,3.8,303,24278,N,Planned,1,Planned,209,24283,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65986,USSGG,Solar Photovoltaic,1,1,497,24281,N,Planned,1,Planned,69,24282,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65987,DP1,Batteries,325,325,498,24281,N,Planned,1,Planned,70,24282,Batteries
+2022-12_H6,2022-12,6,0,2023-06,65988,DP2,Batteries,75,75,499,24281,N,Planned,1,Planned,71,24282,Batteries
+2022-12_H6,2022-12,6,0,2023-06,65989,MNC01,Solar Photovoltaic,1,1,374,24279,N,Planned,1,Planned,72,24282,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65990,USSGB,Solar Photovoltaic,2,2,375,24279,N,Planned,1,Planned,356,24285,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65991,USSDF,Solar Photovoltaic,1,1,423,24280,N,Planned,1,Planned,73,24282,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65992,USWOF,Solar Photovoltaic,1,1,424,24280,N,Planned,1,Planned,74,24282,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65993,USWON,Solar Photovoltaic,1,1,425,24280,N,Planned,1,Planned,75,24282,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65994,20066,Solar Photovoltaic,3,3,134,24276,P,operating_in_horizon,1,Operating,25051,24278,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,65995,20052,Solar Photovoltaic,3,3,232,24277,N,Planned,1,Planned,76,24282,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,66001,CHVB,Onshore Wind Turbine,1191/5,238.2,500,24281,P,operating_in_horizon,1,Operating,25053,24280,Onshore Wind Turbine
+2022-12_H6,2022-12,6,0,2023-06,66004,TTLOW,Solar Photovoltaic,1,1,135,24276,P,operating_in_horizon,1,Operating,25055,24276,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,66006,BA,Batteries,366/5,73.2,426,24280,N,Planned,1,Planned,359,24285,Batteries
+2022-12_H6,2022-12,6,0,2023-06,66010,460,Solar Photovoltaic,21/5,4.2,304,24278,N,Planned,1,Planned,77,24282,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,66023,18009,Solar Photovoltaic,7/5,1.4,305,24278,N,Planned,1,Planned,297,24284,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,66023,19043,Batteries,1,1,233,24277,N,Planned,1,Planned,298,24284,Batteries
+2022-12_H6,2022-12,6,0,2023-06,66029,CLCSG,Solar Photovoltaic,1,1,501,24281,N,Planned,1,Planned,78,24282,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,66030,JOHN2,Solar Photovoltaic,1,1,306,24278,P,operating_in_horizon,1,Operating,25068,24278,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,66035,457,Solar Photovoltaic,13/5,2.6,136,24276,P,operating_in_horizon,1,Operating,25073,24277,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,66039,457,Solar Photovoltaic,5/2,2.5,137,24276,P,operating_in_horizon,1,Operating,25076,24277,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,66040,23204,Solar Photovoltaic,7/2,3.5,234,24277,N,Planned,1,Planned,79,24282,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,66041,63231,Solar Photovoltaic,5,5,376,24279,N,Planned,1,Planned,80,24282,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,66042,63232,Solar Photovoltaic,7/2,3.5,377,24279,N,Planned,1,Planned,81,24282,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,66043,63233,Solar Photovoltaic,49/10,4.9000000000000004,502,24281,N,Planned,1,Planned,82,24282,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,66044,70824,Solar Photovoltaic,17/5,3.4,427,24280,N,Planned,1,Planned,83,24282,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,66045,70825,Solar Photovoltaic,7/2,3.5,428,24280,N,Planned,1,Planned,84,24282,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,66055,CATHC,Solar Photovoltaic,5,5,307,24278,P,operating_in_horizon,1,Operating,25084,24280,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,66059,W11,Natural Gas Internal Combustion Engine,94/5,18.8,429,24280,N,Planned,1,Planned,85,24282,Natural Gas Internal Combustion Engine
+2022-12_H6,2022-12,6,0,2023-06,66059,W12,Natural Gas Internal Combustion Engine,94/5,18.8,430,24280,N,Planned,1,Planned,86,24282,Natural Gas Internal Combustion Engine
+2022-12_H6,2022-12,6,0,2023-06,66059,W13,Natural Gas Internal Combustion Engine,94/5,18.8,431,24280,N,Planned,1,Planned,87,24282,Natural Gas Internal Combustion Engine
+2022-12_H6,2022-12,6,0,2023-06,66059,W14,Natural Gas Internal Combustion Engine,94/5,18.8,432,24280,N,Planned,1,Planned,88,24282,Natural Gas Internal Combustion Engine
+2022-12_H6,2022-12,6,0,2023-06,66059,W15,Natural Gas Internal Combustion Engine,94/5,18.8,433,24280,N,Planned,1,Planned,89,24282,Natural Gas Internal Combustion Engine
+2022-12_H6,2022-12,6,0,2023-06,66059,W16,Natural Gas Internal Combustion Engine,94/5,18.8,434,24280,N,Planned,1,Planned,90,24282,Natural Gas Internal Combustion Engine
+2022-12_H6,2022-12,6,0,2023-06,66059,W17,Natural Gas Internal Combustion Engine,94/5,18.8,435,24280,N,Planned,1,Planned,91,24282,Natural Gas Internal Combustion Engine
+2022-12_H6,2022-12,6,0,2023-06,66067,KES1,Batteries,185,185,436,24280,N,Planned,1,Planned,211,24283,Batteries
+2022-12_H6,2022-12,6,0,2023-06,66069,462,Solar Photovoltaic,31/10,3.1,308,24278,N,Planned,1,Planned,212,24283,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,66076,20410,Batteries,1,1,378,24279,U,other_or_invalid_operating_date,1,Operating,25096,24267,Batteries
+2022-12_H6,2022-12,6,0,2023-06,66084,14508,Solar Photovoltaic,1,1,309,24278,N,Planned,1,Planned,92,24282,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,66089,CANAL,Solar Photovoltaic,11/2,5.5,138,24276,P,operating_in_horizon,1,Operating,25107,24281,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,66094,561,Solar Photovoltaic,3/2,1.5,139,24276,P,operating_in_horizon,1,Operating,25108,24279,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,66097,371,Solar Photovoltaic,7/5,1.4,140,24276,P,operating_in_horizon,1,Operating,25110,24276,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,66098,573,Solar Photovoltaic,1,1,310,24278,N,Planned,1,Planned,300,24284,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,66099,459,Solar Photovoltaic,1,1,141,24276,N,Planned,1,Planned,93,24282,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,66112,U1,Solar Photovoltaic,180,180,503,24281,N,Planned,1,Planned,215,24283,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,66115,AML1,Solar Photovoltaic,5,5,142,24276,U,absent,0,,,,
+2022-12_H6,2022-12,6,0,2023-06,66116,AML2,Solar Photovoltaic,5,5,143,24276,U,absent,0,,,,
+2022-12_H6,2022-12,6,0,2023-06,66117,MLBS,Solar Photovoltaic,5,5,144,24276,U,absent,0,,,,
+2022-12_H6,2022-12,6,0,2023-06,66118,MORAN,Solar Photovoltaic,16/5,3.2,145,24276,N,Planned,1,Planned,95,24282,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,66119,POW,Solar Photovoltaic,5,5,146,24276,U,absent,0,,,,
+2022-12_H6,2022-12,6,0,2023-06,66120,REAMS,Solar Photovoltaic,5,5,147,24276,N,Planned,1,Planned,96,24282,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,66121,REDHS,Solar Photovoltaic,5,5,148,24276,N,Planned,1,Planned,97,24282,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,66122,RKML,Solar Photovoltaic,16/5,3.2,149,24276,U,absent,0,,,,
+2022-12_H6,2022-12,6,0,2023-06,66126,292,Solar Photovoltaic,20,20,379,24279,N,Planned,1,Planned,301,24284,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,66135,PELLR,Solar Photovoltaic,4,4,150,24276,P,operating_in_horizon,1,Operating,25113,24280,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,66136,DGLE,Solar Photovoltaic,5,5,151,24276,P,operating_in_horizon,1,Operating,25114,24280,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,66141,711,Solar Photovoltaic,2,2,311,24278,P,operating_in_horizon,1,Operating,25116,24278,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,66144,523,Solar Photovoltaic,5,5,504,24281,N,Planned,1,Planned,302,24284,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,66147,801,Solar Photovoltaic,2,2,380,24279,N,Planned,1,Planned,216,24283,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,66160,569,Solar Photovoltaic,2,2,235,24277,P,operating_in_horizon,1,Operating,25126,24279,Solar Photovoltaic
+2022-12_H6,2022-12,6,0,2023-06,66162,570,Solar Photovoltaic,2,2,236,24277,P,operating_in_horizon,1,Operating,25127,24279,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,10444,LOC1,Solar Photovoltaic,80,80,244,24278,N,operating_after_horizon,1,Operating,8795,24282,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,10554,3ST1,Natural Gas Fired Combined Cycle,40,40,35,24276,P,operating_in_horizon,1,Operating,8900,24276,Natural Gas Fired Combined Cycle
+2022-12_H6,2022-12,6,1,2023-07,10554,3TBG1,Natural Gas Fired Combined Cycle,102,102,36,24276,P,operating_in_horizon,1,Operating,8901,24276,Natural Gas Fired Combined Cycle
+2022-12_H6,2022-12,6,1,2023-07,10554,3TBG2,Natural Gas Fired Combined Cycle,102,102,37,24276,P,operating_in_horizon,1,Operating,8902,24276,Natural Gas Fired Combined Cycle
+2022-12_H6,2022-12,6,1,2023-07,136,CT1,Natural Gas Fired Combined Cycle,1921/5,384.2,237,24278,P,operating_in_horizon,1,Operating,290,24279,Natural Gas Fired Combined Cycle
+2022-12_H6,2022-12,6,1,2023-07,136,CT2,Natural Gas Fired Combined Cycle,1921/5,384.2,238,24278,P,operating_in_horizon,1,Operating,291,24279,Natural Gas Fired Combined Cycle
+2022-12_H6,2022-12,6,1,2023-07,136,ST,Natural Gas Fired Combined Cycle,2074/5,414.8,239,24278,P,operating_in_horizon,1,Operating,292,24279,Natural Gas Fired Combined Cycle
+2022-12_H6,2022-12,6,1,2023-07,1966,8,Petroleum Liquids,9/5,1.8,34,24276,P,operating_in_horizon,1,Operating,3045,24277,Petroleum Liquids
+2022-12_H6,2022-12,6,1,2023-07,2351,GEN5,Conventional Hydroelectric,23/5,4.5999999999999996,383,24280,N,Planned,1,Planned,232,24285,Conventional Hydroelectric
+2022-12_H6,2022-12,6,1,2023-07,260,BAT3,Batteries,350,350,437,24281,P,operating_in_horizon,1,Operating,467,24281,Batteries
+2022-12_H6,2022-12,6,1,2023-07,2678,ENG13,Landfill Gas,3,3,152,24277,N,Planned,1,Planned,302,24286,Landfill Gas
+2022-12_H6,2022-12,6,1,2023-07,2790,4,Natural Gas Fired Combustion Turbine,88,88,384,24280,N,Planned,1,Planned,303,24286,Natural Gas Fired Combustion Turbine
+2022-12_H6,2022-12,6,1,2023-07,3045,7,Conventional Hydroelectric,9,9,242,24278,P,operating_in_horizon,1,Operating,4549,24276,Conventional Hydroelectric
+2022-12_H6,2022-12,6,1,2023-07,3045,8,Conventional Hydroelectric,9,9,243,24278,P,operating_in_horizon,1,Operating,4550,24276,Conventional Hydroelectric
+2022-12_H6,2022-12,6,1,2023-07,3456,6,Natural Gas Fired Combustion Turbine,1139/5,227.8,438,24281,N,Planned,1,Planned,233,24285,Natural Gas Fired Combustion Turbine
+2022-12_H6,2022-12,6,1,2023-07,492,A1,Natural Gas Fired Combustion Turbine,203/5,40.6,240,24278,P,operating_in_horizon,1,Operating,857,24281,Natural Gas Fired Combustion Turbine
+2022-12_H6,2022-12,6,1,2023-07,492,A2,Natural Gas Fired Combustion Turbine,203/5,40.6,312,24279,P,operating_in_horizon,1,Operating,858,24281,Natural Gas Fired Combustion Turbine
+2022-12_H6,2022-12,6,1,2023-07,492,A3,Natural Gas Fired Combustion Turbine,203/5,40.6,313,24279,P,operating_in_horizon,1,Operating,859,24281,Natural Gas Fired Combustion Turbine
+2022-12_H6,2022-12,6,1,2023-07,492,A4,Natural Gas Fired Combustion Turbine,203/5,40.6,314,24279,P,operating_in_horizon,1,Operating,860,24281,Natural Gas Fired Combustion Turbine
+2022-12_H6,2022-12,6,1,2023-07,492,A5,Natural Gas Fired Combustion Turbine,203/5,40.6,315,24279,P,operating_in_horizon,1,Operating,861,24281,Natural Gas Fired Combustion Turbine
+2022-12_H6,2022-12,6,1,2023-07,492,A6,Natural Gas Fired Combustion Turbine,203/5,40.6,316,24279,P,operating_in_horizon,1,Operating,862,24281,Natural Gas Fired Combustion Turbine
+2022-12_H6,2022-12,6,1,2023-07,52148,GEN8,Natural Gas Internal Combustion Engine,2,2,245,24278,N,Planned,1,Planned,128,24284,Natural Gas Internal Combustion Engine
+2022-12_H6,2022-12,6,1,2023-07,52149,GEN18,Natural Gas Internal Combustion Engine,5/2,2.5,385,24280,N,Planned,1,Planned,129,24284,Natural Gas Internal Combustion Engine
+2022-12_H6,2022-12,6,1,2023-07,54296,EG-1H,Natural Gas Internal Combustion Engine,3/2,1.5,38,24276,P,operating_in_horizon,1,Operating,10650,24277,Natural Gas Internal Combustion Engine
+2022-12_H6,2022-12,6,1,2023-07,54808,DE1,Petroleum Liquids,5/2,2.5,246,24278,N,Planned,1,Planned,236,24285,Petroleum Liquids
+2022-12_H6,2022-12,6,1,2023-07,54808,GR1,Natural Gas Internal Combustion Engine,13/5,2.6,318,24279,N,Planned,1,Planned,237,24285,Natural Gas Internal Combustion Engine
+2022-12_H6,2022-12,6,1,2023-07,54809,TG3,Natural Gas Steam Turbine,3,3,319,24279,N,Planned,1,Planned,130,24284,Natural Gas Steam Turbine
+2022-12_H6,2022-12,6,1,2023-07,55044,STG2,Wood/Wood Waste Biomass,144/5,28.8,39,24276,P,operating_in_horizon,1,Operating,11610,24277,Wood/Wood Waste Biomass
+2022-12_H6,2022-12,6,1,2023-07,56,LEC1,Natural Gas Fired Combined Cycle,459,459,381,24280,N,Planned,1,Planned,124,24284,Natural Gas Fired Combined Cycle
+2022-12_H6,2022-12,6,1,2023-07,56,LEC2,Natural Gas Fired Combined Cycle,2737/10,273.7,382,24280,N,Planned,1,Planned,125,24284,Natural Gas Fired Combined Cycle
+2022-12_H6,2022-12,6,1,2023-07,56615,G200,Conventional Hydroelectric,43/10,4.3,439,24281,N,Planned,1,Planned,305,24286,Conventional Hydroelectric
+2022-12_H6,2022-12,6,1,2023-07,57504,GTG2,Natural Gas Fired Combustion Turbine,50,50,440,24281,N,Planned,1,Planned,238,24285,Natural Gas Fired Combustion Turbine
+2022-12_H6,2022-12,6,1,2023-07,59118,SABAL,Batteries,24,24,441,24281,N,Planned,1,Planned,131,24284,Batteries
+2022-12_H6,2022-12,6,1,2023-07,59572,PV1,Solar Photovoltaic,16,16,247,24278,N,Planned,1,Planned,386,24287,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,59596,PV1,Solar Photovoltaic,20,20,386,24280,N,Planned,1,Planned,751,24293,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,59966,ES1,Batteries,11,11,320,24279,P,operating_in_horizon,1,Operating,18667,24278,Batteries
+2022-12_H6,2022-12,6,1,2023-07,60020,PV1,Solar Photovoltaic,49/10,4.9000000000000004,387,24280,N,Planned,1,Planned,7,24283,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,60028,PV1,Solar Photovoltaic,89/10,8.9,388,24280,N,Planned,1,Planned,8,24283,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,60192,NFCP1,Other Waste Biomass,2,2,442,24281,N,Planned,1,Planned,306,24286,Other Waste Biomass
+2022-12_H6,2022-12,6,1,2023-07,60325,GEN01,Solar Photovoltaic,72,72,321,24279,U,absent,0,,,,
+2022-12_H6,2022-12,6,1,2023-07,60387,GEN3,Natural Gas Fired Combustion Turbine,190,190,248,24278,P,operating_in_horizon,1,Operating,19105,24279,Natural Gas Fired Combustion Turbine
+2022-12_H6,2022-12,6,1,2023-07,60387,GEN4,Natural Gas Fired Combustion Turbine,190,190,249,24278,P,operating_in_horizon,1,Operating,19106,24279,Natural Gas Fired Combustion Turbine
+2022-12_H6,2022-12,6,1,2023-07,60466,WTHF,Conventional Hydroelectric,1,1,250,24278,N,Planned,1,Planned,240,24285,Conventional Hydroelectric
+2022-12_H6,2022-12,6,1,2023-07,60596,1,Onshore Wind Turbine,130,130,40,24276,P,operating_in_horizon,1,Operating,19317,24277,Onshore Wind Turbine
+2022-12_H6,2022-12,6,1,2023-07,6061,MOR1,Natural Gas Fired Combined Cycle,550,550,317,24279,P,operating_in_horizon,1,Operating,6139,24278,Natural Gas Fired Combined Cycle
+2022-12_H6,2022-12,6,1,2023-07,60850,PV1,Solar Photovoltaic,5,5,389,24280,N,Planned,1,Planned,241,24285,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,60988,HY1,Conventional Hydroelectric,7/5,1.4,443,24281,N,Planned,1,Planned,753,24293,Conventional Hydroelectric
+2022-12_H6,2022-12,6,1,2023-07,61037,APPL,Solar Photovoltaic,2,2,444,24281,N,Planned,1,Planned,388,24287,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,61364,HHB,Other Waste Biomass,36,36,445,24281,N,Planned,1,Planned,932,24299,Other Waste Biomass
+2022-12_H6,2022-12,6,1,2023-07,61365,FBES,Batteries,40,40,41,24276,P,operating_in_horizon,1,Operating,20149,24278,Batteries
+2022-12_H6,2022-12,6,1,2023-07,61446,PV2,Solar Photovoltaic,45,45,153,24277,P,operating_in_horizon,1,Operating,20285,24280,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,61447,PV3,Solar Photovoltaic,20,20,154,24277,P,operating_in_horizon,1,Operating,20286,24280,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,61448,PV4,Solar Photovoltaic,20,20,155,24277,P,operating_in_horizon,1,Operating,20287,24280,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,61449,PV5,Solar Photovoltaic,20,20,156,24277,P,operating_in_horizon,1,Operating,20288,24280,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,61743,MMH2,Other Natural Gas,37/10,3.7,42,24276,U,other_or_invalid_operating_date,1,Operating,20712,24275,Other Natural Gas
+2022-12_H6,2022-12,6,1,2023-07,61743,MMH3,Other Natural Gas,37/10,3.7,43,24276,U,other_or_invalid_operating_date,1,Operating,20713,24275,Other Natural Gas
+2022-12_H6,2022-12,6,1,2023-07,61801,10002,Batteries,25,25,322,24279,N,Planned,1,Planned,9,24283,Batteries
+2022-12_H6,2022-12,6,1,2023-07,61803,10003,Batteries,10,10,251,24278,N,Planned,1,Planned,132,24284,Batteries
+2022-12_H6,2022-12,6,1,2023-07,61852,ESMSF,Solar Photovoltaic,300,300,323,24279,P,operating_in_horizon,1,Operating,20837,24280,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,61910,YEOM,Solar Photovoltaic,44/5,8.8000000000000007,446,24281,N,Planned,1,Planned,754,24293,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,62113,ST-CA,Onshore Wind Turbine,191/2,95.5,324,24279,N,Planned,1,Planned,133,24284,Onshore Wind Turbine
+2022-12_H6,2022-12,6,1,2023-07,62248,2,Batteries,75,75,447,24281,N,Planned,1,Planned,11,24283,Batteries
+2022-12_H6,2022-12,6,1,2023-07,62460,DESI2,Batteries,7/5,1.4,157,24277,U,other_or_invalid_operating_date,1,Operating,21452,24237,Batteries
+2022-12_H6,2022-12,6,1,2023-07,62517,1142,Solar Photovoltaic,23/10,2.2999999999999998,325,24279,U,other_or_invalid_operating_date,1,Operating,21502,24275,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,62518,1181,Solar Photovoltaic,23/10,2.2999999999999998,326,24279,U,other_or_invalid_operating_date,1,Operating,21503,24275,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,62519,1244,Solar Photovoltaic,23/10,2.2999999999999998,327,24279,U,other_or_invalid_operating_date,1,Operating,21504,24275,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,62541,ES1,Batteries,173/10,17.3,44,24276,P,operating_in_horizon,1,Operating,21521,24277,Batteries
+2022-12_H6,2022-12,6,1,2023-07,62546,ALMND,Solar Photovoltaic,199/10,19.899999999999999,328,24279,N,Planned,1,Planned,12,24283,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,62561,BA,Batteries,50,50,45,24276,N,operating_after_horizon,1,Operating,21539,24282,Batteries
+2022-12_H6,2022-12,6,1,2023-07,62562,BA,Batteries,50,50,46,24276,P,operating_in_horizon,1,Operating,21542,24281,Batteries
+2022-12_H6,2022-12,6,1,2023-07,62729,PAIN1,Batteries,10,10,329,24279,N,Planned,1,Planned,248,24285,Batteries
+2022-12_H6,2022-12,6,1,2023-07,62771,DBS1,Solar Photovoltaic,10,10,330,24279,N,Planned,1,Planned,13,24283,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,62771,DBS2,Solar Photovoltaic,10,10,331,24279,N,Planned,1,Planned,14,24283,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,62771,DBS3,Solar Photovoltaic,10,10,332,24279,N,Planned,1,Planned,15,24283,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,62771,DBS4,Solar Photovoltaic,10,10,333,24279,N,Planned,1,Planned,16,24283,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,62783,BLKJK,Onshore Wind Turbine,1198/5,239.6,252,24278,P,operating_in_horizon,1,Operating,21821,24280,Onshore Wind Turbine
+2022-12_H6,2022-12,6,1,2023-07,62854,SJS,Solar Photovoltaic,20,20,158,24277,P,operating_in_horizon,1,Operating,21872,24277,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,62949,GPS1,Natural Gas Fired Combined Cycle,685,685,159,24277,P,operating_in_horizon,1,Operating,21964,24277,Natural Gas Fired Combined Cycle
+2022-12_H6,2022-12,6,1,2023-07,62949,GPS2,Natural Gas Fired Combined Cycle,685,685,160,24277,P,operating_in_horizon,1,Operating,21965,24277,Natural Gas Fired Combined Cycle
+2022-12_H6,2022-12,6,1,2023-07,62949,GPS3,Natural Gas Fired Combined Cycle,685,685,253,24278,P,operating_in_horizon,1,Operating,21966,24279,Natural Gas Fired Combined Cycle
+2022-12_H6,2022-12,6,1,2023-07,62964,EL50M,Batteries,50,50,161,24277,P,operating_in_horizon,1,Operating,21980,24277,Batteries
+2022-12_H6,2022-12,6,1,2023-07,62971,SYWEB,Batteries,29/10,2.9,47,24276,P,operating_in_horizon,1,Operating,21989,24277,Batteries
+2022-12_H6,2022-12,6,1,2023-07,62974,SYMIB,Batteries,19/5,3.8,48,24276,P,operating_in_horizon,1,Operating,21995,24277,Batteries
+2022-12_H6,2022-12,6,1,2023-07,63172,ARESS,Batteries,150,150,162,24277,N,operating_after_horizon,1,Operating,22191,24282,Batteries
+2022-12_H6,2022-12,6,1,2023-07,63194,GEN1,Solar Photovoltaic,300,300,334,24279,N,Planned,1,Planned,137,24284,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,63195,ACP3,Solar Photovoltaic,13/5,2.6,254,24278,P,operating_in_horizon,1,Operating,22210,24279,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,63233,UNIT1,Solar Photovoltaic,108,108,163,24277,P,operating_in_horizon,1,Operating,22243,24278,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,63238,WB1,Batteries,20,20,255,24278,N,operating_after_horizon,1,Operating,22250,24282,Batteries
+2022-12_H6,2022-12,6,1,2023-07,63339,09751,Batteries,3,3,49,24276,N,Planned,1,Planned,17,24283,Batteries
+2022-12_H6,2022-12,6,1,2023-07,63342,BKII,Onshore Wind Turbine,1621/10,162.1,50,24276,N,Planned,1,Planned,138,24284,Onshore Wind Turbine
+2022-12_H6,2022-12,6,1,2023-07,63441,S1,Solar Photovoltaic,162,162,256,24278,P,operating_in_horizon,1,Operating,22455,24279,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,63491,OEC1,Geothermal,37,37,164,24277,P,operating_in_horizon,1,Operating,22514,24279,Geothermal
+2022-12_H6,2022-12,6,1,2023-07,63551,PGR21,Solar Photovoltaic,2,2,165,24277,N,operating_after_horizon,1,Operating,22592,24282,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,63559,GT1,Natural Gas Fired Combustion Turbine,65,65,448,24281,N,Planned,1,Planned,18,24283,Natural Gas Fired Combustion Turbine
+2022-12_H6,2022-12,6,1,2023-07,63622,OES01,Other Waste Biomass,13/10,1.3,257,24278,N,Planned,1,Planned,538,24288,Other Waste Biomass
+2022-12_H6,2022-12,6,1,2023-07,63622,OES02,Other Waste Biomass,13/10,1.3,258,24278,N,Planned,1,Planned,539,24288,Other Waste Biomass
+2022-12_H6,2022-12,6,1,2023-07,63731,NT125,Batteries,125,125,449,24281,P,operating_in_horizon,1,Operating,22826,24281,Batteries
+2022-12_H6,2022-12,6,1,2023-07,63731,NT325,Solar Photovoltaic,325,325,450,24281,P,operating_in_horizon,1,Operating,22827,24281,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,63757,MAD01,Batteries,100,100,166,24277,P,operating_in_horizon,1,Operating,22853,24278,Batteries
+2022-12_H6,2022-12,6,1,2023-07,63766,ARHA1,Solar Photovoltaic,95,95,335,24279,N,Planned,1,Planned,21,24283,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,63776,TW100,Batteries,100,100,390,24280,P,operating_in_horizon,1,Operating,22878,24281,Batteries
+2022-12_H6,2022-12,6,1,2023-07,63776,TW300,Solar Photovoltaic,248,248,391,24280,P,operating_in_horizon,1,Operating,22879,24281,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,63787,PHILL,Solar Photovoltaic,20,20,392,24280,N,Planned,1,Planned,618,24290,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,63789,ENSH2,Solar Photovoltaic,26,26,393,24280,N,Planned,1,Planned,139,24284,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,63797,GER01,Solar Photovoltaic,80,80,336,24279,N,Planned,1,Planned,22,24283,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,63808,PGR30,Solar Photovoltaic,75,75,51,24276,P,operating_in_horizon,1,Operating,22901,24276,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,63827,95,Solar Photovoltaic,50,50,337,24279,N,Planned,1,Planned,140,24284,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,63845,DEPUE,Solar Photovoltaic,20,20,167,24277,P,operating_in_horizon,1,Operating,22930,24277,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,63882,GEN1,Solar Photovoltaic,200,200,451,24281,N,Planned,1,Planned,146,24284,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,63884,GEN1,Solar Photovoltaic,310,310,452,24281,N,Planned,1,Planned,147,24284,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,63900,KLOAB,Batteries,30,30,168,24277,P,operating_in_horizon,1,Operating,22957,24279,Batteries
+2022-12_H6,2022-12,6,1,2023-07,63900,YKLOA,Solar Photovoltaic,30,30,169,24277,P,operating_in_horizon,1,Operating,22958,24279,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,63909,OTTER,Solar Photovoltaic,60,60,52,24276,N,Planned,1,Planned,250,24285,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,63931,GEN1,Natural Gas Fired Combined Cycle,650,650,394,24280,P,operating_in_horizon,1,Operating,22985,24281,Natural Gas Fired Combined Cycle
+2022-12_H6,2022-12,6,1,2023-07,63931,GEN2,Natural Gas Fired Combined Cycle,650,650,395,24280,P,operating_in_horizon,1,Operating,22986,24281,Natural Gas Fired Combined Cycle
+2022-12_H6,2022-12,6,1,2023-07,63985,FBS,Solar Photovoltaic,145,145,338,24279,N,Planned,1,Planned,25,24283,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,64005,MMR-1,Other Waste Biomass,14/5,2.8,259,24278,N,Planned,1,Planned,26,24283,Other Waste Biomass
+2022-12_H6,2022-12,6,1,2023-07,64032,MTSUN,Solar Photovoltaic,80,80,53,24276,P,operating_in_horizon,1,Operating,23086,24276,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,64050,CMABS,Batteries,2,2,170,24277,P,operating_in_horizon,1,Operating,23100,24277,Batteries
+2022-12_H6,2022-12,6,1,2023-07,64050,CMAPV,Solar Photovoltaic,1,1,171,24277,P,operating_in_horizon,1,Operating,23101,24277,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,64075,TAYG2,Solar Photovoltaic,1019/5,203.8,260,24278,N,operating_after_horizon,1,Operating,23121,24282,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,64077,ALBNY,Solar Photovoltaic,20,20,396,24280,N,Planned,1,Planned,313,24286,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,64086,NORG,Solar Photovoltaic,20,20,397,24280,N,Planned,1,Planned,403,24287,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,64088,WT2,Onshore Wind Turbine,401/2,200.5,54,24276,P,operating_in_horizon,1,Operating,23132,24280,Onshore Wind Turbine
+2022-12_H6,2022-12,6,1,2023-07,64089,IGN01,Batteries,100,100,172,24277,P,operating_in_horizon,1,Operating,23133,24278,Batteries
+2022-12_H6,2022-12,6,1,2023-07,64098,3,Solar Photovoltaic,1,1,55,24276,N,Planned,1,Planned,404,24287,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,64134,ENX09,Solar Photovoltaic,80,80,261,24278,N,Planned,1,Planned,873,24297,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,64136,SYSO,Solar Photovoltaic,42,42,173,24277,P,operating_in_horizon,1,Operating,23187,24278,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,64155,2001,Solar Photovoltaic,2,2,56,24276,P,operating_in_horizon,1,Operating,23209,24277,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,64164,ASWBE,Batteries,120,120,57,24276,N,Planned,1,Planned,27,24283,Batteries
+2022-12_H6,2022-12,6,1,2023-07,64164,ASWWT,Onshore Wind Turbine,1751/5,350.2,58,24276,P,operating_in_horizon,1,Operating,23214,24279,Onshore Wind Turbine
+2022-12_H6,2022-12,6,1,2023-07,64189,RSNAK,Solar Photovoltaic,80,80,453,24281,N,Planned,1,Planned,28,24283,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,64231,09170,Batteries,1,1,398,24280,N,Planned,1,Planned,407,24287,Batteries
+2022-12_H6,2022-12,6,1,2023-07,64233,80995,Solar Photovoltaic,500,500,339,24279,N,Planned,1,Planned,581,24289,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,64252,RICH6,Solar Photovoltaic,53/10,5.3,262,24278,N,operating_after_horizon,1,Operating,23286,24282,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,64259,OCICR,Solar Photovoltaic,100,100,263,24278,N,Planned,1,Planned,31,24283,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,64260,OCISO,Solar Photovoltaic,100,100,264,24278,N,Planned,1,Planned,32,24283,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,64427,CSP1,Solar Photovoltaic,5,5,340,24279,N,Planned,1,Planned,148,24284,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,64429,19001,Solar Photovoltaic,13/5,2.6,59,24276,P,operating_in_horizon,1,Operating,23457,24278,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,64484,SCRDR,Solar Photovoltaic,1,1,174,24277,P,operating_in_horizon,1,Operating,23518,24276,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,64485,CRLNE,Solar Photovoltaic,1,1,341,24279,P,operating_in_horizon,1,Operating,23519,24280,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,64489,GEN1,Solar Photovoltaic,138,138,399,24280,N,Planned,1,Planned,33,24283,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,64489,GEN2,Batteries,115,115,400,24280,N,Planned,1,Planned,34,24283,Batteries
+2022-12_H6,2022-12,6,1,2023-07,64505,LFGE2,Landfill Gas,8/5,1.6,342,24279,N,Planned,1,Planned,149,24284,Landfill Gas
+2022-12_H6,2022-12,6,1,2023-07,64509,BAT1,Batteries,3/5,0.6,175,24277,P,operating_in_horizon,1,Operating,23536,24278,Batteries
+2022-12_H6,2022-12,6,1,2023-07,64509,SOL1,Solar Photovoltaic,1/2,0.5,176,24277,P,operating_in_horizon,1,Operating,23537,24278,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,64510,BAT1,Batteries,51/10,5.0999999999999996,177,24277,P,operating_in_horizon,1,Operating,23538,24278,Batteries
+2022-12_H6,2022-12,6,1,2023-07,64510,SOL1,Solar Photovoltaic,5,5,178,24277,P,operating_in_horizon,1,Operating,23539,24278,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,64511,BAT1,Batteries,5/2,2.5,179,24277,P,operating_in_horizon,1,Operating,23540,24278,Batteries
+2022-12_H6,2022-12,6,1,2023-07,64511,SOL1,Solar Photovoltaic,2,2,180,24277,P,operating_in_horizon,1,Operating,23541,24278,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,64512,BAT1,Batteries,1/2,0.5,181,24277,P,operating_in_horizon,1,Operating,23542,24278,Batteries
+2022-12_H6,2022-12,6,1,2023-07,64512,SOL1,Solar Photovoltaic,1/2,0.5,182,24277,P,operating_in_horizon,1,Operating,23543,24278,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,64513,BAT1,Batteries,3/5,0.6,183,24277,P,operating_in_horizon,1,Operating,23544,24278,Batteries
+2022-12_H6,2022-12,6,1,2023-07,64513,SOL1,Solar Photovoltaic,1/2,0.5,184,24277,P,operating_in_horizon,1,Operating,23545,24278,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,64532,NORTN,Solar Photovoltaic,7/5,1.4,60,24276,P,operating_in_horizon,1,Operating,23572,24278,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,64544,WT2,Onshore Wind Turbine,148,148,61,24276,N,Planned,1,Planned,251,24285,Onshore Wind Turbine
+2022-12_H6,2022-12,6,1,2023-07,64545,BA,Batteries,73,73,62,24276,N,Planned,1,Planned,35,24283,Batteries
+2022-12_H6,2022-12,6,1,2023-07,64551,WT2,Onshore Wind Turbine,1149/10,114.9,63,24276,N,Planned,1,Planned,252,24285,Onshore Wind Turbine
+2022-12_H6,2022-12,6,1,2023-07,64567,CMCTY,Solar Photovoltaic,20,20,64,24276,P,operating_in_horizon,1,Operating,23595,24276,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,64619,FUU,Solar Photovoltaic,1,1,65,24276,P,operating_in_horizon,1,Operating,23646,24278,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,64619,UUBAT,Batteries,4/5,0.8,66,24276,P,operating_in_horizon,1,Operating,23647,24278,Batteries
+2022-12_H6,2022-12,6,1,2023-07,64635,GEN01,Solar Photovoltaic,196,196,265,24278,N,Planned,1,Planned,36,24283,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,64656,UHBES,Batteries,25/2,12.5,454,24281,N,Planned,1,Planned,151,24284,Batteries
+2022-12_H6,2022-12,6,1,2023-07,64656,UHWO,Solar Photovoltaic,25/2,12.5,455,24281,N,Planned,1,Planned,152,24284,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,64672,BLUEJ,Solar Photovoltaic,210,210,67,24276,N,operating_after_horizon,1,Operating,23689,24282,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,64672,BLUJS,Batteries,210,210,68,24276,P,operating_in_horizon,1,Operating,23690,24281,Batteries
+2022-12_H6,2022-12,6,1,2023-07,64683,GEN01,Solar Photovoltaic,100,100,401,24280,N,operating_after_horizon,1,Operating,23701,24282,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,64695,BESS,Batteries,3,3,69,24276,N,operating_after_horizon,1,Operating,23709,24282,Batteries
+2022-12_H6,2022-12,6,1,2023-07,64695,TMEF1,Solar Photovoltaic,49/5,9.8000000000000007,70,24276,N,operating_after_horizon,1,Operating,23710,24282,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,64706,ACNT1,Solar Photovoltaic,1,1,456,24281,N,Planned,1,Planned,253,24285,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,64707,ACNT2,Solar Photovoltaic,1,1,457,24281,N,Planned,1,Planned,254,24285,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,64709,GSF01,Solar Photovoltaic,20,20,71,24276,P,operating_in_horizon,1,Operating,23720,24278,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,64711,GSF01,Solar Photovoltaic,20,20,72,24276,P,operating_in_horizon,1,Operating,23722,24276,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,64728,FROLE,Solar Photovoltaic,1,1,402,24280,N,Planned,1,Planned,153,24284,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,64729,MLBRT,Solar Photovoltaic,1,1,403,24280,N,Planned,1,Planned,255,24285,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,64752,ES1,Batteries,5/2,2.5,458,24281,N,Planned,1,Planned,154,24284,Batteries
+2022-12_H6,2022-12,6,1,2023-07,64752,PV1,Solar Photovoltaic,1,1,459,24281,N,Planned,1,Planned,155,24284,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,64759,OLD,Solar Photovoltaic,5,5,73,24276,P,operating_in_horizon,1,Operating,23764,24276,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,64759,OLDBA,Batteries,9/2,4.5,74,24276,P,operating_in_horizon,1,Operating,23765,24276,Batteries
+2022-12_H6,2022-12,6,1,2023-07,64811,UPT1,Batteries,31/10,3.1,75,24276,P,operating_in_horizon,1,Operating,23866,24281,Batteries
+2022-12_H6,2022-12,6,1,2023-07,64811,UPT2,Batteries,31/10,3.1,76,24276,U,absent,0,,,,
+2022-12_H6,2022-12,6,1,2023-07,64811,UPT3,Batteries,31/10,3.1,77,24276,U,absent,0,,,,
+2022-12_H6,2022-12,6,1,2023-07,64811,UPT4,Batteries,31/10,3.1,78,24276,U,absent,0,,,,
+2022-12_H6,2022-12,6,1,2023-07,64811,UPT5,Batteries,31/10,3.1,79,24276,U,absent,0,,,,
+2022-12_H6,2022-12,6,1,2023-07,64811,UPT6,Batteries,31/10,3.1,80,24276,U,absent,0,,,,
+2022-12_H6,2022-12,6,1,2023-07,64811,UPT7,Batteries,31/10,3.1,81,24276,U,absent,0,,,,
+2022-12_H6,2022-12,6,1,2023-07,64811,UPT8,Batteries,31/10,3.1,82,24276,U,absent,0,,,,
+2022-12_H6,2022-12,6,1,2023-07,64832,YELLO,Solar Photovoltaic,274,274,266,24278,P,operating_in_horizon,1,Operating,23898,24281,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,64844,TRB,Batteries,7/5,1.4,460,24281,N,Planned,1,Planned,544,24288,Batteries
+2022-12_H6,2022-12,6,1,2023-07,64844,TRS,Solar Photovoltaic,4,4,461,24281,N,Planned,1,Planned,545,24288,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,64853,NMS1,Solar Photovoltaic,35,35,185,24277,N,Planned,1,Planned,37,24283,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,64853,NMS2,Solar Photovoltaic,65,65,186,24277,N,Planned,1,Planned,38,24283,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,64856,65009,Solar Photovoltaic,200,200,267,24278,U,other_or_invalid_operating_date,1,Operating,23911,24275,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,64859,IPRAD,Solar Photovoltaic,300,300,83,24276,P,operating_in_horizon,1,Operating,23912,24280,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,64864,CHAPS,Solar Photovoltaic,102,102,268,24278,P,operating_in_horizon,1,Operating,23917,24278,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,64865,BLILE,Solar Photovoltaic,1,1,404,24280,N,Planned,1,Planned,546,24288,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,64882,PV1,Solar Photovoltaic,5,5,187,24277,N,Planned,1,Planned,422,24287,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,649,3,Nuclear,1114,1114,241,24278,N,operating_after_horizon,1,Operating,1115,24282,Nuclear
+2022-12_H6,2022-12,6,1,2023-07,64914,71466,Solar Photovoltaic,2,2,269,24278,P,operating_in_horizon,1,Operating,24004,24279,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,64996,PV1,Solar Photovoltaic,100,100,462,24281,N,Planned,1,Planned,317,24286,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65004,MOORE,Solar Photovoltaic,1,1,405,24280,N,Planned,1,Planned,157,24284,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65006,BOHU1,Solar Photovoltaic,1,1,406,24280,N,Planned,1,Planned,549,24288,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65012,PV1,Solar Photovoltaic,75,75,407,24280,N,Planned,1,Planned,260,24285,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65014,COT1,Solar Photovoltaic,31/10,3.1,408,24280,N,Planned,1,Planned,158,24284,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65014,COT1B,Batteries,5/2,2.5,409,24280,N,Planned,1,Planned,159,24284,Batteries
+2022-12_H6,2022-12,6,1,2023-07,65024,BROCK,Solar Photovoltaic,1,1,410,24280,N,Planned,1,Planned,261,24285,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65025,SWNSN,Solar Photovoltaic,1,1,411,24280,N,Planned,1,Planned,262,24285,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65027,PV1,Solar Photovoltaic,2,2,412,24280,P,operating_in_horizon,1,Operating,24175,24278,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65028,ROSEB,Batteries,591/10,59.1,84,24276,N,operating_after_horizon,1,Operating,24176,24282,Batteries
+2022-12_H6,2022-12,6,1,2023-07,65028,ROSES,Solar Photovoltaic,500,500,85,24276,N,operating_after_horizon,1,Operating,24177,24282,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65031,INBF1,Solar Photovoltaic,305/2,152.5,86,24276,P,operating_in_horizon,1,Operating,24180,24277,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65035,ESSFH,Batteries,15/2,7.5,343,24279,N,Planned,1,Planned,39,24283,Batteries
+2022-12_H6,2022-12,6,1,2023-07,65044,DBES,Batteries,20,20,344,24279,N,Planned,1,Planned,160,24284,Batteries
+2022-12_H6,2022-12,6,1,2023-07,65046,VCP15,Solar Photovoltaic,2,2,463,24281,N,Planned,1,Planned,427,24287,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65047,VCP07,Solar Photovoltaic,4,4,464,24281,N,Planned,1,Planned,428,24287,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65058,WAIBA,Batteries,36,36,87,24276,P,operating_in_horizon,1,Operating,24204,24276,Batteries
+2022-12_H6,2022-12,6,1,2023-07,65058,WAIPV,Solar Photovoltaic,36,36,88,24276,P,operating_in_horizon,1,Operating,24205,24276,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65061,VCP08,Solar Photovoltaic,1,1,465,24281,N,Planned,1,Planned,997,24299,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65064,VCP03,Solar Photovoltaic,14/5,2.8,466,24281,N,Planned,1,Planned,998,24299,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65066,1,Solar Photovoltaic,499/10,49.9,467,24281,N,Planned,1,Planned,40,24283,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65067,DEK3,Solar Photovoltaic,33/10,3.3,89,24276,N,Planned,1,Planned,161,24284,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65070,A04,Solar Photovoltaic,19/10,1.9,413,24280,N,Planned,1,Planned,594,24289,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65070,B05,Solar Photovoltaic,1,1,468,24281,N,Planned,1,Planned,320,24286,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65070,B07,Solar Photovoltaic,19/10,1.9,469,24281,N,Planned,1,Planned,263,24285,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65070,C01,Solar Photovoltaic,19/10,1.9,270,24278,N,Planned,1,Planned,264,24285,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65070,C02,Solar Photovoltaic,19/10,1.9,470,24281,N,operating_after_horizon,1,Operating,24209,24282,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65072,GA3,Solar Photovoltaic,13/10,1.3,345,24279,N,Planned,1,Planned,625,24290,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65072,GVSRS,Solar Photovoltaic,2/5,0.4,346,24279,N,Planned,1,Planned,626,24290,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65072,STAMP,Solar Photovoltaic,6/5,1.2,347,24279,N,Planned,1,Planned,627,24290,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65072,VSRS,Solar Photovoltaic,2/5,0.4,348,24279,N,Planned,1,Planned,628,24290,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65073,PV1,Solar Photovoltaic,32/5,6.4,90,24276,N,operating_after_horizon,1,Operating,24212,24282,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65077,PACT2,Solar Photovoltaic,20,20,414,24280,N,Planned,1,Planned,321,24286,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65090,CORT3,Solar Photovoltaic,5,5,188,24277,P,operating_in_horizon,1,Operating,24221,24276,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65101,HLTMN,Solar Photovoltaic,1,1,471,24281,N,Planned,1,Planned,323,24286,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65102,LNDGR,Solar Photovoltaic,1,1,472,24281,N,Planned,1,Planned,324,24286,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65104,15111,Solar Photovoltaic,2,2,189,24277,N,Planned,1,Planned,163,24284,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65105,15111,Solar Photovoltaic,4,4,349,24279,N,Planned,1,Planned,266,24285,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65106,PGR33,Solar Photovoltaic,394/5,78.8,91,24276,P,operating_in_horizon,1,Operating,24229,24276,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65115,ECHT3,Solar Photovoltaic,1,1,473,24281,N,Planned,1,Planned,325,24286,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65121,GEN1,Solar Photovoltaic,20,20,92,24276,P,operating_in_horizon,1,Operating,24236,24278,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65123,GEN1,Solar Photovoltaic,20,20,190,24277,P,operating_in_horizon,1,Operating,24238,24278,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65142,BL1,Solar Photovoltaic,5,5,350,24279,N,Planned,1,Planned,326,24286,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65147,VCP01,Solar Photovoltaic,3,3,474,24281,N,Planned,1,Planned,1001,24299,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65148,VCP13,Solar Photovoltaic,2,2,475,24281,N,Planned,1,Planned,681,24291,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65151,ENX13,Solar Photovoltaic,23/2,11.5,351,24279,N,Planned,1,Planned,164,24284,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65155,DEK2,Solar Photovoltaic,3,3,93,24276,N,Planned,1,Planned,165,24284,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65156,DEK1,Solar Photovoltaic,5,5,94,24276,N,Planned,1,Planned,166,24284,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65157,GOV1,Solar Photovoltaic,3/2,1.5,191,24277,N,Planned,1,Planned,167,24284,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65158,GOV2,Solar Photovoltaic,4,4,95,24276,N,Planned,1,Planned,168,24284,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65159,VOL1,Solar Photovoltaic,5,5,96,24276,N,operating_after_horizon,1,Operating,24257,24282,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65160,CSG,Solar Photovoltaic,1,1,415,24280,N,operating_after_horizon,1,Operating,24258,24282,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65161,CLA1,Solar Photovoltaic,13/10,1.3,192,24277,N,Planned,1,Planned,169,24284,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65164,GRIN,Solar Photovoltaic,39/10,3.9,193,24277,N,Planned,1,Planned,41,24283,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65165,ONSUN,Solar Photovoltaic,12/5,2.4,194,24277,P,operating_in_horizon,1,Operating,24261,24277,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65170,PV1,Solar Photovoltaic,749/10,74.900000000000006,352,24279,P,operating_in_horizon,1,Operating,24266,24278,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65171,PV1,Solar Photovoltaic,749/10,74.900000000000006,271,24278,P,operating_in_horizon,1,Operating,24267,24279,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65173,PV1,Solar Photovoltaic,749/10,74.900000000000006,353,24279,P,operating_in_horizon,1,Operating,24269,24279,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65179,IRNWD,Solar Photovoltaic,11/10,1.1000000000000001,272,24278,N,Canceled or Postponed,1,Canceled or Postponed,1361,,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65180,CHKWL,Solar Photovoltaic,21/10,2.1,273,24278,N,Canceled or Postponed,1,Canceled or Postponed,1362,,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65181,CSLNO,Solar Photovoltaic,51/10,5.0999999999999996,476,24281,N,Planned,1,Planned,42,24283,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65214,GCHOS,Solar Photovoltaic,20,20,354,24279,P,operating_in_horizon,1,Operating,24309,24281,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65220,PHSPV,Solar Photovoltaic,20,20,274,24278,P,operating_in_horizon,1,Operating,24313,24281,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65221,WSPV,Solar Photovoltaic,20,20,275,24278,P,operating_in_horizon,1,Operating,24314,24278,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65223,CGS,Solar Photovoltaic,9/10,0.9,477,24281,N,Planned,1,Planned,328,24286,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65224,ENX15,Solar Photovoltaic,93/5,18.600000000000001,478,24281,N,Planned,1,Planned,170,24284,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65240,BAT1,Batteries,5,5,195,24277,N,Planned,1,Planned,329,24286,Batteries
+2022-12_H6,2022-12,6,1,2023-07,65241,BAT1,Batteries,5,5,196,24277,N,Planned,1,Planned,330,24286,Batteries
+2022-12_H6,2022-12,6,1,2023-07,65243,BAT1,Batteries,5/2,2.5,197,24277,N,Planned,1,Planned,331,24286,Batteries
+2022-12_H6,2022-12,6,1,2023-07,65244,BAT1,Batteries,5/2,2.5,198,24277,N,Planned,1,Planned,332,24286,Batteries
+2022-12_H6,2022-12,6,1,2023-07,65245,BAT1,Batteries,5,5,199,24277,N,Planned,1,Planned,333,24286,Batteries
+2022-12_H6,2022-12,6,1,2023-07,65246,BAT1,Batteries,5,5,200,24277,N,Planned,1,Planned,334,24286,Batteries
+2022-12_H6,2022-12,6,1,2023-07,65247,BAT1,Batteries,5,5,201,24277,N,Planned,1,Planned,335,24286,Batteries
+2022-12_H6,2022-12,6,1,2023-07,65248,BAT1,Batteries,5/2,2.5,202,24277,N,Planned,1,Planned,336,24286,Batteries
+2022-12_H6,2022-12,6,1,2023-07,65249,BAT1,Batteries,5,5,203,24277,N,Planned,1,Planned,337,24286,Batteries
+2022-12_H6,2022-12,6,1,2023-07,65250,BAT1,Batteries,5,5,204,24277,N,Planned,1,Planned,338,24286,Batteries
+2022-12_H6,2022-12,6,1,2023-07,65282,WT,Onshore Wind Turbine,458/5,91.6,205,24277,P,operating_in_horizon,1,Operating,24375,24279,Onshore Wind Turbine
+2022-12_H6,2022-12,6,1,2023-07,65296,HAW10,Solar Photovoltaic,10,10,97,24276,P,operating_in_horizon,1,Operating,24387,24276,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65302,SOLAR,Solar Photovoltaic,499/10,49.9,276,24278,P,operating_in_horizon,1,Operating,24392,24280,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65305,SOLAR,Solar Photovoltaic,70,70,206,24277,N,Planned,1,Planned,43,24283,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65309,532,Solar Photovoltaic,5,5,98,24276,P,operating_in_horizon,1,Operating,24397,24278,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65315,GASC2,Solar Photovoltaic,9/5,1.8,99,24276,P,operating_in_horizon,1,Operating,24399,24276,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65316,65011,Onshore Wind Turbine,1299/5,259.8,207,24277,P,operating_in_horizon,1,Operating,24400,24277,Onshore Wind Turbine
+2022-12_H6,2022-12,6,1,2023-07,65320,SEBE,Solar Photovoltaic,20,20,355,24279,N,Planned,1,Planned,632,24290,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65328,1,Onshore Wind Turbine,225,225,208,24277,P,operating_in_horizon,1,Operating,24406,24279,Onshore Wind Turbine
+2022-12_H6,2022-12,6,1,2023-07,65337,MAYBK,Solar Photovoltaic,5,5,100,24276,P,operating_in_horizon,1,Operating,24413,24277,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65342,GS1,Solar Photovoltaic,5,5,277,24278,N,Planned,1,Planned,442,24287,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65348,OLIVE,Solar Photovoltaic,99/5,19.8,101,24276,P,operating_in_horizon,1,Operating,24418,24276,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65362,UXBRD,Solar Photovoltaic,4,4,209,24277,P,operating_in_horizon,1,Operating,24429,24277,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65365,17024,Solar Photovoltaic,13/5,2.6,102,24276,N,Planned,1,Planned,44,24283,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65373,CTG-3,Natural Gas Fired Combustion Turbine,121/2,60.5,278,24278,P,operating_in_horizon,1,Operating,24442,24280,Natural Gas Fired Combustion Turbine
+2022-12_H6,2022-12,6,1,2023-07,65374,GEN1,Petroleum Liquids,3/2,1.5,279,24278,P,operating_in_horizon,1,Operating,24446,24281,Petroleum Liquids
+2022-12_H6,2022-12,6,1,2023-07,65374,GEN2,Petroleum Liquids,3/2,1.5,280,24278,P,operating_in_horizon,1,Operating,24447,24281,Petroleum Liquids
+2022-12_H6,2022-12,6,1,2023-07,65386,HOWRD,Solar Photovoltaic,3,3,281,24278,N,Planned,1,Planned,171,24284,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65397,SP1,Batteries,30,30,282,24278,N,Planned,1,Planned,172,24284,Batteries
+2022-12_H6,2022-12,6,1,2023-07,65410,SPUT,Batteries,190,190,210,24277,N,Planned,1,Planned,45,24283,Batteries
+2022-12_H6,2022-12,6,1,2023-07,65420,1,Solar Photovoltaic,149/2,74.5,103,24276,P,operating_in_horizon,1,Operating,24483,24276,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65421,1,Solar Photovoltaic,149/2,74.5,211,24277,P,operating_in_horizon,1,Operating,24484,24277,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65422,1,Solar Photovoltaic,149/2,74.5,104,24276,P,operating_in_horizon,1,Operating,24485,24276,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65423,1,Solar Photovoltaic,149/2,74.5,105,24276,P,operating_in_horizon,1,Operating,24486,24276,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65424,1,Solar Photovoltaic,149/2,74.5,106,24276,P,operating_in_horizon,1,Operating,24487,24276,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65426,GEN1,Solar Photovoltaic,15/2,7.5,283,24278,N,Planned,1,Planned,340,24286,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65427,1,Solar Photovoltaic,149/2,74.5,107,24276,P,operating_in_horizon,1,Operating,24488,24276,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65428,1,Solar Photovoltaic,149/2,74.5,108,24276,P,operating_in_horizon,1,Operating,24489,24276,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65429,1,Solar Photovoltaic,149/2,74.5,212,24277,P,operating_in_horizon,1,Operating,24490,24277,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65430,1,Solar Photovoltaic,149/2,74.5,213,24277,P,operating_in_horizon,1,Operating,24491,24277,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65431,1,Solar Photovoltaic,149/2,74.5,109,24276,P,operating_in_horizon,1,Operating,24492,24276,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65432,1,Solar Photovoltaic,149/2,74.5,110,24276,P,operating_in_horizon,1,Operating,24493,24276,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65433,1,Solar Photovoltaic,149/2,74.5,111,24276,P,operating_in_horizon,1,Operating,24494,24276,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65438,1,Solar Photovoltaic,149/2,74.5,112,24276,P,operating_in_horizon,1,Operating,24498,24276,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65439,USSFS,Solar Photovoltaic,1,1,113,24276,P,operating_in_horizon,1,Operating,24499,24276,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65440,USSCF,Solar Photovoltaic,1,1,114,24276,P,operating_in_horizon,1,Operating,24500,24276,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65442,USSMS,Solar Photovoltaic,1,1,115,24276,P,operating_in_horizon,1,Operating,24503,24276,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65443,USSWC,Solar Photovoltaic,1,1,116,24276,P,operating_in_horizon,1,Operating,24504,24276,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65447,19032,Solar Photovoltaic,3/2,1.5,214,24277,U,other_or_invalid_operating_date,1,Operating,24506,24275,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65456,SEPAR,Batteries,225/2,112.5,356,24279,N,Planned,1,Planned,173,24284,Batteries
+2022-12_H6,2022-12,6,1,2023-07,65457,CATH1,Batteries,100,100,357,24279,N,Planned,1,Planned,267,24285,Batteries
+2022-12_H6,2022-12,6,1,2023-07,65457,CATH2,Batteries,100,100,358,24279,N,Planned,1,Planned,268,24285,Batteries
+2022-12_H6,2022-12,6,1,2023-07,65458,ANOD1,Batteries,225/2,112.5,416,24280,N,Planned,1,Planned,341,24286,Batteries
+2022-12_H6,2022-12,6,1,2023-07,65458,ANOD2,Batteries,225/2,112.5,417,24280,N,Planned,1,Planned,342,24286,Batteries
+2022-12_H6,2022-12,6,1,2023-07,65486,LOVLN,Solar Photovoltaic,9/5,1.8,284,24278,N,Planned,1,Planned,174,24284,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65488,CROKT,Batteries,99/10,9.9,479,24281,N,Planned,1,Planned,551,24288,Batteries
+2022-12_H6,2022-12,6,1,2023-07,65489,DIKNS,Batteries,200,200,480,24281,N,Planned,1,Planned,596,24289,Batteries
+2022-12_H6,2022-12,6,1,2023-07,65490,HYDRA,Batteries,200,200,481,24281,N,Planned,1,Planned,447,24287,Batteries
+2022-12_H6,2022-12,6,1,2023-07,65491,PALEO,Batteries,200,200,482,24281,N,Planned,1,Planned,597,24289,Batteries
+2022-12_H6,2022-12,6,1,2023-07,65492,PAVO,Batteries,175,175,483,24281,N,Planned,1,Planned,448,24287,Batteries
+2022-12_H6,2022-12,6,1,2023-07,65493,TORTO,Batteries,50,50,484,24281,N,Planned,1,Planned,449,24287,Batteries
+2022-12_H6,2022-12,6,1,2023-07,65495,BALLH,Onshore Wind Turbine,215/2,107.5,485,24281,N,Planned,1,Planned,175,24284,Onshore Wind Turbine
+2022-12_H6,2022-12,6,1,2023-07,65496,BLUES,Onshore Wind Turbine,559/5,111.8,215,24277,N,Planned,1,Planned,176,24284,Onshore Wind Turbine
+2022-12_H6,2022-12,6,1,2023-07,65507,VCGSP,Solar Photovoltaic,23/10,2.2999999999999998,285,24278,N,Planned,1,Planned,450,24287,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65511,44444,Solar Photovoltaic,250,250,117,24276,U,technology_changed,1,Operating,24549,24276,Onshore Wind Turbine
+2022-12_H6,2022-12,6,1,2023-07,65514,13260,Solar Photovoltaic,1,1,286,24278,P,operating_in_horizon,1,Operating,24551,24277,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65522,65013,Onshore Wind Turbine,106,106,216,24277,P,operating_in_horizon,1,Operating,24557,24280,Onshore Wind Turbine
+2022-12_H6,2022-12,6,1,2023-07,65523,14057,Solar Photovoltaic,11/5,2.2000000000000002,217,24277,P,operating_in_horizon,1,Operating,24558,24280,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65524,14069,Solar Photovoltaic,8/5,1.6,418,24280,N,Planned,1,Planned,553,24288,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65525,14068,Solar Photovoltaic,33/10,3.3,287,24278,N,Planned,1,Planned,178,24284,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65526,15112,Solar Photovoltaic,2,2,288,24278,N,Planned,1,Planned,343,24286,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65527,17024,Solar Photovoltaic,5/2,2.5,289,24278,N,Planned,1,Planned,451,24287,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65531,BESS1,Batteries,5,5,218,24277,P,operating_in_horizon,1,Operating,24561,24276,Batteries
+2022-12_H6,2022-12,6,1,2023-07,65546,WINER,Onshore Wind Turbine,301,301,118,24276,P,operating_in_horizon,1,Operating,24712,24276,Onshore Wind Turbine
+2022-12_H6,2022-12,6,1,2023-07,65562,ABFSP,Solar Photovoltaic,43/10,4.3,290,24278,N,Planned,1,Planned,46,24283,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65562,ABSBA,Batteries,8/5,1.6,291,24278,N,Planned,1,Planned,47,24283,Batteries
+2022-12_H6,2022-12,6,1,2023-07,65592,1,Solar Photovoltaic,149/2,74.5,359,24279,P,operating_in_horizon,1,Operating,24865,24279,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65593,1,Solar Photovoltaic,149/2,74.5,360,24279,P,operating_in_horizon,1,Operating,24866,24279,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65594,1,Solar Photovoltaic,149/2,74.5,361,24279,P,operating_in_horizon,1,Operating,24867,24279,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65615,19009,Solar Photovoltaic,6/5,1.2,362,24279,N,Planned,1,Planned,179,24284,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65616,20031,Solar Photovoltaic,13/5,2.6,119,24276,N,Planned,1,Planned,554,24288,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65629,SRMCK,Solar Photovoltaic,70,70,120,24276,N,operating_after_horizon,1,Operating,24889,24282,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65630,SRBEL,Solar Photovoltaic,35,35,219,24277,N,Planned,1,Planned,48,24283,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65633,BESS1,Batteries,18/5,3.6,292,24278,N,Planned,1,Planned,49,24283,Batteries
+2022-12_H6,2022-12,6,1,2023-07,65656,HEORG,Batteries,20,20,486,24281,N,Planned,1,Planned,345,24286,Batteries
+2022-12_H6,2022-12,6,1,2023-07,65657,HESJG,Batteries,65,65,487,24281,N,Planned,1,Planned,346,24286,Batteries
+2022-12_H6,2022-12,6,1,2023-07,65664,GENBA,Batteries,477/5,95.4,293,24278,N,Canceled or Postponed,1,Canceled or Postponed,1369,,Batteries
+2022-12_H6,2022-12,6,1,2023-07,65677,BESS,Batteries,103/5,20.6,363,24279,N,operating_after_horizon,1,Operating,24920,24282,Batteries
+2022-12_H6,2022-12,6,1,2023-07,65692,NY6,Batteries,20,20,419,24280,P,operating_in_horizon,1,Operating,24930,24280,Batteries
+2022-12_H6,2022-12,6,1,2023-07,65697,1A,Batteries,3/2,1.5,220,24277,N,operating_after_horizon,1,Operating,24934,24282,Batteries
+2022-12_H6,2022-12,6,1,2023-07,65697,1B,Solar Photovoltaic,3/2,1.5,221,24277,N,operating_after_horizon,1,Operating,24935,24282,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65699,TX19,Batteries,50,50,294,24278,N,operating_after_horizon,1,Operating,24936,24282,Batteries
+2022-12_H6,2022-12,6,1,2023-07,65700,TX21,Batteries,50,50,295,24278,N,operating_after_horizon,1,Operating,24937,24282,Batteries
+2022-12_H6,2022-12,6,1,2023-07,65702,GEN01,Solar Photovoltaic,200,200,364,24279,P,operating_in_horizon,1,Operating,24939,24281,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65705,CANOE,Solar Photovoltaic,63/10,6.3,121,24276,P,operating_in_horizon,1,Operating,24940,24276,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65714,32004,Onshore Wind Turbine,100,100,122,24276,P,operating_in_horizon,1,Operating,24944,24276,Onshore Wind Turbine
+2022-12_H6,2022-12,6,1,2023-07,65715,GPFWF,Onshore Wind Turbine,1122/5,224.4,123,24276,P,operating_in_horizon,1,Operating,24945,24277,Onshore Wind Turbine
+2022-12_H6,2022-12,6,1,2023-07,65729,GABR,Solar Photovoltaic,9/5,1.8,124,24276,P,operating_in_horizon,1,Operating,24958,24276,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65734,OBIBS,Batteries,140,140,488,24281,N,Planned,1,Planned,182,24284,Batteries
+2022-12_H6,2022-12,6,1,2023-07,65734,OBIPV,Solar Photovoltaic,1491/5,298.2,489,24281,N,Planned,1,Planned,183,24284,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65741,SRW2,Onshore Wind Turbine,1003/10,100.3,420,24280,N,Planned,1,Planned,52,24283,Onshore Wind Turbine
+2022-12_H6,2022-12,6,1,2023-07,65742,DWF02,Onshore Wind Turbine,1121/10,112.1,222,24277,P,operating_in_horizon,1,Operating,24964,24278,Onshore Wind Turbine
+2022-12_H6,2022-12,6,1,2023-07,65749,LS22,Solar Photovoltaic,14/5,2.8,421,24280,N,Planned,1,Planned,271,24285,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65758,AHERN,Solar Photovoltaic,2,2,296,24278,P,operating_in_horizon,1,Operating,24977,24280,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65760,ELSAU,Onshore Wind Turbine,301,301,365,24279,N,Planned,1,Planned,187,24284,Onshore Wind Turbine
+2022-12_H6,2022-12,6,1,2023-07,65790,CGWIN,Onshore Wind Turbine,984/5,196.8,223,24277,N,Planned,1,Planned,53,24283,Onshore Wind Turbine
+2022-12_H6,2022-12,6,1,2023-07,65793,CVS,Solar Photovoltaic,864/5,172.8,125,24276,P,operating_in_horizon,1,Operating,25009,24280,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65796,BAIL1,Solar Photovoltaic,2,2,297,24278,N,Planned,1,Planned,54,24283,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65797,ELBA,Solar Photovoltaic,2,2,224,24277,P,operating_in_horizon,1,Operating,25011,24277,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65798,ESTON,Solar Photovoltaic,33/10,3.3,298,24278,N,Planned,1,Planned,190,24284,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65799,DKLB1,Solar Photovoltaic,2,2,366,24279,N,Planned,1,Planned,55,24283,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65800,DKLB2,Solar Photovoltaic,2,2,367,24279,N,Planned,1,Planned,56,24283,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65803,BARAS,Solar Photovoltaic,2,2,490,24281,N,Planned,1,Planned,57,24283,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65806,528,Solar Photovoltaic,9/2,4.5,126,24276,P,operating_in_horizon,1,Operating,25013,24277,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65812,FRMVL,Batteries,99/10,9.9,422,24280,N,Planned,1,Planned,558,24288,Batteries
+2022-12_H6,2022-12,6,1,2023-07,65814,GOMEZ,Batteries,99/10,9.9,368,24279,P,operating_in_horizon,1,Operating,25018,24280,Batteries
+2022-12_H6,2022-12,6,1,2023-07,65820,OWS,Solar Photovoltaic,103/2,51.5,299,24278,N,Planned,1,Planned,58,24283,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65829,HOLCO,Batteries,99/10,9.9,127,24276,P,operating_in_horizon,1,Operating,25024,24276,Batteries
+2022-12_H6,2022-12,6,1,2023-07,65830,JUNCT,Batteries,99/10,9.9,369,24279,N,Planned,1,Planned,59,24283,Batteries
+2022-12_H6,2022-12,6,1,2023-07,65832,OLNEY,Batteries,99/10,9.9,370,24279,P,operating_in_horizon,1,Operating,25026,24280,Batteries
+2022-12_H6,2022-12,6,1,2023-07,65835,SCRWB,Batteries,99/10,9.9,225,24277,P,operating_in_horizon,1,Operating,25029,24276,Batteries
+2022-12_H6,2022-12,6,1,2023-07,65837,VALVR,Batteries,99/10,9.9,371,24279,N,Planned,1,Planned,272,24285,Batteries
+2022-12_H6,2022-12,6,1,2023-07,65839,GEN1,Solar Photovoltaic,20,20,372,24279,P,operating_in_horizon,1,Operating,25032,24281,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65890,BAIL2,Solar Photovoltaic,2,2,300,24278,N,Planned,1,Planned,60,24283,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65896,GUCS1,Solar Photovoltaic,13/5,2.6,491,24281,N,Planned,1,Planned,61,24283,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65933,1,Batteries,80,80,301,24278,P,operating_in_horizon,1,Operating,25038,24280,Batteries
+2022-12_H6,2022-12,6,1,2023-07,65940,SCSP1,Solar Photovoltaic,3/2,1.5,226,24277,N,Planned,1,Planned,467,24287,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65940,SCSPB,Batteries,1/2,0.5,227,24277,N,Planned,1,Planned,468,24287,Batteries
+2022-12_H6,2022-12,6,1,2023-07,65945,GENS,Natural Gas Internal Combustion Engine,9/5,1.8,128,24276,P,operating_in_horizon,1,Operating,25041,24278,Natural Gas Internal Combustion Engine
+2022-12_H6,2022-12,6,1,2023-07,65949,SMITH,Solar Photovoltaic,8,8,129,24276,P,operating_in_horizon,1,Operating,25044,24279,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65950,SOBAT,Batteries,9/5,1.8,130,24276,P,operating_in_horizon,1,Operating,25045,24280,Batteries
+2022-12_H6,2022-12,6,1,2023-07,65950,SOH,Solar Photovoltaic,19/5,3.8,131,24276,P,operating_in_horizon,1,Operating,25046,24280,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65951,BG1,Batteries,12,12,132,24276,P,operating_in_horizon,1,Operating,25047,24280,Batteries
+2022-12_H6,2022-12,6,1,2023-07,65952,AD1,Batteries,20,20,228,24277,P,operating_in_horizon,1,Operating,25048,24281,Batteries
+2022-12_H6,2022-12,6,1,2023-07,65953,HW1,Batteries,7,7,229,24277,P,operating_in_horizon,1,Operating,25049,24278,Batteries
+2022-12_H6,2022-12,6,1,2023-07,65956,STORY,Solar Photovoltaic,88,88,492,24281,N,Planned,1,Planned,469,24287,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65958,GEN1,Solar Photovoltaic,11/10,1.1000000000000001,230,24277,N,Planned,1,Planned,192,24284,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65961,GEN1,Solar Photovoltaic,17/10,1.7,302,24278,N,Planned,1,Planned,64,24283,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65962,MS4,Solar Photovoltaic,105/2,52.5,493,24281,N,Planned,1,Planned,470,24287,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65962,MS4B,Batteries,10,10,494,24281,N,Planned,1,Planned,471,24287,Batteries
+2022-12_H6,2022-12,6,1,2023-07,65963,MS5,Solar Photovoltaic,60,60,495,24281,N,operating_after_horizon,1,Operating,25051,24282,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65963,MS5B,Batteries,60,60,496,24281,N,operating_after_horizon,1,Operating,25052,24282,Batteries
+2022-12_H6,2022-12,6,1,2023-07,65970,1,Solar Photovoltaic,3,3,373,24279,N,Planned,1,Planned,65,24283,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65971,WT1,Onshore Wind Turbine,3017/10,301.7,133,24276,P,operating_in_horizon,1,Operating,25056,24278,Onshore Wind Turbine
+2022-12_H6,2022-12,6,1,2023-07,65980,WCBS,Batteries,131,131,231,24277,P,operating_in_horizon,1,Operating,25062,24281,Batteries
+2022-12_H6,2022-12,6,1,2023-07,65985,461,Solar Photovoltaic,19/5,3.8,303,24278,N,operating_after_horizon,1,Operating,25066,24282,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65986,USSGG,Solar Photovoltaic,1,1,497,24281,N,operating_after_horizon,1,Operating,25067,24282,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65987,DP1,Batteries,325,325,498,24281,N,operating_after_horizon,1,Operating,25068,24282,Batteries
+2022-12_H6,2022-12,6,1,2023-07,65988,DP2,Batteries,75,75,499,24281,N,operating_after_horizon,1,Operating,25069,24282,Batteries
+2022-12_H6,2022-12,6,1,2023-07,65989,MNC01,Solar Photovoltaic,1,1,374,24279,N,operating_after_horizon,1,Operating,25070,24282,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65990,USSGB,Solar Photovoltaic,2,2,375,24279,N,Planned,1,Planned,275,24285,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65991,USSDF,Solar Photovoltaic,1,1,423,24280,N,operating_after_horizon,1,Operating,25071,24282,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65992,USWOF,Solar Photovoltaic,1,1,424,24280,N,operating_after_horizon,1,Operating,25072,24282,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65993,USWON,Solar Photovoltaic,1,1,425,24280,N,operating_after_horizon,1,Operating,25073,24282,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65994,20066,Solar Photovoltaic,3,3,134,24276,P,operating_in_horizon,1,Operating,25074,24278,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,65995,20052,Solar Photovoltaic,3,3,232,24277,N,Planned,1,Planned,66,24283,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,66001,CHVB,Onshore Wind Turbine,1191/5,238.2,500,24281,P,operating_in_horizon,1,Operating,25076,24280,Onshore Wind Turbine
+2022-12_H6,2022-12,6,1,2023-07,66004,TTLOW,Solar Photovoltaic,1,1,135,24276,P,operating_in_horizon,1,Operating,25078,24276,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,66006,BA,Batteries,366/5,73.2,426,24280,N,Planned,1,Planned,278,24285,Batteries
+2022-12_H6,2022-12,6,1,2023-07,66010,460,Solar Photovoltaic,21/5,4.2,304,24278,N,operating_after_horizon,1,Operating,25083,24282,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,66023,18009,Solar Photovoltaic,7/5,1.4,305,24278,N,Planned,1,Planned,195,24284,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,66023,19043,Batteries,1,1,233,24277,N,Planned,1,Planned,196,24284,Batteries
+2022-12_H6,2022-12,6,1,2023-07,66029,CLCSG,Solar Photovoltaic,1,1,501,24281,N,operating_after_horizon,1,Operating,25092,24282,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,66030,JOHN2,Solar Photovoltaic,1,1,306,24278,P,operating_in_horizon,1,Operating,25093,24278,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,66035,457,Solar Photovoltaic,13/5,2.6,136,24276,P,operating_in_horizon,1,Operating,25098,24277,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,66039,457,Solar Photovoltaic,5/2,2.5,137,24276,P,operating_in_horizon,1,Operating,25101,24277,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,66040,23204,Solar Photovoltaic,7/2,3.5,234,24277,N,operating_after_horizon,1,Operating,25102,24282,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,66041,63231,Solar Photovoltaic,5,5,376,24279,N,Planned,1,Planned,1035,24299,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,66042,63232,Solar Photovoltaic,7/2,3.5,377,24279,N,Planned,1,Planned,1036,24299,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,66043,63233,Solar Photovoltaic,49/10,4.9000000000000004,502,24281,N,Planned,1,Planned,279,24285,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,66044,70824,Solar Photovoltaic,17/5,3.4,427,24280,N,Planned,1,Planned,476,24287,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,66045,70825,Solar Photovoltaic,7/2,3.5,428,24280,N,Planned,1,Planned,353,24286,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,66055,CATHC,Solar Photovoltaic,5,5,307,24278,P,operating_in_horizon,1,Operating,25110,24280,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,66059,W11,Natural Gas Internal Combustion Engine,94/5,18.8,429,24280,N,operating_after_horizon,1,Operating,25111,24282,Natural Gas Internal Combustion Engine
+2022-12_H6,2022-12,6,1,2023-07,66059,W12,Natural Gas Internal Combustion Engine,94/5,18.8,430,24280,N,operating_after_horizon,1,Operating,25112,24282,Natural Gas Internal Combustion Engine
+2022-12_H6,2022-12,6,1,2023-07,66059,W13,Natural Gas Internal Combustion Engine,94/5,18.8,431,24280,N,operating_after_horizon,1,Operating,25113,24282,Natural Gas Internal Combustion Engine
+2022-12_H6,2022-12,6,1,2023-07,66059,W14,Natural Gas Internal Combustion Engine,94/5,18.8,432,24280,N,operating_after_horizon,1,Operating,25114,24282,Natural Gas Internal Combustion Engine
+2022-12_H6,2022-12,6,1,2023-07,66059,W15,Natural Gas Internal Combustion Engine,94/5,18.8,433,24280,N,operating_after_horizon,1,Operating,25115,24282,Natural Gas Internal Combustion Engine
+2022-12_H6,2022-12,6,1,2023-07,66059,W16,Natural Gas Internal Combustion Engine,94/5,18.8,434,24280,N,operating_after_horizon,1,Operating,25116,24282,Natural Gas Internal Combustion Engine
+2022-12_H6,2022-12,6,1,2023-07,66059,W17,Natural Gas Internal Combustion Engine,94/5,18.8,435,24280,N,operating_after_horizon,1,Operating,25117,24282,Natural Gas Internal Combustion Engine
+2022-12_H6,2022-12,6,1,2023-07,66067,KES1,Batteries,185,185,436,24280,N,Planned,1,Planned,68,24283,Batteries
+2022-12_H6,2022-12,6,1,2023-07,66069,462,Solar Photovoltaic,31/10,3.1,308,24278,N,operating_after_horizon,1,Operating,25125,24282,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,66076,20410,Batteries,1,1,378,24279,U,other_or_invalid_operating_date,1,Operating,25130,24267,Batteries
+2022-12_H6,2022-12,6,1,2023-07,66084,14508,Solar Photovoltaic,1,1,309,24278,N,operating_after_horizon,1,Operating,25137,24282,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,66089,CANAL,Solar Photovoltaic,11/2,5.5,138,24276,P,operating_in_horizon,1,Operating,25142,24281,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,66094,561,Solar Photovoltaic,3/2,1.5,139,24276,P,operating_in_horizon,1,Operating,25143,24279,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,66097,371,Solar Photovoltaic,7/5,1.4,140,24276,P,operating_in_horizon,1,Operating,25145,24276,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,66098,573,Solar Photovoltaic,1,1,310,24278,N,Planned,1,Planned,198,24284,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,66099,459,Solar Photovoltaic,1,1,141,24276,N,operating_after_horizon,1,Operating,25146,24282,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,66112,U1,Solar Photovoltaic,180,180,503,24281,N,Planned,1,Planned,69,24283,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,66115,AML1,Solar Photovoltaic,5,5,142,24276,N,Planned,1,Planned,480,24287,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,66116,AML2,Solar Photovoltaic,5,5,143,24276,N,Planned,1,Planned,481,24287,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,66117,MLBS,Solar Photovoltaic,5,5,144,24276,N,Planned,1,Planned,482,24287,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,66118,MORAN,Solar Photovoltaic,16/5,3.2,145,24276,N,Planned,1,Planned,483,24287,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,66119,POW,Solar Photovoltaic,5,5,146,24276,N,Planned,1,Planned,484,24287,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,66120,REAMS,Solar Photovoltaic,5,5,147,24276,N,Planned,1,Planned,485,24287,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,66121,REDHS,Solar Photovoltaic,5,5,148,24276,N,Planned,1,Planned,486,24287,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,66122,RKML,Solar Photovoltaic,16/5,3.2,149,24276,N,Planned,1,Planned,487,24287,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,66126,292,Solar Photovoltaic,20,20,379,24279,N,Planned,1,Planned,356,24286,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,66135,PELLR,Solar Photovoltaic,4,4,150,24276,P,operating_in_horizon,1,Operating,25149,24280,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,66136,DGLE,Solar Photovoltaic,5,5,151,24276,P,operating_in_horizon,1,Operating,25150,24280,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,66141,711,Solar Photovoltaic,2,2,311,24278,P,operating_in_horizon,1,Operating,25152,24278,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,66144,523,Solar Photovoltaic,5,5,504,24281,N,Planned,1,Planned,202,24284,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,66147,801,Solar Photovoltaic,2,2,380,24279,N,operating_after_horizon,1,Operating,25157,24282,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,66160,569,Solar Photovoltaic,2,2,235,24277,P,operating_in_horizon,1,Operating,25163,24279,Solar Photovoltaic
+2022-12_H6,2022-12,6,1,2023-07,66162,570,Solar Photovoltaic,2,2,236,24277,P,operating_in_horizon,1,Operating,25164,24279,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,10444,LOC1,Solar Photovoltaic,80,80,244,24278,N,operating_after_horizon,1,Operating,8793,24282,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,10554,3ST1,Natural Gas Fired Combined Cycle,40,40,35,24276,P,operating_in_horizon,1,Operating,8898,24276,Natural Gas Fired Combined Cycle
+2022-12_H6,2022-12,6,3,2023-09,10554,3TBG1,Natural Gas Fired Combined Cycle,102,102,36,24276,P,operating_in_horizon,1,Operating,8899,24276,Natural Gas Fired Combined Cycle
+2022-12_H6,2022-12,6,3,2023-09,10554,3TBG2,Natural Gas Fired Combined Cycle,102,102,37,24276,P,operating_in_horizon,1,Operating,8900,24276,Natural Gas Fired Combined Cycle
+2022-12_H6,2022-12,6,3,2023-09,136,CT1,Natural Gas Fired Combined Cycle,1921/5,384.2,237,24278,P,operating_in_horizon,1,Operating,295,24279,Natural Gas Fired Combined Cycle
+2022-12_H6,2022-12,6,3,2023-09,136,CT2,Natural Gas Fired Combined Cycle,1921/5,384.2,238,24278,P,operating_in_horizon,1,Operating,296,24279,Natural Gas Fired Combined Cycle
+2022-12_H6,2022-12,6,3,2023-09,136,ST,Natural Gas Fired Combined Cycle,2074/5,414.8,239,24278,P,operating_in_horizon,1,Operating,297,24279,Natural Gas Fired Combined Cycle
+2022-12_H6,2022-12,6,3,2023-09,1966,8,Petroleum Liquids,9/5,1.8,34,24276,P,operating_in_horizon,1,Operating,3048,24277,Petroleum Liquids
+2022-12_H6,2022-12,6,3,2023-09,2351,GEN5,Conventional Hydroelectric,23/5,4.5999999999999996,383,24280,N,Planned,1,Planned,10,24285,Conventional Hydroelectric
+2022-12_H6,2022-12,6,3,2023-09,260,BAT3,Batteries,350,350,437,24281,P,operating_in_horizon,1,Operating,472,24281,Batteries
+2022-12_H6,2022-12,6,3,2023-09,2678,ENG13,Landfill Gas,3,3,152,24277,N,Planned,1,Planned,409,24288,Landfill Gas
+2022-12_H6,2022-12,6,3,2023-09,2790,4,Natural Gas Fired Combustion Turbine,88,88,384,24280,N,Planned,1,Planned,108,24286,Natural Gas Fired Combustion Turbine
+2022-12_H6,2022-12,6,3,2023-09,3045,7,Conventional Hydroelectric,9,9,242,24278,P,operating_in_horizon,1,Operating,4548,24276,Conventional Hydroelectric
+2022-12_H6,2022-12,6,3,2023-09,3045,8,Conventional Hydroelectric,9,9,243,24278,P,operating_in_horizon,1,Operating,4549,24276,Conventional Hydroelectric
+2022-12_H6,2022-12,6,3,2023-09,3456,6,Natural Gas Fired Combustion Turbine,1139/5,227.8,438,24281,N,Planned,1,Planned,228,24287,Natural Gas Fired Combustion Turbine
+2022-12_H6,2022-12,6,3,2023-09,492,A1,Natural Gas Fired Combustion Turbine,203/5,40.6,240,24278,P,operating_in_horizon,1,Operating,860,24281,Natural Gas Fired Combustion Turbine
+2022-12_H6,2022-12,6,3,2023-09,492,A2,Natural Gas Fired Combustion Turbine,203/5,40.6,312,24279,P,operating_in_horizon,1,Operating,861,24281,Natural Gas Fired Combustion Turbine
+2022-12_H6,2022-12,6,3,2023-09,492,A3,Natural Gas Fired Combustion Turbine,203/5,40.6,313,24279,P,operating_in_horizon,1,Operating,862,24281,Natural Gas Fired Combustion Turbine
+2022-12_H6,2022-12,6,3,2023-09,492,A4,Natural Gas Fired Combustion Turbine,203/5,40.6,314,24279,P,operating_in_horizon,1,Operating,863,24281,Natural Gas Fired Combustion Turbine
+2022-12_H6,2022-12,6,3,2023-09,492,A5,Natural Gas Fired Combustion Turbine,203/5,40.6,315,24279,P,operating_in_horizon,1,Operating,864,24281,Natural Gas Fired Combustion Turbine
+2022-12_H6,2022-12,6,3,2023-09,492,A6,Natural Gas Fired Combustion Turbine,203/5,40.6,316,24279,P,operating_in_horizon,1,Operating,865,24281,Natural Gas Fired Combustion Turbine
+2022-12_H6,2022-12,6,3,2023-09,52148,GEN8,Natural Gas Internal Combustion Engine,2,2,245,24278,N,Planned,1,Planned,11,24285,Natural Gas Internal Combustion Engine
+2022-12_H6,2022-12,6,3,2023-09,52149,GEN18,Natural Gas Internal Combustion Engine,5/2,2.5,385,24280,N,Planned,1,Planned,229,24287,Natural Gas Internal Combustion Engine
+2022-12_H6,2022-12,6,3,2023-09,54296,EG-1H,Natural Gas Internal Combustion Engine,3/2,1.5,38,24276,P,operating_in_horizon,1,Operating,10648,24277,Natural Gas Internal Combustion Engine
+2022-12_H6,2022-12,6,3,2023-09,54808,DE1,Petroleum Liquids,5/2,2.5,246,24278,N,Planned,1,Planned,232,24287,Petroleum Liquids
+2022-12_H6,2022-12,6,3,2023-09,54808,GR1,Natural Gas Internal Combustion Engine,13/5,2.6,318,24279,N,Planned,1,Planned,233,24287,Natural Gas Internal Combustion Engine
+2022-12_H6,2022-12,6,3,2023-09,54809,TG3,Natural Gas Steam Turbine,3,3,319,24279,N,Planned,1,Planned,110,24286,Natural Gas Steam Turbine
+2022-12_H6,2022-12,6,3,2023-09,55044,STG2,Wood/Wood Waste Biomass,144/5,28.8,39,24276,P,operating_in_horizon,1,Operating,11608,24277,Wood/Wood Waste Biomass
+2022-12_H6,2022-12,6,3,2023-09,56,LEC1,Natural Gas Fired Combined Cycle,459,459,381,24280,N,operating_after_horizon,1,Operating,129,24284,Natural Gas Fired Combined Cycle
+2022-12_H6,2022-12,6,3,2023-09,56,LEC2,Natural Gas Fired Combined Cycle,2737/10,273.7,382,24280,N,operating_after_horizon,1,Operating,130,24284,Natural Gas Fired Combined Cycle
+2022-12_H6,2022-12,6,3,2023-09,56615,G200,Conventional Hydroelectric,43/10,4.3,439,24281,N,Planned,1,Planned,460,24289,Conventional Hydroelectric
+2022-12_H6,2022-12,6,3,2023-09,57504,GTG2,Natural Gas Fired Combustion Turbine,50,50,440,24281,N,Planned,1,Planned,461,24289,Natural Gas Fired Combustion Turbine
+2022-12_H6,2022-12,6,3,2023-09,59118,SABAL,Batteries,24,24,441,24281,N,Planned,1,Planned,111,24286,Batteries
+2022-12_H6,2022-12,6,3,2023-09,59572,PV1,Solar Photovoltaic,16,16,247,24278,N,Planned,1,Planned,237,24287,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,59596,PV1,Solar Photovoltaic,20,20,386,24280,N,Planned,1,Planned,684,24293,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,59966,ES1,Batteries,11,11,320,24279,P,operating_in_horizon,1,Operating,18665,24278,Batteries
+2022-12_H6,2022-12,6,3,2023-09,60020,PV1,Solar Photovoltaic,49/10,4.9000000000000004,387,24280,N,operating_after_horizon,1,Operating,18715,24283,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,60028,PV1,Solar Photovoltaic,89/10,8.9,388,24280,N,operating_after_horizon,1,Operating,18722,24283,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,60192,NFCP1,Other Waste Biomass,2,2,442,24281,N,Planned,1,Planned,410,24288,Other Waste Biomass
+2022-12_H6,2022-12,6,3,2023-09,60325,GEN01,Solar Photovoltaic,72,72,321,24279,U,absent,0,,,,
+2022-12_H6,2022-12,6,3,2023-09,60387,GEN3,Natural Gas Fired Combustion Turbine,190,190,248,24278,P,operating_in_horizon,1,Operating,19106,24279,Natural Gas Fired Combustion Turbine
+2022-12_H6,2022-12,6,3,2023-09,60387,GEN4,Natural Gas Fired Combustion Turbine,190,190,249,24278,P,operating_in_horizon,1,Operating,19107,24279,Natural Gas Fired Combustion Turbine
+2022-12_H6,2022-12,6,3,2023-09,60466,WTHF,Conventional Hydroelectric,1,1,250,24278,N,Planned,1,Planned,503,24290,Conventional Hydroelectric
+2022-12_H6,2022-12,6,3,2023-09,60596,1,Onshore Wind Turbine,130,130,40,24276,P,operating_in_horizon,1,Operating,19318,24277,Onshore Wind Turbine
+2022-12_H6,2022-12,6,3,2023-09,6061,MOR1,Natural Gas Fired Combined Cycle,550,550,317,24279,P,operating_in_horizon,1,Operating,6137,24278,Natural Gas Fired Combined Cycle
+2022-12_H6,2022-12,6,3,2023-09,60850,PV1,Solar Photovoltaic,5,5,389,24280,N,Planned,1,Planned,112,24286,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,60988,HY1,Conventional Hydroelectric,7/5,1.4,443,24281,N,Planned,1,Planned,686,24293,Conventional Hydroelectric
+2022-12_H6,2022-12,6,3,2023-09,61037,APPL,Solar Photovoltaic,2,2,444,24281,N,Planned,1,Planned,462,24289,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,61364,HHB,Other Waste Biomass,36,36,445,24281,N,Planned,1,Planned,895,24299,Other Waste Biomass
+2022-12_H6,2022-12,6,3,2023-09,61365,FBES,Batteries,40,40,41,24276,P,operating_in_horizon,1,Operating,20150,24278,Batteries
+2022-12_H6,2022-12,6,3,2023-09,61446,PV2,Solar Photovoltaic,45,45,153,24277,P,operating_in_horizon,1,Operating,20286,24280,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,61447,PV3,Solar Photovoltaic,20,20,154,24277,P,operating_in_horizon,1,Operating,20287,24280,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,61448,PV4,Solar Photovoltaic,20,20,155,24277,P,operating_in_horizon,1,Operating,20288,24280,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,61449,PV5,Solar Photovoltaic,20,20,156,24277,P,operating_in_horizon,1,Operating,20289,24280,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,61743,MMH2,Other Natural Gas,37/10,3.7,42,24276,U,other_or_invalid_operating_date,1,Operating,20713,24275,Other Natural Gas
+2022-12_H6,2022-12,6,3,2023-09,61743,MMH3,Other Natural Gas,37/10,3.7,43,24276,U,other_or_invalid_operating_date,1,Operating,20714,24275,Other Natural Gas
+2022-12_H6,2022-12,6,3,2023-09,61801,10002,Batteries,25,25,322,24279,N,Planned,1,Planned,113,24286,Batteries
+2022-12_H6,2022-12,6,3,2023-09,61803,10003,Batteries,10,10,251,24278,N,Planned,1,Planned,240,24287,Batteries
+2022-12_H6,2022-12,6,3,2023-09,61852,ESMSF,Solar Photovoltaic,300,300,323,24279,P,operating_in_horizon,1,Operating,20838,24280,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,61910,YEOM,Solar Photovoltaic,44/5,8.8000000000000007,446,24281,N,Planned,1,Planned,687,24293,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,62113,ST-CA,Onshore Wind Turbine,191/2,95.5,324,24279,N,Planned,1,Planned,14,24285,Onshore Wind Turbine
+2022-12_H6,2022-12,6,3,2023-09,62248,2,Batteries,75,75,447,24281,N,Planned,1,Planned,16,24285,Batteries
+2022-12_H6,2022-12,6,3,2023-09,62460,DESI2,Batteries,7/5,1.4,157,24277,U,other_or_invalid_operating_date,1,Operating,21453,24237,Batteries
+2022-12_H6,2022-12,6,3,2023-09,62517,1142,Solar Photovoltaic,23/10,2.2999999999999998,325,24279,U,other_or_invalid_operating_date,1,Operating,21503,24275,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,62518,1181,Solar Photovoltaic,23/10,2.2999999999999998,326,24279,U,other_or_invalid_operating_date,1,Operating,21504,24275,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,62519,1244,Solar Photovoltaic,23/10,2.2999999999999998,327,24279,U,other_or_invalid_operating_date,1,Operating,21505,24275,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,62541,ES1,Batteries,173/10,17.3,44,24276,P,operating_in_horizon,1,Operating,21522,24277,Batteries
+2022-12_H6,2022-12,6,3,2023-09,62546,ALMND,Solar Photovoltaic,199/10,19.899999999999999,328,24279,N,operating_after_horizon,1,Operating,21528,24284,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,62561,BA,Batteries,50,50,45,24276,N,operating_after_horizon,1,Operating,21541,24282,Batteries
+2022-12_H6,2022-12,6,3,2023-09,62562,BA,Batteries,50,50,46,24276,P,operating_in_horizon,1,Operating,21544,24281,Batteries
+2022-12_H6,2022-12,6,3,2023-09,62729,PAIN1,Batteries,10,10,329,24279,N,Planned,1,Planned,246,24287,Batteries
+2022-12_H6,2022-12,6,3,2023-09,62771,DBS1,Solar Photovoltaic,10,10,330,24279,N,Planned,1,Planned,119,24286,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,62771,DBS2,Solar Photovoltaic,10,10,331,24279,N,Planned,1,Planned,120,24286,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,62771,DBS3,Solar Photovoltaic,10,10,332,24279,N,Planned,1,Planned,121,24286,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,62771,DBS4,Solar Photovoltaic,10,10,333,24279,N,Planned,1,Planned,122,24286,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,62783,BLKJK,Onshore Wind Turbine,1198/5,239.6,252,24278,P,operating_in_horizon,1,Operating,21825,24280,Onshore Wind Turbine
+2022-12_H6,2022-12,6,3,2023-09,62854,SJS,Solar Photovoltaic,20,20,158,24277,P,operating_in_horizon,1,Operating,21876,24277,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,62949,GPS1,Natural Gas Fired Combined Cycle,685,685,159,24277,P,operating_in_horizon,1,Operating,21968,24277,Natural Gas Fired Combined Cycle
+2022-12_H6,2022-12,6,3,2023-09,62949,GPS2,Natural Gas Fired Combined Cycle,685,685,160,24277,P,operating_in_horizon,1,Operating,21969,24277,Natural Gas Fired Combined Cycle
+2022-12_H6,2022-12,6,3,2023-09,62949,GPS3,Natural Gas Fired Combined Cycle,685,685,253,24278,P,operating_in_horizon,1,Operating,21970,24279,Natural Gas Fired Combined Cycle
+2022-12_H6,2022-12,6,3,2023-09,62964,EL50M,Batteries,50,50,161,24277,P,operating_in_horizon,1,Operating,21984,24277,Batteries
+2022-12_H6,2022-12,6,3,2023-09,62971,SYWEB,Batteries,29/10,2.9,47,24276,P,operating_in_horizon,1,Operating,21993,24277,Batteries
+2022-12_H6,2022-12,6,3,2023-09,62974,SYMIB,Batteries,19/5,3.8,48,24276,P,operating_in_horizon,1,Operating,21999,24277,Batteries
+2022-12_H6,2022-12,6,3,2023-09,63172,ARESS,Batteries,150,150,162,24277,N,operating_after_horizon,1,Operating,22195,24282,Batteries
+2022-12_H6,2022-12,6,3,2023-09,63194,GEN1,Solar Photovoltaic,300,300,334,24279,N,Planned,1,Planned,628,24292,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,63195,ACP3,Solar Photovoltaic,13/5,2.6,254,24278,P,operating_in_horizon,1,Operating,22214,24279,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,63233,UNIT1,Solar Photovoltaic,108,108,163,24277,P,operating_in_horizon,1,Operating,22247,24278,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,63238,WB1,Batteries,20,20,255,24278,N,operating_after_horizon,1,Operating,22254,24282,Batteries
+2022-12_H6,2022-12,6,3,2023-09,63339,09751,Batteries,3,3,49,24276,N,Planned,1,Planned,250,24287,Batteries
+2022-12_H6,2022-12,6,3,2023-09,63342,BKII,Onshore Wind Turbine,1621/10,162.1,50,24276,N,Planned,1,Planned,123,24286,Onshore Wind Turbine
+2022-12_H6,2022-12,6,3,2023-09,63441,S1,Solar Photovoltaic,162,162,256,24278,P,operating_in_horizon,1,Operating,22459,24279,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,63491,OEC1,Geothermal,37,37,164,24277,P,operating_in_horizon,1,Operating,22518,24279,Geothermal
+2022-12_H6,2022-12,6,3,2023-09,63551,PGR21,Solar Photovoltaic,2,2,165,24277,N,operating_after_horizon,1,Operating,22596,24282,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,63559,GT1,Natural Gas Fired Combustion Turbine,65,65,448,24281,N,Planned,1,Planned,127,24286,Natural Gas Fired Combustion Turbine
+2022-12_H6,2022-12,6,3,2023-09,63622,OES01,Other Waste Biomass,13/10,1.3,257,24278,N,Planned,1,Planned,413,24288,Other Waste Biomass
+2022-12_H6,2022-12,6,3,2023-09,63622,OES02,Other Waste Biomass,13/10,1.3,258,24278,N,Planned,1,Planned,414,24288,Other Waste Biomass
+2022-12_H6,2022-12,6,3,2023-09,63731,NT125,Batteries,125,125,449,24281,P,operating_in_horizon,1,Operating,22830,24281,Batteries
+2022-12_H6,2022-12,6,3,2023-09,63731,NT325,Solar Photovoltaic,325,325,450,24281,P,operating_in_horizon,1,Operating,22831,24281,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,63757,MAD01,Batteries,100,100,166,24277,P,operating_in_horizon,1,Operating,22857,24278,Batteries
+2022-12_H6,2022-12,6,3,2023-09,63766,ARHA1,Solar Photovoltaic,95,95,335,24279,N,Planned,1,Planned,17,24285,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,63776,TW100,Batteries,100,100,390,24280,P,operating_in_horizon,1,Operating,22882,24281,Batteries
+2022-12_H6,2022-12,6,3,2023-09,63776,TW300,Solar Photovoltaic,248,248,391,24280,P,operating_in_horizon,1,Operating,22883,24281,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,63787,PHILL,Solar Photovoltaic,20,20,392,24280,N,Planned,1,Planned,504,24290,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,63789,ENSH2,Solar Photovoltaic,26,26,393,24280,N,Planned,1,Planned,128,24286,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,63797,GER01,Solar Photovoltaic,80,80,336,24279,N,Planned,1,Planned,18,24285,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,63808,PGR30,Solar Photovoltaic,75,75,51,24276,P,operating_in_horizon,1,Operating,22905,24276,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,63827,95,Solar Photovoltaic,50,50,337,24279,N,Planned,1,Planned,19,24285,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,63845,DEPUE,Solar Photovoltaic,20,20,167,24277,P,operating_in_horizon,1,Operating,22934,24277,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,63882,GEN1,Solar Photovoltaic,200,200,451,24281,N,Planned,1,Planned,131,24286,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,63884,GEN1,Solar Photovoltaic,310,310,452,24281,N,Planned,1,Planned,132,24286,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,63900,KLOAB,Batteries,30,30,168,24277,P,operating_in_horizon,1,Operating,22962,24279,Batteries
+2022-12_H6,2022-12,6,3,2023-09,63900,YKLOA,Solar Photovoltaic,30,30,169,24277,P,operating_in_horizon,1,Operating,22963,24279,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,63909,OTTER,Solar Photovoltaic,60,60,52,24276,N,Planned,1,Planned,24,24285,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,63931,GEN1,Natural Gas Fired Combined Cycle,650,650,394,24280,P,operating_in_horizon,1,Operating,22990,24281,Natural Gas Fired Combined Cycle
+2022-12_H6,2022-12,6,3,2023-09,63931,GEN2,Natural Gas Fired Combined Cycle,650,650,395,24280,P,operating_in_horizon,1,Operating,22991,24281,Natural Gas Fired Combined Cycle
+2022-12_H6,2022-12,6,3,2023-09,63985,FBS,Solar Photovoltaic,145,145,338,24279,N,Planned,1,Planned,25,24285,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,64005,MMR-1,Other Waste Biomass,14/5,2.8,259,24278,N,Planned,1,Planned,133,24286,Other Waste Biomass
+2022-12_H6,2022-12,6,3,2023-09,64032,MTSUN,Solar Photovoltaic,80,80,53,24276,P,operating_in_horizon,1,Operating,23091,24276,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,64050,CMABS,Batteries,2,2,170,24277,P,operating_in_horizon,1,Operating,23105,24277,Batteries
+2022-12_H6,2022-12,6,3,2023-09,64050,CMAPV,Solar Photovoltaic,1,1,171,24277,P,operating_in_horizon,1,Operating,23106,24277,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,64075,TAYG2,Solar Photovoltaic,1019/5,203.8,260,24278,N,operating_after_horizon,1,Operating,23126,24282,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,64077,ALBNY,Solar Photovoltaic,20,20,396,24280,N,Planned,1,Planned,257,24287,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,64086,NORG,Solar Photovoltaic,20,20,397,24280,N,Planned,1,Planned,258,24287,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,64088,WT2,Onshore Wind Turbine,401/2,200.5,54,24276,P,operating_in_horizon,1,Operating,23137,24280,Onshore Wind Turbine
+2022-12_H6,2022-12,6,3,2023-09,64089,IGN01,Batteries,100,100,172,24277,P,operating_in_horizon,1,Operating,23138,24278,Batteries
+2022-12_H6,2022-12,6,3,2023-09,64098,3,Solar Photovoltaic,1,1,55,24276,N,Planned,1,Planned,259,24287,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,64134,ENX09,Solar Photovoltaic,80,80,261,24278,N,Planned,1,Planned,814,24297,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,64136,SYSO,Solar Photovoltaic,42,42,173,24277,P,operating_in_horizon,1,Operating,23192,24278,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,64155,2001,Solar Photovoltaic,2,2,56,24276,P,operating_in_horizon,1,Operating,23214,24277,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,64164,ASWBE,Batteries,120,120,57,24276,N,Planned,1,Planned,26,24285,Batteries
+2022-12_H6,2022-12,6,3,2023-09,64164,ASWWT,Onshore Wind Turbine,1751/5,350.2,58,24276,P,operating_in_horizon,1,Operating,23219,24279,Onshore Wind Turbine
+2022-12_H6,2022-12,6,3,2023-09,64189,RSNAK,Solar Photovoltaic,80,80,453,24281,N,operating_after_horizon,1,Operating,23242,24283,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,64231,09170,Batteries,1,1,398,24280,N,Planned,1,Planned,262,24287,Batteries
+2022-12_H6,2022-12,6,3,2023-09,64233,80995,Solar Photovoltaic,500,500,339,24279,N,Planned,1,Planned,466,24289,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,64252,RICH6,Solar Photovoltaic,53/10,5.3,262,24278,N,operating_after_horizon,1,Operating,23294,24282,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,64259,OCICR,Solar Photovoltaic,100,100,263,24278,N,Planned,1,Planned,27,24285,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,64260,OCISO,Solar Photovoltaic,100,100,264,24278,N,Planned,1,Planned,28,24285,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,64427,CSP1,Solar Photovoltaic,5,5,340,24279,N,Planned,1,Planned,29,24285,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,64429,19001,Solar Photovoltaic,13/5,2.6,59,24276,P,operating_in_horizon,1,Operating,23465,24278,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,64484,SCRDR,Solar Photovoltaic,1,1,174,24277,P,operating_in_horizon,1,Operating,23526,24276,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,64485,CRLNE,Solar Photovoltaic,1,1,341,24279,P,operating_in_horizon,1,Operating,23527,24280,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,64489,GEN1,Solar Photovoltaic,138,138,399,24280,N,operating_after_horizon,1,Operating,23531,24283,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,64489,GEN2,Batteries,115,115,400,24280,N,operating_after_horizon,1,Operating,23532,24283,Batteries
+2022-12_H6,2022-12,6,3,2023-09,64505,LFGE2,Landfill Gas,8/5,1.6,342,24279,N,Planned,1,Planned,30,24285,Landfill Gas
+2022-12_H6,2022-12,6,3,2023-09,64509,BAT1,Batteries,3/5,0.6,175,24277,P,operating_in_horizon,1,Operating,23546,24278,Batteries
+2022-12_H6,2022-12,6,3,2023-09,64509,SOL1,Solar Photovoltaic,1/2,0.5,176,24277,P,operating_in_horizon,1,Operating,23547,24278,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,64510,BAT1,Batteries,51/10,5.0999999999999996,177,24277,P,operating_in_horizon,1,Operating,23548,24278,Batteries
+2022-12_H6,2022-12,6,3,2023-09,64510,SOL1,Solar Photovoltaic,5,5,178,24277,P,operating_in_horizon,1,Operating,23549,24278,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,64511,BAT1,Batteries,5/2,2.5,179,24277,P,operating_in_horizon,1,Operating,23550,24278,Batteries
+2022-12_H6,2022-12,6,3,2023-09,64511,SOL1,Solar Photovoltaic,2,2,180,24277,P,operating_in_horizon,1,Operating,23551,24278,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,64512,BAT1,Batteries,1/2,0.5,181,24277,P,operating_in_horizon,1,Operating,23552,24278,Batteries
+2022-12_H6,2022-12,6,3,2023-09,64512,SOL1,Solar Photovoltaic,1/2,0.5,182,24277,P,operating_in_horizon,1,Operating,23553,24278,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,64513,BAT1,Batteries,3/5,0.6,183,24277,P,operating_in_horizon,1,Operating,23554,24278,Batteries
+2022-12_H6,2022-12,6,3,2023-09,64513,SOL1,Solar Photovoltaic,1/2,0.5,184,24277,P,operating_in_horizon,1,Operating,23555,24278,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,64532,NORTN,Solar Photovoltaic,7/5,1.4,60,24276,P,operating_in_horizon,1,Operating,23582,24278,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,64544,WT2,Onshore Wind Turbine,148,148,61,24276,N,Planned,1,Planned,135,24286,Onshore Wind Turbine
+2022-12_H6,2022-12,6,3,2023-09,64545,BA,Batteries,73,73,62,24276,N,Planned,1,Planned,31,24285,Batteries
+2022-12_H6,2022-12,6,3,2023-09,64551,WT2,Onshore Wind Turbine,1149/10,114.9,63,24276,N,Planned,1,Planned,136,24286,Onshore Wind Turbine
+2022-12_H6,2022-12,6,3,2023-09,64567,CMCTY,Solar Photovoltaic,20,20,64,24276,P,operating_in_horizon,1,Operating,23605,24276,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,64619,FUU,Solar Photovoltaic,1,1,65,24276,P,operating_in_horizon,1,Operating,23656,24278,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,64619,UUBAT,Batteries,4/5,0.8,66,24276,P,operating_in_horizon,1,Operating,23657,24278,Batteries
+2022-12_H6,2022-12,6,3,2023-09,64635,GEN01,Solar Photovoltaic,196,196,265,24278,N,Planned,1,Planned,4,24284,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,64656,UHBES,Batteries,25/2,12.5,454,24281,N,Planned,1,Planned,418,24288,Batteries
+2022-12_H6,2022-12,6,3,2023-09,64656,UHWO,Solar Photovoltaic,25/2,12.5,455,24281,N,Planned,1,Planned,419,24288,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,64672,BLUEJ,Solar Photovoltaic,210,210,67,24276,N,operating_after_horizon,1,Operating,23699,24282,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,64672,BLUJS,Batteries,210,210,68,24276,P,operating_in_horizon,1,Operating,23700,24281,Batteries
+2022-12_H6,2022-12,6,3,2023-09,64683,GEN01,Solar Photovoltaic,100,100,401,24280,N,operating_after_horizon,1,Operating,23711,24282,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,64695,BESS,Batteries,3,3,69,24276,N,operating_after_horizon,1,Operating,23719,24282,Batteries
+2022-12_H6,2022-12,6,3,2023-09,64695,TMEF1,Solar Photovoltaic,49/5,9.8000000000000007,70,24276,N,operating_after_horizon,1,Operating,23720,24282,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,64706,ACNT1,Solar Photovoltaic,1,1,456,24281,N,Planned,1,Planned,137,24286,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,64707,ACNT2,Solar Photovoltaic,1,1,457,24281,N,Planned,1,Planned,138,24286,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,64709,GSF01,Solar Photovoltaic,20,20,71,24276,P,operating_in_horizon,1,Operating,23730,24278,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,64711,GSF01,Solar Photovoltaic,20,20,72,24276,P,operating_in_horizon,1,Operating,23732,24276,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,64728,FROLE,Solar Photovoltaic,1,1,402,24280,N,Planned,1,Planned,420,24288,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,64729,MLBRT,Solar Photovoltaic,1,1,403,24280,N,Planned,1,Planned,32,24285,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,64752,ES1,Batteries,5/2,2.5,458,24281,N,Planned,1,Planned,139,24286,Batteries
+2022-12_H6,2022-12,6,3,2023-09,64752,PV1,Solar Photovoltaic,1,1,459,24281,N,operating_after_horizon,1,Operating,23771,24284,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,64759,OLD,Solar Photovoltaic,5,5,73,24276,P,operating_in_horizon,1,Operating,23775,24276,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,64759,OLDBA,Batteries,9/2,4.5,74,24276,P,operating_in_horizon,1,Operating,23776,24276,Batteries
+2022-12_H6,2022-12,6,3,2023-09,64811,UPT1,Batteries,31/10,3.1,75,24276,P,operating_in_horizon,1,Operating,23877,24281,Batteries
+2022-12_H6,2022-12,6,3,2023-09,64811,UPT2,Batteries,31/10,3.1,76,24276,U,absent,0,,,,
+2022-12_H6,2022-12,6,3,2023-09,64811,UPT3,Batteries,31/10,3.1,77,24276,U,absent,0,,,,
+2022-12_H6,2022-12,6,3,2023-09,64811,UPT4,Batteries,31/10,3.1,78,24276,U,absent,0,,,,
+2022-12_H6,2022-12,6,3,2023-09,64811,UPT5,Batteries,31/10,3.1,79,24276,U,absent,0,,,,
+2022-12_H6,2022-12,6,3,2023-09,64811,UPT6,Batteries,31/10,3.1,80,24276,U,absent,0,,,,
+2022-12_H6,2022-12,6,3,2023-09,64811,UPT7,Batteries,31/10,3.1,81,24276,U,absent,0,,,,
+2022-12_H6,2022-12,6,3,2023-09,64811,UPT8,Batteries,31/10,3.1,82,24276,U,absent,0,,,,
+2022-12_H6,2022-12,6,3,2023-09,64832,YELLO,Solar Photovoltaic,274,274,266,24278,P,operating_in_horizon,1,Operating,23909,24281,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,64844,TRB,Batteries,7/5,1.4,460,24281,N,Planned,1,Planned,421,24288,Batteries
+2022-12_H6,2022-12,6,3,2023-09,64844,TRS,Solar Photovoltaic,4,4,461,24281,N,Planned,1,Planned,422,24288,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,64853,NMS1,Solar Photovoltaic,35,35,185,24277,N,operating_after_horizon,1,Operating,23920,24282,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,64853,NMS2,Solar Photovoltaic,65,65,186,24277,N,Planned,1,Planned,33,24285,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,64856,65009,Solar Photovoltaic,200,200,267,24278,U,other_or_invalid_operating_date,1,Operating,23923,24275,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,64859,IPRAD,Solar Photovoltaic,300,300,83,24276,P,operating_in_horizon,1,Operating,23924,24280,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,64864,CHAPS,Solar Photovoltaic,102,102,268,24278,P,operating_in_horizon,1,Operating,23929,24278,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,64865,BLILE,Solar Photovoltaic,1,1,404,24280,N,Planned,1,Planned,508,24290,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,64882,PV1,Solar Photovoltaic,5,5,187,24277,N,Planned,1,Planned,276,24287,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,649,3,Nuclear,1114,1114,241,24278,N,operating_after_horizon,1,Operating,1118,24282,Nuclear
+2022-12_H6,2022-12,6,3,2023-09,64914,71466,Solar Photovoltaic,2,2,269,24278,P,operating_in_horizon,1,Operating,24016,24279,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,64996,PV1,Solar Photovoltaic,100,100,462,24281,N,Planned,1,Planned,278,24287,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65004,MOORE,Solar Photovoltaic,1,1,405,24280,N,operating_after_horizon,1,Operating,24176,24284,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65006,BOHU1,Solar Photovoltaic,1,1,406,24280,N,Planned,1,Planned,510,24290,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65012,PV1,Solar Photovoltaic,75,75,407,24280,N,Planned,1,Planned,142,24286,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65014,COT1,Solar Photovoltaic,31/10,3.1,408,24280,N,Planned,1,Planned,143,24286,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65014,COT1B,Batteries,5/2,2.5,409,24280,N,Planned,1,Planned,144,24286,Batteries
+2022-12_H6,2022-12,6,3,2023-09,65024,BROCK,Solar Photovoltaic,1,1,410,24280,N,Planned,1,Planned,635,24292,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65025,SWNSN,Solar Photovoltaic,1,1,411,24280,N,Planned,1,Planned,636,24292,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65027,PV1,Solar Photovoltaic,2,2,412,24280,P,operating_in_horizon,1,Operating,24189,24278,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65028,ROSEB,Batteries,591/10,59.1,84,24276,N,operating_after_horizon,1,Operating,24190,24282,Batteries
+2022-12_H6,2022-12,6,3,2023-09,65028,ROSES,Solar Photovoltaic,500,500,85,24276,N,operating_after_horizon,1,Operating,24191,24282,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65031,INBF1,Solar Photovoltaic,305/2,152.5,86,24276,P,operating_in_horizon,1,Operating,24194,24277,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65035,ESSFH,Batteries,15/2,7.5,343,24279,N,operating_after_horizon,1,Operating,24200,24284,Batteries
+2022-12_H6,2022-12,6,3,2023-09,65044,DBES,Batteries,20,20,344,24279,N,Planned,1,Planned,35,24285,Batteries
+2022-12_H6,2022-12,6,3,2023-09,65046,VCP15,Solar Photovoltaic,2,2,463,24281,N,Planned,1,Planned,788,24296,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65047,VCP07,Solar Photovoltaic,4,4,464,24281,N,Planned,1,Planned,694,24293,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65058,WAIBA,Batteries,36,36,87,24276,P,operating_in_horizon,1,Operating,24219,24276,Batteries
+2022-12_H6,2022-12,6,3,2023-09,65058,WAIPV,Solar Photovoltaic,36,36,88,24276,P,operating_in_horizon,1,Operating,24220,24276,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65061,VCP08,Solar Photovoltaic,1,1,465,24281,N,Planned,1,Planned,963,24299,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65064,VCP03,Solar Photovoltaic,14/5,2.8,466,24281,N,Planned,1,Planned,964,24299,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65066,1,Solar Photovoltaic,499/10,49.9,467,24281,N,operating_after_horizon,1,Operating,24222,24283,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65067,DEK3,Solar Photovoltaic,33/10,3.3,89,24276,N,Planned,1,Planned,36,24285,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65070,A04,Solar Photovoltaic,19/10,1.9,413,24280,N,Planned,1,Planned,821,24297,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65070,B05,Solar Photovoltaic,1,1,468,24281,N,Planned,1,Planned,281,24287,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65070,B07,Solar Photovoltaic,19/10,1.9,469,24281,N,Planned,1,Planned,146,24286,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65070,C01,Solar Photovoltaic,19/10,1.9,270,24278,N,Planned,1,Planned,512,24290,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65070,C02,Solar Photovoltaic,19/10,1.9,470,24281,N,operating_after_horizon,1,Operating,24225,24282,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65072,GA3,Solar Photovoltaic,13/10,1.3,345,24279,N,Planned,1,Planned,513,24290,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65072,GVSRS,Solar Photovoltaic,2/5,0.4,346,24279,N,Planned,1,Planned,514,24290,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65072,STAMP,Solar Photovoltaic,6/5,1.2,347,24279,N,Planned,1,Planned,515,24290,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65072,VSRS,Solar Photovoltaic,2/5,0.4,348,24279,N,Planned,1,Planned,516,24290,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65073,PV1,Solar Photovoltaic,32/5,6.4,90,24276,N,operating_after_horizon,1,Operating,24228,24282,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65077,PACT2,Solar Photovoltaic,20,20,414,24280,N,Planned,1,Planned,147,24286,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65090,CORT3,Solar Photovoltaic,5,5,188,24277,P,operating_in_horizon,1,Operating,24237,24276,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65101,HLTMN,Solar Photovoltaic,1,1,471,24281,N,Planned,1,Planned,149,24286,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65102,LNDGR,Solar Photovoltaic,1,1,472,24281,N,Planned,1,Planned,150,24286,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65104,15111,Solar Photovoltaic,2,2,189,24277,N,Planned,1,Planned,37,24285,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65105,15111,Solar Photovoltaic,4,4,349,24279,N,Planned,1,Planned,283,24287,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65106,PGR33,Solar Photovoltaic,394/5,78.8,91,24276,P,operating_in_horizon,1,Operating,24246,24276,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65115,ECHT3,Solar Photovoltaic,1,1,473,24281,N,Planned,1,Planned,151,24286,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65121,GEN1,Solar Photovoltaic,20,20,92,24276,P,operating_in_horizon,1,Operating,24253,24278,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65123,GEN1,Solar Photovoltaic,20,20,190,24277,P,operating_in_horizon,1,Operating,24255,24278,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65142,BL1,Solar Photovoltaic,5,5,350,24279,N,Planned,1,Planned,284,24287,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65147,VCP01,Solar Photovoltaic,3,3,474,24281,N,Planned,1,Planned,967,24299,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65148,VCP13,Solar Photovoltaic,2,2,475,24281,N,Planned,1,Planned,968,24299,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65151,ENX13,Solar Photovoltaic,23/2,11.5,351,24279,N,operating_after_horizon,1,Operating,24270,24283,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65155,DEK2,Solar Photovoltaic,3,3,93,24276,N,Planned,1,Planned,38,24285,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65156,DEK1,Solar Photovoltaic,5,5,94,24276,N,Planned,1,Planned,39,24285,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65157,GOV1,Solar Photovoltaic,3/2,1.5,191,24277,N,Planned,1,Planned,40,24285,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65158,GOV2,Solar Photovoltaic,4,4,95,24276,N,Planned,1,Planned,41,24285,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65159,VOL1,Solar Photovoltaic,5,5,96,24276,N,operating_after_horizon,1,Operating,24275,24282,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65160,CSG,Solar Photovoltaic,1,1,415,24280,N,operating_after_horizon,1,Operating,24276,24282,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65161,CLA1,Solar Photovoltaic,13/10,1.3,192,24277,N,Planned,1,Planned,152,24286,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65164,GRIN,Solar Photovoltaic,39/10,3.9,193,24277,N,Planned,1,Planned,285,24287,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65165,ONSUN,Solar Photovoltaic,12/5,2.4,194,24277,P,operating_in_horizon,1,Operating,24279,24277,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65170,PV1,Solar Photovoltaic,749/10,74.900000000000006,352,24279,P,operating_in_horizon,1,Operating,24284,24278,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65171,PV1,Solar Photovoltaic,749/10,74.900000000000006,271,24278,P,operating_in_horizon,1,Operating,24285,24279,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65173,PV1,Solar Photovoltaic,749/10,74.900000000000006,353,24279,P,operating_in_horizon,1,Operating,24287,24279,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65179,IRNWD,Solar Photovoltaic,11/10,1.1000000000000001,272,24278,N,Canceled or Postponed,1,Canceled or Postponed,1364,,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65180,CHKWL,Solar Photovoltaic,21/10,2.1,273,24278,N,Canceled or Postponed,1,Canceled or Postponed,1365,,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65181,CSLNO,Solar Photovoltaic,51/10,5.0999999999999996,476,24281,N,Planned,1,Planned,1289,24311,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65214,GCHOS,Solar Photovoltaic,20,20,354,24279,P,operating_in_horizon,1,Operating,24327,24281,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65220,PHSPV,Solar Photovoltaic,20,20,274,24278,P,operating_in_horizon,1,Operating,24331,24281,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65221,WSPV,Solar Photovoltaic,20,20,275,24278,P,operating_in_horizon,1,Operating,24332,24278,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65223,CGS,Solar Photovoltaic,9/10,0.9,477,24281,N,Planned,1,Planned,153,24286,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65224,ENX15,Solar Photovoltaic,93/5,18.600000000000001,478,24281,N,Planned,1,Planned,287,24287,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65240,BAT1,Batteries,5,5,195,24277,N,Planned,1,Planned,519,24290,Batteries
+2022-12_H6,2022-12,6,3,2023-09,65241,BAT1,Batteries,5,5,196,24277,N,Planned,1,Planned,520,24290,Batteries
+2022-12_H6,2022-12,6,3,2023-09,65243,BAT1,Batteries,5/2,2.5,197,24277,N,Planned,1,Planned,521,24290,Batteries
+2022-12_H6,2022-12,6,3,2023-09,65244,BAT1,Batteries,5/2,2.5,198,24277,N,Planned,1,Planned,522,24290,Batteries
+2022-12_H6,2022-12,6,3,2023-09,65245,BAT1,Batteries,5,5,199,24277,N,Planned,1,Planned,523,24290,Batteries
+2022-12_H6,2022-12,6,3,2023-09,65246,BAT1,Batteries,5,5,200,24277,N,Planned,1,Planned,524,24290,Batteries
+2022-12_H6,2022-12,6,3,2023-09,65247,BAT1,Batteries,5,5,201,24277,N,Planned,1,Planned,525,24290,Batteries
+2022-12_H6,2022-12,6,3,2023-09,65248,BAT1,Batteries,5/2,2.5,202,24277,N,Planned,1,Planned,526,24290,Batteries
+2022-12_H6,2022-12,6,3,2023-09,65249,BAT1,Batteries,5,5,203,24277,N,Planned,1,Planned,527,24290,Batteries
+2022-12_H6,2022-12,6,3,2023-09,65250,BAT1,Batteries,5,5,204,24277,N,Planned,1,Planned,528,24290,Batteries
+2022-12_H6,2022-12,6,3,2023-09,65282,WT,Onshore Wind Turbine,458/5,91.6,205,24277,P,operating_in_horizon,1,Operating,24393,24279,Onshore Wind Turbine
+2022-12_H6,2022-12,6,3,2023-09,65296,HAW10,Solar Photovoltaic,10,10,97,24276,P,operating_in_horizon,1,Operating,24405,24276,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65302,SOLAR,Solar Photovoltaic,499/10,49.9,276,24278,P,operating_in_horizon,1,Operating,24410,24280,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65305,SOLAR,Solar Photovoltaic,70,70,206,24277,N,operating_after_horizon,1,Operating,24413,24283,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65309,532,Solar Photovoltaic,5,5,98,24276,P,operating_in_horizon,1,Operating,24416,24278,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65315,GASC2,Solar Photovoltaic,9/5,1.8,99,24276,P,operating_in_horizon,1,Operating,24418,24276,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65316,65011,Onshore Wind Turbine,1299/5,259.8,207,24277,P,operating_in_horizon,1,Operating,24419,24277,Onshore Wind Turbine
+2022-12_H6,2022-12,6,3,2023-09,65320,SEBE,Solar Photovoltaic,20,20,355,24279,N,Planned,1,Planned,530,24290,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65328,1,Onshore Wind Turbine,225,225,208,24277,P,operating_in_horizon,1,Operating,24425,24279,Onshore Wind Turbine
+2022-12_H6,2022-12,6,3,2023-09,65337,MAYBK,Solar Photovoltaic,5,5,100,24276,P,operating_in_horizon,1,Operating,24432,24277,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65342,GS1,Solar Photovoltaic,5,5,277,24278,N,Planned,1,Planned,296,24287,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65348,OLIVE,Solar Photovoltaic,99/5,19.8,101,24276,P,operating_in_horizon,1,Operating,24437,24276,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65362,UXBRD,Solar Photovoltaic,4,4,209,24277,P,operating_in_horizon,1,Operating,24448,24277,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65365,17024,Solar Photovoltaic,13/5,2.6,102,24276,N,operating_after_horizon,1,Operating,24450,24283,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65373,CTG-3,Natural Gas Fired Combustion Turbine,121/2,60.5,278,24278,P,operating_in_horizon,1,Operating,24462,24280,Natural Gas Fired Combustion Turbine
+2022-12_H6,2022-12,6,3,2023-09,65374,GEN1,Petroleum Liquids,3/2,1.5,279,24278,P,operating_in_horizon,1,Operating,24466,24281,Petroleum Liquids
+2022-12_H6,2022-12,6,3,2023-09,65374,GEN2,Petroleum Liquids,3/2,1.5,280,24278,P,operating_in_horizon,1,Operating,24467,24281,Petroleum Liquids
+2022-12_H6,2022-12,6,3,2023-09,65386,HOWRD,Solar Photovoltaic,3,3,281,24278,N,operating_after_horizon,1,Operating,24479,24284,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65397,SP1,Batteries,30,30,282,24278,N,Planned,1,Planned,155,24286,Batteries
+2022-12_H6,2022-12,6,3,2023-09,65410,SPUT,Batteries,190,190,210,24277,N,operating_after_horizon,1,Operating,24496,24283,Batteries
+2022-12_H6,2022-12,6,3,2023-09,65420,1,Solar Photovoltaic,149/2,74.5,103,24276,P,operating_in_horizon,1,Operating,24505,24276,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65421,1,Solar Photovoltaic,149/2,74.5,211,24277,P,operating_in_horizon,1,Operating,24506,24277,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65422,1,Solar Photovoltaic,149/2,74.5,104,24276,P,operating_in_horizon,1,Operating,24507,24276,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65423,1,Solar Photovoltaic,149/2,74.5,105,24276,P,operating_in_horizon,1,Operating,24508,24276,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65424,1,Solar Photovoltaic,149/2,74.5,106,24276,P,operating_in_horizon,1,Operating,24509,24276,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65426,GEN1,Solar Photovoltaic,15/2,7.5,283,24278,N,Planned,1,Planned,157,24286,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65427,1,Solar Photovoltaic,149/2,74.5,107,24276,P,operating_in_horizon,1,Operating,24510,24276,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65428,1,Solar Photovoltaic,149/2,74.5,108,24276,P,operating_in_horizon,1,Operating,24511,24276,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65429,1,Solar Photovoltaic,149/2,74.5,212,24277,P,operating_in_horizon,1,Operating,24512,24277,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65430,1,Solar Photovoltaic,149/2,74.5,213,24277,P,operating_in_horizon,1,Operating,24513,24277,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65431,1,Solar Photovoltaic,149/2,74.5,109,24276,P,operating_in_horizon,1,Operating,24514,24276,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65432,1,Solar Photovoltaic,149/2,74.5,110,24276,P,operating_in_horizon,1,Operating,24515,24276,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65433,1,Solar Photovoltaic,149/2,74.5,111,24276,P,operating_in_horizon,1,Operating,24516,24276,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65438,1,Solar Photovoltaic,149/2,74.5,112,24276,P,operating_in_horizon,1,Operating,24520,24276,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65439,USSFS,Solar Photovoltaic,1,1,113,24276,P,operating_in_horizon,1,Operating,24521,24276,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65440,USSCF,Solar Photovoltaic,1,1,114,24276,P,operating_in_horizon,1,Operating,24522,24276,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65442,USSMS,Solar Photovoltaic,1,1,115,24276,P,operating_in_horizon,1,Operating,24525,24276,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65443,USSWC,Solar Photovoltaic,1,1,116,24276,P,operating_in_horizon,1,Operating,24526,24276,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65447,19032,Solar Photovoltaic,3/2,1.5,214,24277,U,other_or_invalid_operating_date,1,Operating,24528,24275,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65456,SEPAR,Batteries,225/2,112.5,356,24279,N,Planned,1,Planned,299,24287,Batteries
+2022-12_H6,2022-12,6,3,2023-09,65457,CATH1,Batteries,100,100,357,24279,N,Planned,1,Planned,427,24288,Batteries
+2022-12_H6,2022-12,6,3,2023-09,65457,CATH2,Batteries,100,100,358,24279,N,Planned,1,Planned,428,24288,Batteries
+2022-12_H6,2022-12,6,3,2023-09,65458,ANOD1,Batteries,225/2,112.5,416,24280,N,Planned,1,Planned,698,24293,Batteries
+2022-12_H6,2022-12,6,3,2023-09,65458,ANOD2,Batteries,225/2,112.5,417,24280,N,Planned,1,Planned,699,24293,Batteries
+2022-12_H6,2022-12,6,3,2023-09,65486,LOVLN,Solar Photovoltaic,9/5,1.8,284,24278,N,Planned,1,Planned,301,24287,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65488,CROKT,Batteries,99/10,9.9,479,24281,N,Planned,1,Planned,700,24293,Batteries
+2022-12_H6,2022-12,6,3,2023-09,65489,DIKNS,Batteries,200,200,480,24281,N,Planned,1,Planned,531,24290,Batteries
+2022-12_H6,2022-12,6,3,2023-09,65490,HYDRA,Batteries,200,200,481,24281,N,Planned,1,Planned,479,24289,Batteries
+2022-12_H6,2022-12,6,3,2023-09,65491,PALEO,Batteries,200,200,482,24281,N,Planned,1,Planned,532,24290,Batteries
+2022-12_H6,2022-12,6,3,2023-09,65492,PAVO,Batteries,175,175,483,24281,N,Planned,1,Planned,480,24289,Batteries
+2022-12_H6,2022-12,6,3,2023-09,65493,TORTO,Batteries,50,50,484,24281,N,Planned,1,Planned,533,24290,Batteries
+2022-12_H6,2022-12,6,3,2023-09,65495,BALLH,Onshore Wind Turbine,215/2,107.5,485,24281,N,Planned,1,Planned,158,24286,Onshore Wind Turbine
+2022-12_H6,2022-12,6,3,2023-09,65496,BLUES,Onshore Wind Turbine,559/5,111.8,215,24277,N,Planned,1,Planned,42,24285,Onshore Wind Turbine
+2022-12_H6,2022-12,6,3,2023-09,65507,VCGSP,Solar Photovoltaic,23/10,2.2999999999999998,285,24278,N,Planned,1,Planned,302,24287,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65511,44444,Solar Photovoltaic,250,250,117,24276,U,technology_changed,1,Operating,24571,24276,Onshore Wind Turbine
+2022-12_H6,2022-12,6,3,2023-09,65514,13260,Solar Photovoltaic,1,1,286,24278,P,operating_in_horizon,1,Operating,24573,24277,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65522,65013,Onshore Wind Turbine,106,106,216,24277,P,operating_in_horizon,1,Operating,24580,24280,Onshore Wind Turbine
+2022-12_H6,2022-12,6,3,2023-09,65523,14057,Solar Photovoltaic,11/5,2.2000000000000002,217,24277,P,operating_in_horizon,1,Operating,24581,24280,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65524,14069,Solar Photovoltaic,8/5,1.6,418,24280,N,Planned,1,Planned,481,24289,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65525,14068,Solar Photovoltaic,33/10,3.3,287,24278,N,Planned,1,Planned,159,24286,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65526,15112,Solar Photovoltaic,2,2,288,24278,N,Planned,1,Planned,303,24287,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65527,17024,Solar Photovoltaic,5/2,2.5,289,24278,N,Planned,1,Planned,980,24299,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65531,BESS1,Batteries,5,5,218,24277,P,operating_in_horizon,1,Operating,24584,24276,Batteries
+2022-12_H6,2022-12,6,3,2023-09,65546,WINER,Onshore Wind Turbine,301,301,118,24276,P,operating_in_horizon,1,Operating,24735,24276,Onshore Wind Turbine
+2022-12_H6,2022-12,6,3,2023-09,65562,ABFSP,Solar Photovoltaic,43/10,4.3,290,24278,N,Planned,1,Planned,43,24285,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65562,ABSBA,Batteries,8/5,1.6,291,24278,N,Planned,1,Planned,44,24285,Batteries
+2022-12_H6,2022-12,6,3,2023-09,65592,1,Solar Photovoltaic,149/2,74.5,359,24279,P,operating_in_horizon,1,Operating,24888,24279,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65593,1,Solar Photovoltaic,149/2,74.5,360,24279,P,operating_in_horizon,1,Operating,24889,24279,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65594,1,Solar Photovoltaic,149/2,74.5,361,24279,P,operating_in_horizon,1,Operating,24890,24279,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65615,19009,Solar Photovoltaic,6/5,1.2,362,24279,N,operating_after_horizon,1,Operating,24900,24284,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65616,20031,Solar Photovoltaic,13/5,2.6,119,24276,N,Planned,1,Planned,482,24289,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65629,SRMCK,Solar Photovoltaic,70,70,120,24276,N,operating_after_horizon,1,Operating,24913,24282,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65630,SRBEL,Solar Photovoltaic,35,35,219,24277,N,Planned,1,Planned,45,24285,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65633,BESS1,Batteries,18/5,3.6,292,24278,N,operating_after_horizon,1,Operating,24916,24283,Batteries
+2022-12_H6,2022-12,6,3,2023-09,65656,HEORG,Batteries,20,20,486,24281,N,Planned,1,Planned,160,24286,Batteries
+2022-12_H6,2022-12,6,3,2023-09,65657,HESJG,Batteries,65,65,487,24281,N,Planned,1,Planned,308,24287,Batteries
+2022-12_H6,2022-12,6,3,2023-09,65664,GENBA,Batteries,477/5,95.4,293,24278,N,Canceled or Postponed,1,Canceled or Postponed,1372,,Batteries
+2022-12_H6,2022-12,6,3,2023-09,65677,BESS,Batteries,103/5,20.6,363,24279,N,operating_after_horizon,1,Operating,24945,24282,Batteries
+2022-12_H6,2022-12,6,3,2023-09,65692,NY6,Batteries,20,20,419,24280,P,operating_in_horizon,1,Operating,24955,24280,Batteries
+2022-12_H6,2022-12,6,3,2023-09,65697,1A,Batteries,3/2,1.5,220,24277,N,operating_after_horizon,1,Operating,24959,24282,Batteries
+2022-12_H6,2022-12,6,3,2023-09,65697,1B,Solar Photovoltaic,3/2,1.5,221,24277,N,operating_after_horizon,1,Operating,24960,24282,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65699,TX19,Batteries,50,50,294,24278,N,operating_after_horizon,1,Operating,24961,24282,Batteries
+2022-12_H6,2022-12,6,3,2023-09,65700,TX21,Batteries,50,50,295,24278,N,operating_after_horizon,1,Operating,24962,24282,Batteries
+2022-12_H6,2022-12,6,3,2023-09,65702,GEN01,Solar Photovoltaic,200,200,364,24279,P,operating_in_horizon,1,Operating,24964,24281,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65705,CANOE,Solar Photovoltaic,63/10,6.3,121,24276,P,operating_in_horizon,1,Operating,24965,24276,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65714,32004,Onshore Wind Turbine,100,100,122,24276,P,operating_in_horizon,1,Operating,24969,24276,Onshore Wind Turbine
+2022-12_H6,2022-12,6,3,2023-09,65715,GPFWF,Onshore Wind Turbine,1122/5,224.4,123,24276,P,operating_in_horizon,1,Operating,24970,24277,Onshore Wind Turbine
+2022-12_H6,2022-12,6,3,2023-09,65729,GABR,Solar Photovoltaic,9/5,1.8,124,24276,P,operating_in_horizon,1,Operating,24983,24276,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65734,OBIBS,Batteries,140,140,488,24281,N,operating_after_horizon,1,Operating,24987,24284,Batteries
+2022-12_H6,2022-12,6,3,2023-09,65734,OBIPV,Solar Photovoltaic,1491/5,298.2,489,24281,N,operating_after_horizon,1,Operating,24988,24284,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65741,SRW2,Onshore Wind Turbine,1003/10,100.3,420,24280,N,operating_after_horizon,1,Operating,24992,24284,Onshore Wind Turbine
+2022-12_H6,2022-12,6,3,2023-09,65742,DWF02,Onshore Wind Turbine,1121/10,112.1,222,24277,P,operating_in_horizon,1,Operating,24993,24278,Onshore Wind Turbine
+2022-12_H6,2022-12,6,3,2023-09,65749,LS22,Solar Photovoltaic,14/5,2.8,421,24280,N,Planned,1,Planned,162,24286,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65758,AHERN,Solar Photovoltaic,2,2,296,24278,P,operating_in_horizon,1,Operating,25006,24280,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65760,ELSAU,Onshore Wind Turbine,301,301,365,24279,N,Planned,1,Planned,163,24286,Onshore Wind Turbine
+2022-12_H6,2022-12,6,3,2023-09,65790,CGWIN,Onshore Wind Turbine,984/5,196.8,223,24277,N,Planned,1,Planned,53,24285,Onshore Wind Turbine
+2022-12_H6,2022-12,6,3,2023-09,65793,CVS,Solar Photovoltaic,864/5,172.8,125,24276,P,operating_in_horizon,1,Operating,25039,24280,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65796,BAIL1,Solar Photovoltaic,2,2,297,24278,N,operating_after_horizon,1,Operating,25041,24284,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65797,ELBA,Solar Photovoltaic,2,2,224,24277,P,operating_in_horizon,1,Operating,25042,24277,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65798,ESTON,Solar Photovoltaic,33/10,3.3,298,24278,N,Planned,1,Planned,311,24287,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65799,DKLB1,Solar Photovoltaic,2,2,366,24279,N,Planned,1,Planned,55,24285,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65800,DKLB2,Solar Photovoltaic,2,2,367,24279,N,Planned,1,Planned,56,24285,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65803,BARAS,Solar Photovoltaic,2,2,490,24281,N,operating_after_horizon,1,Operating,25043,24284,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65806,528,Solar Photovoltaic,9/2,4.5,126,24276,P,operating_in_horizon,1,Operating,25045,24277,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65812,FRMVL,Batteries,99/10,9.9,422,24280,N,Planned,1,Planned,433,24288,Batteries
+2022-12_H6,2022-12,6,3,2023-09,65814,GOMEZ,Batteries,99/10,9.9,368,24279,P,operating_in_horizon,1,Operating,25050,24280,Batteries
+2022-12_H6,2022-12,6,3,2023-09,65820,OWS,Solar Photovoltaic,103/2,51.5,299,24278,N,operating_after_horizon,1,Operating,25056,24284,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65829,HOLCO,Batteries,99/10,9.9,127,24276,P,operating_in_horizon,1,Operating,25057,24276,Batteries
+2022-12_H6,2022-12,6,3,2023-09,65830,JUNCT,Batteries,99/10,9.9,369,24279,N,Planned,1,Planned,57,24285,Batteries
+2022-12_H6,2022-12,6,3,2023-09,65832,OLNEY,Batteries,99/10,9.9,370,24279,P,operating_in_horizon,1,Operating,25059,24280,Batteries
+2022-12_H6,2022-12,6,3,2023-09,65835,SCRWB,Batteries,99/10,9.9,225,24277,P,operating_in_horizon,1,Operating,25062,24276,Batteries
+2022-12_H6,2022-12,6,3,2023-09,65837,VALVR,Batteries,99/10,9.9,371,24279,N,Planned,1,Planned,164,24286,Batteries
+2022-12_H6,2022-12,6,3,2023-09,65839,GEN1,Solar Photovoltaic,20,20,372,24279,P,operating_in_horizon,1,Operating,25065,24281,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65890,BAIL2,Solar Photovoltaic,2,2,300,24278,N,operating_after_horizon,1,Operating,25069,24284,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65896,GUCS1,Solar Photovoltaic,13/5,2.6,491,24281,N,Planned,1,Planned,59,24285,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65933,1,Batteries,80,80,301,24278,P,operating_in_horizon,1,Operating,25072,24280,Batteries
+2022-12_H6,2022-12,6,3,2023-09,65940,SCSP1,Solar Photovoltaic,3/2,1.5,226,24277,N,Planned,1,Planned,318,24287,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65940,SCSPB,Batteries,1/2,0.5,227,24277,N,Planned,1,Planned,319,24287,Batteries
+2022-12_H6,2022-12,6,3,2023-09,65945,GENS,Natural Gas Internal Combustion Engine,9/5,1.8,128,24276,P,operating_in_horizon,1,Operating,25075,24278,Natural Gas Internal Combustion Engine
+2022-12_H6,2022-12,6,3,2023-09,65949,SMITH,Solar Photovoltaic,8,8,129,24276,P,operating_in_horizon,1,Operating,25078,24279,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65950,SOBAT,Batteries,9/5,1.8,130,24276,P,operating_in_horizon,1,Operating,25079,24280,Batteries
+2022-12_H6,2022-12,6,3,2023-09,65950,SOH,Solar Photovoltaic,19/5,3.8,131,24276,P,operating_in_horizon,1,Operating,25080,24280,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65951,BG1,Batteries,12,12,132,24276,P,operating_in_horizon,1,Operating,25081,24280,Batteries
+2022-12_H6,2022-12,6,3,2023-09,65952,AD1,Batteries,20,20,228,24277,P,operating_in_horizon,1,Operating,25082,24281,Batteries
+2022-12_H6,2022-12,6,3,2023-09,65953,HW1,Batteries,7,7,229,24277,P,operating_in_horizon,1,Operating,25083,24278,Batteries
+2022-12_H6,2022-12,6,3,2023-09,65956,STORY,Solar Photovoltaic,88,88,492,24281,N,Planned,1,Planned,320,24287,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65958,GEN1,Solar Photovoltaic,11/10,1.1000000000000001,230,24277,N,operating_after_horizon,1,Operating,25086,24284,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65961,GEN1,Solar Photovoltaic,17/10,1.7,302,24278,N,operating_after_horizon,1,Operating,25087,24282,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65962,MS4,Solar Photovoltaic,105/2,52.5,493,24281,N,Planned,1,Planned,321,24287,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65962,MS4B,Batteries,10,10,494,24281,N,Planned,1,Planned,322,24287,Batteries
+2022-12_H6,2022-12,6,3,2023-09,65963,MS5,Solar Photovoltaic,60,60,495,24281,N,operating_after_horizon,1,Operating,25088,24282,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65963,MS5B,Batteries,60,60,496,24281,N,operating_after_horizon,1,Operating,25089,24282,Batteries
+2022-12_H6,2022-12,6,3,2023-09,65970,1,Solar Photovoltaic,3,3,373,24279,N,operating_after_horizon,1,Operating,25093,24283,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65971,WT1,Onshore Wind Turbine,3017/10,301.7,133,24276,P,operating_in_horizon,1,Operating,25094,24278,Onshore Wind Turbine
+2022-12_H6,2022-12,6,3,2023-09,65980,WCBS,Batteries,131,131,231,24277,P,operating_in_horizon,1,Operating,25100,24281,Batteries
+2022-12_H6,2022-12,6,3,2023-09,65985,461,Solar Photovoltaic,19/5,3.8,303,24278,N,operating_after_horizon,1,Operating,25104,24282,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65986,USSGG,Solar Photovoltaic,1,1,497,24281,N,operating_after_horizon,1,Operating,25105,24282,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65987,DP1,Batteries,325,325,498,24281,N,operating_after_horizon,1,Operating,25106,24282,Batteries
+2022-12_H6,2022-12,6,3,2023-09,65988,DP2,Batteries,75,75,499,24281,N,operating_after_horizon,1,Operating,25107,24282,Batteries
+2022-12_H6,2022-12,6,3,2023-09,65989,MNC01,Solar Photovoltaic,1,1,374,24279,N,operating_after_horizon,1,Operating,25108,24282,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65990,USSGB,Solar Photovoltaic,2,2,375,24279,N,Planned,1,Planned,61,24285,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65991,USSDF,Solar Photovoltaic,1,1,423,24280,N,operating_after_horizon,1,Operating,25109,24282,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65992,USWOF,Solar Photovoltaic,1,1,424,24280,N,operating_after_horizon,1,Operating,25110,24282,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65993,USWON,Solar Photovoltaic,1,1,425,24280,N,operating_after_horizon,1,Operating,25111,24282,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65994,20066,Solar Photovoltaic,3,3,134,24276,P,operating_in_horizon,1,Operating,25112,24278,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,65995,20052,Solar Photovoltaic,3,3,232,24277,N,operating_after_horizon,1,Operating,25113,24283,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,66001,CHVB,Onshore Wind Turbine,1191/5,238.2,500,24281,P,operating_in_horizon,1,Operating,25115,24280,Onshore Wind Turbine
+2022-12_H6,2022-12,6,3,2023-09,66004,TTLOW,Solar Photovoltaic,1,1,135,24276,P,operating_in_horizon,1,Operating,25117,24276,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,66006,BA,Batteries,366/5,73.2,426,24280,N,Planned,1,Planned,170,24286,Batteries
+2022-12_H6,2022-12,6,3,2023-09,66010,460,Solar Photovoltaic,21/5,4.2,304,24278,N,operating_after_horizon,1,Operating,25122,24282,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,66023,18009,Solar Photovoltaic,7/5,1.4,305,24278,N,Planned,1,Planned,324,24287,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,66023,19043,Batteries,1,1,233,24277,N,Planned,1,Planned,325,24287,Batteries
+2022-12_H6,2022-12,6,3,2023-09,66029,CLCSG,Solar Photovoltaic,1,1,501,24281,N,operating_after_horizon,1,Operating,25131,24282,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,66030,JOHN2,Solar Photovoltaic,1,1,306,24278,P,operating_in_horizon,1,Operating,25132,24278,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,66035,457,Solar Photovoltaic,13/5,2.6,136,24276,P,operating_in_horizon,1,Operating,25137,24277,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,66039,457,Solar Photovoltaic,5/2,2.5,137,24276,P,operating_in_horizon,1,Operating,25140,24277,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,66040,23204,Solar Photovoltaic,7/2,3.5,234,24277,N,operating_after_horizon,1,Operating,25141,24282,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,66041,63231,Solar Photovoltaic,5,5,376,24279,N,Planned,1,Planned,1008,24299,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,66042,63232,Solar Photovoltaic,7/2,3.5,377,24279,N,Planned,1,Planned,1009,24299,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,66043,63233,Solar Photovoltaic,49/10,4.9000000000000004,502,24281,N,Planned,1,Planned,62,24285,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,66044,70824,Solar Photovoltaic,17/5,3.4,427,24280,N,Planned,1,Planned,327,24287,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,66045,70825,Solar Photovoltaic,7/2,3.5,428,24280,N,Planned,1,Planned,174,24286,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,66055,CATHC,Solar Photovoltaic,5,5,307,24278,P,operating_in_horizon,1,Operating,25149,24280,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,66059,W11,Natural Gas Internal Combustion Engine,94/5,18.8,429,24280,N,operating_after_horizon,1,Operating,25150,24282,Natural Gas Internal Combustion Engine
+2022-12_H6,2022-12,6,3,2023-09,66059,W12,Natural Gas Internal Combustion Engine,94/5,18.8,430,24280,N,operating_after_horizon,1,Operating,25151,24282,Natural Gas Internal Combustion Engine
+2022-12_H6,2022-12,6,3,2023-09,66059,W13,Natural Gas Internal Combustion Engine,94/5,18.8,431,24280,N,operating_after_horizon,1,Operating,25152,24282,Natural Gas Internal Combustion Engine
+2022-12_H6,2022-12,6,3,2023-09,66059,W14,Natural Gas Internal Combustion Engine,94/5,18.8,432,24280,N,operating_after_horizon,1,Operating,25153,24282,Natural Gas Internal Combustion Engine
+2022-12_H6,2022-12,6,3,2023-09,66059,W15,Natural Gas Internal Combustion Engine,94/5,18.8,433,24280,N,operating_after_horizon,1,Operating,25154,24282,Natural Gas Internal Combustion Engine
+2022-12_H6,2022-12,6,3,2023-09,66059,W16,Natural Gas Internal Combustion Engine,94/5,18.8,434,24280,N,operating_after_horizon,1,Operating,25155,24282,Natural Gas Internal Combustion Engine
+2022-12_H6,2022-12,6,3,2023-09,66059,W17,Natural Gas Internal Combustion Engine,94/5,18.8,435,24280,N,operating_after_horizon,1,Operating,25156,24282,Natural Gas Internal Combustion Engine
+2022-12_H6,2022-12,6,3,2023-09,66067,KES1,Batteries,185,185,436,24280,N,Planned,1,Planned,328,24287,Batteries
+2022-12_H6,2022-12,6,3,2023-09,66069,462,Solar Photovoltaic,31/10,3.1,308,24278,N,operating_after_horizon,1,Operating,25164,24282,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,66076,20410,Batteries,1,1,378,24279,U,other_or_invalid_operating_date,1,Operating,25169,24267,Batteries
+2022-12_H6,2022-12,6,3,2023-09,66084,14508,Solar Photovoltaic,1,1,309,24278,N,operating_after_horizon,1,Operating,25176,24282,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,66089,CANAL,Solar Photovoltaic,11/2,5.5,138,24276,P,operating_in_horizon,1,Operating,25181,24281,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,66094,561,Solar Photovoltaic,3/2,1.5,139,24276,P,operating_in_horizon,1,Operating,25182,24279,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,66097,371,Solar Photovoltaic,7/5,1.4,140,24276,P,operating_in_horizon,1,Operating,25184,24276,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,66098,573,Solar Photovoltaic,1,1,310,24278,N,Planned,1,Planned,63,24285,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,66099,459,Solar Photovoltaic,1,1,141,24276,N,operating_after_horizon,1,Operating,25185,24282,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,66112,U1,Solar Photovoltaic,180,180,503,24281,N,Planned,1,Planned,67,24285,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,66115,AML1,Solar Photovoltaic,5,5,142,24276,N,Planned,1,Planned,331,24287,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,66116,AML2,Solar Photovoltaic,5,5,143,24276,N,Planned,1,Planned,332,24287,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,66117,MLBS,Solar Photovoltaic,5,5,144,24276,N,Planned,1,Planned,333,24287,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,66118,MORAN,Solar Photovoltaic,16/5,3.2,145,24276,N,Planned,1,Planned,334,24287,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,66119,POW,Solar Photovoltaic,5,5,146,24276,N,Planned,1,Planned,335,24287,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,66120,REAMS,Solar Photovoltaic,5,5,147,24276,N,Planned,1,Planned,336,24287,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,66121,REDHS,Solar Photovoltaic,5,5,148,24276,N,Planned,1,Planned,337,24287,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,66122,RKML,Solar Photovoltaic,16/5,3.2,149,24276,N,Planned,1,Planned,338,24287,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,66126,292,Solar Photovoltaic,20,20,379,24279,N,Planned,1,Planned,340,24287,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,66135,PELLR,Solar Photovoltaic,4,4,150,24276,P,operating_in_horizon,1,Operating,25188,24280,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,66136,DGLE,Solar Photovoltaic,5,5,151,24276,P,operating_in_horizon,1,Operating,25189,24280,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,66141,711,Solar Photovoltaic,2,2,311,24278,P,operating_in_horizon,1,Operating,25191,24278,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,66144,523,Solar Photovoltaic,5,5,504,24281,N,Planned,1,Planned,176,24286,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,66147,801,Solar Photovoltaic,2,2,380,24279,N,operating_after_horizon,1,Operating,25196,24282,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,66160,569,Solar Photovoltaic,2,2,235,24277,P,operating_in_horizon,1,Operating,25202,24279,Solar Photovoltaic
+2022-12_H6,2022-12,6,3,2023-09,66162,570,Solar Photovoltaic,2,2,236,24277,P,operating_in_horizon,1,Operating,25203,24279,Solar Photovoltaic

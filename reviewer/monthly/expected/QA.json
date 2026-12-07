@@ -1,0 +1,51 @@
+{
+  "status": "PASS",
+  "scope": "Derived-input arithmetic and formal endpoint-model replay; not raw source ingestion, independent identity validation, or operational failure rates.",
+  "cohorts": 26,
+  "baseline_instances": 14954,
+  "label_instances_four_lags": 59816,
+  "stable_groups": 78,
+  "changed_records": 196,
+  "enumerated_metric_states": 13154,
+  "off_model_instances": 12,
+  "coded_distinct_off_model_keys": 6,
+  "cohorts_label_incompatible": 10,
+  "cohorts_joint_unreachable": 10,
+  "metric_pairs_unreachable": 15,
+  "outside_coordinate_envelope": 11,
+  "checks": {
+    "cohort_fields": 312,
+    "hulls": 208,
+    "original_public_cards": 156,
+    "extrema": 208,
+    "metric_reachability": 104,
+    "geometry": 312,
+    "threshold_50": 312,
+    "coverage": 416,
+    "triplet_categories": 18
+  },
+  "summary": {
+    "pair": {
+      "paths": 52,
+      "loss_paths": 16,
+      "mean_loss_pp": 0.06083409632148503,
+      "missed_paths": 7,
+      "missed_share_pct": 34.09366498445281,
+      "opposite_paths": 0,
+      "common50": 49,
+      "loss50": 0,
+      "opposite50": 0
+    },
+    "all3": {
+      "paths": 52,
+      "loss_paths": 11,
+      "mean_loss_pp": 0.03399048561378396,
+      "missed_paths": 5,
+      "missed_share_pct": 50.43189924220972,
+      "opposite_paths": 0,
+      "common50": 48,
+      "loss50": 0,
+      "opposite50": 0
+    }
+  }
+}

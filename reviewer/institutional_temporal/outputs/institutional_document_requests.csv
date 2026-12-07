@@ -1,0 +1,58 @@
+unit,project,comparison_action,request_id,requested_document,evidence_status,purpose
+J01,COSI,BELOW_COMPARISON,J01-D01,"Governing statutory Baseline Report and subsequent approved revisions, with effective dates",NOT_INCLUDED_IN_CASE_PACKET,Establish legal/operational interpretability
+J01,COSI,BELOW_COMPARISON,J01-D02,Milestone-definition crosswalk and dated current committed schedule estimate,NOT_INCLUDED_IN_CASE_PACKET,Establish legal/operational interpretability
+J02,Dragonfly,BELOW_COMPARISON,J02-D01,"Governing statutory Baseline Report and subsequent approved revisions, with effective dates",NOT_INCLUDED_IN_CASE_PACKET,Establish legal/operational interpretability
+J02,Dragonfly,BELOW_COMPARISON,J02-D02,Milestone-definition crosswalk and dated current committed schedule estimate,NOT_INCLUDED_IN_CASE_PACKET,Establish legal/operational interpretability
+J03,EPFD,HOLD_DOCUMENTS,J03-D01,"Governing statutory Baseline Report and subsequent approved revisions, with effective dates",NOT_INCLUDED_IN_CASE_PACKET,Establish legal/operational interpretability
+J03,EPFD,HOLD_DOCUMENTS,J03-D02,Milestone-definition crosswalk and dated current committed schedule estimate,NOT_INCLUDED_IN_CASE_PACKET,Establish legal/operational interpretability
+J03,EPFD,HOLD_DOCUMENTS,J03-D03,Cancellation decision and effective date,NOT_INCLUDED_IN_CASE_PACKET,Resolve comparison qualification
+J03,EPFD,HOLD_DOCUMENTS,J03-D04,Closeout or replacement scope and milestone disposition,NOT_INCLUDED_IN_CASE_PACKET,Resolve comparison qualification
+J04,ESO-GRACE-C,BELOW_COMPARISON,J04-D01,"Governing statutory Baseline Report and subsequent approved revisions, with effective dates",NOT_INCLUDED_IN_CASE_PACKET,Establish legal/operational interpretability
+J04,ESO-GRACE-C,BELOW_COMPARISON,J04-D02,Milestone-definition crosswalk and dated current committed schedule estimate,NOT_INCLUDED_IN_CASE_PACKET,Establish legal/operational interpretability
+J05,Gateway Initial Capability,HOLD_DOCUMENTS,J05-D01,"Governing statutory Baseline Report and subsequent approved revisions, with effective dates",NOT_INCLUDED_IN_CASE_PACKET,Establish legal/operational interpretability
+J05,Gateway Initial Capability,HOLD_DOCUMENTS,J05-D02,Milestone-definition crosswalk and dated current committed schedule estimate,NOT_INCLUDED_IN_CASE_PACKET,Establish legal/operational interpretability
+J05,Gateway Initial Capability,HOLD_DOCUMENTS,J05-D03,Pause decision and scope disposition,NOT_INCLUDED_IN_CASE_PACKET,Resolve comparison qualification
+J05,Gateway Initial Capability,HOLD_DOCUMENTS,J05-D04,Completed review and approved post-pause schedule,NOT_INCLUDED_IN_CASE_PACKET,Resolve comparison qualification
+J06,HLS Initial Capability,HOLD_DOCUMENTS,J06-D01,"Governing statutory Baseline Report and subsequent approved revisions, with effective dates",NOT_INCLUDED_IN_CASE_PACKET,Establish legal/operational interpretability
+J06,HLS Initial Capability,HOLD_DOCUMENTS,J06-D02,Milestone-definition crosswalk and dated current committed schedule estimate,NOT_INCLUDED_IN_CASE_PACKET,Establish legal/operational interpretability
+J06,HLS Initial Capability,HOLD_DOCUMENTS,J06-D03,Completed cost and schedule review,NOT_INCLUDED_IN_CASE_PACKET,Resolve comparison qualification
+J06,HLS Initial Capability,HOLD_DOCUMENTS,J06-D04,Approved current scope and committed milestone schedule,NOT_INCLUDED_IN_CASE_PACKET,Resolve comparison qualification
+J07,IMAP,BELOW_COMPARISON,J07-D01,"Governing statutory Baseline Report and subsequent approved revisions, with effective dates",NOT_INCLUDED_IN_CASE_PACKET,Establish legal/operational interpretability
+J07,IMAP,BELOW_COMPARISON,J07-D02,Milestone-definition crosswalk and dated current committed schedule estimate,NOT_INCLUDED_IN_CASE_PACKET,Establish legal/operational interpretability
+J08,LBFD,REVIEW_COMPARISON,J08-D01,"Governing statutory Baseline Report and subsequent approved revisions, with effective dates",NOT_INCLUDED_IN_CASE_PACKET,Establish legal/operational interpretability
+J08,LBFD,REVIEW_COMPARISON,J08-D02,Milestone-definition crosswalk and dated current committed schedule estimate,NOT_INCLUDED_IN_CASE_PACKET,Establish legal/operational interpretability
+J08,LBFD,REVIEW_COMPARISON,J08-D03,"Existing reasonable-cause assessment and prior notification/report records, to distinguish an already reported comparison from a new trigger",NOT_INCLUDED_IN_CASE_PACKET,Establish legal/operational interpretability
+J08,LBFD,REVIEW_COMPARISON,J08-D04,Approval document connecting the Table 9 replacement milestone to the governing Baseline Report,NOT_INCLUDED_IN_CASE_PACKET,Establish legal/operational interpretability
+J09,ML2,HOLD_DOCUMENTS,J09-D01,"Governing statutory Baseline Report and subsequent approved revisions, with effective dates",NOT_INCLUDED_IN_CASE_PACKET,Establish legal/operational interpretability
+J09,ML2,HOLD_DOCUMENTS,J09-D02,Milestone-definition crosswalk and dated current committed schedule estimate,NOT_INCLUDED_IN_CASE_PACKET,Establish legal/operational interpretability
+J09,ML2,HOLD_DOCUMENTS,J09-D03,Stop-work decision and scope disposition,NOT_INCLUDED_IN_CASE_PACKET,Resolve comparison qualification
+J09,ML2,HOLD_DOCUMENTS,J09-D04,Completed review and approved schedule for any continuing scope,NOT_INCLUDED_IN_CASE_PACKET,Resolve comparison qualification
+J10,MUSE,BELOW_COMPARISON,J10-D01,"Governing statutory Baseline Report and subsequent approved revisions, with effective dates",NOT_INCLUDED_IN_CASE_PACKET,Establish legal/operational interpretability
+J10,MUSE,BELOW_COMPARISON,J10-D02,Milestone-definition crosswalk and dated current committed schedule estimate,NOT_INCLUDED_IN_CASE_PACKET,Establish legal/operational interpretability
+J11,NEO Surveyor,BELOW_COMPARISON,J11-D01,"Governing statutory Baseline Report and subsequent approved revisions, with effective dates",NOT_INCLUDED_IN_CASE_PACKET,Establish legal/operational interpretability
+J11,NEO Surveyor,BELOW_COMPARISON,J11-D02,Milestone-definition crosswalk and dated current committed schedule estimate,NOT_INCLUDED_IN_CASE_PACKET,Establish legal/operational interpretability
+J12,NISAR,REVIEW_COMPARISON,J12-D01,"Governing statutory Baseline Report and subsequent approved revisions, with effective dates",NOT_INCLUDED_IN_CASE_PACKET,Establish legal/operational interpretability
+J12,NISAR,REVIEW_COMPARISON,J12-D02,Milestone-definition crosswalk and dated current committed schedule estimate,NOT_INCLUDED_IN_CASE_PACKET,Establish legal/operational interpretability
+J12,NISAR,REVIEW_COMPARISON,J12-D03,"Existing reasonable-cause assessment and prior notification/report records, to distinguish an already reported comparison from a new trigger",NOT_INCLUDED_IN_CASE_PACKET,Establish legal/operational interpretability
+J12,NISAR,REVIEW_COMPARISON,J12-D04,Approval document connecting the Table 9 replacement milestone to the governing Baseline Report,NOT_INCLUDED_IN_CASE_PACKET,Establish legal/operational interpretability
+J13,Orion,REVIEW_COMPARISON,J13-D01,"Governing statutory Baseline Report and subsequent approved revisions, with effective dates",NOT_INCLUDED_IN_CASE_PACKET,Establish legal/operational interpretability
+J13,Orion,REVIEW_COMPARISON,J13-D02,Milestone-definition crosswalk and dated current committed schedule estimate,NOT_INCLUDED_IN_CASE_PACKET,Establish legal/operational interpretability
+J13,Orion,REVIEW_COMPARISON,J13-D03,"Existing reasonable-cause assessment and prior notification/report records, to distinguish an already reported comparison from a new trigger",NOT_INCLUDED_IN_CASE_PACKET,Establish legal/operational interpretability
+J13,Orion,REVIEW_COMPARISON,J13-D04,Approval document connecting the Table 9 replacement milestone to the governing Baseline Report,NOT_INCLUDED_IN_CASE_PACKET,Establish legal/operational interpretability
+J14,ROSA,BELOW_COMPARISON,J14-D01,"Governing statutory Baseline Report and subsequent approved revisions, with effective dates",NOT_INCLUDED_IN_CASE_PACKET,Establish legal/operational interpretability
+J14,ROSA,BELOW_COMPARISON,J14-D02,Milestone-definition crosswalk and dated current committed schedule estimate,NOT_INCLUDED_IN_CASE_PACKET,Establish legal/operational interpretability
+J15,Roman,REVIEW_COMPARISON,J15-D01,"Governing statutory Baseline Report and subsequent approved revisions, with effective dates",NOT_INCLUDED_IN_CASE_PACKET,Establish legal/operational interpretability
+J15,Roman,REVIEW_COMPARISON,J15-D02,Milestone-definition crosswalk and dated current committed schedule estimate,NOT_INCLUDED_IN_CASE_PACKET,Establish legal/operational interpretability
+J15,Roman,REVIEW_COMPARISON,J15-D03,"Existing reasonable-cause assessment and prior notification/report records, to distinguish an already reported comparison from a new trigger",NOT_INCLUDED_IN_CASE_PACKET,Establish legal/operational interpretability
+J15,Roman,REVIEW_COMPARISON,J15-D04,Confirmation that launch readiness and target launch remain distinct milestones; use the committed date for this card,NOT_INCLUDED_IN_CASE_PACKET,Establish legal/operational interpretability
+J16,SEP,HOLD_DOCUMENTS,J16-D01,"Governing statutory Baseline Report and subsequent approved revisions, with effective dates",NOT_INCLUDED_IN_CASE_PACKET,Establish legal/operational interpretability
+J16,SEP,HOLD_DOCUMENTS,J16-D02,Milestone-definition crosswalk and dated current committed schedule estimate,NOT_INCLUDED_IN_CASE_PACKET,Establish legal/operational interpretability
+J16,SEP,HOLD_DOCUMENTS,J16-D03,Completed schedule review,NOT_INCLUDED_IN_CASE_PACKET,Resolve comparison qualification
+J16,SEP,HOLD_DOCUMENTS,J16-D04,Approved current milestone date and effective baseline decision,NOT_INCLUDED_IN_CASE_PACKET,Resolve comparison qualification
+J16,SEP,HOLD_DOCUMENTS,J16-D05,Approval document connecting the Table 9 replacement milestone to the governing Baseline Report,NOT_INCLUDED_IN_CASE_PACKET,Establish legal/operational interpretability
+J17,SLS Block 1B,HOLD_DOCUMENTS,J17-D01,"Governing statutory Baseline Report and subsequent approved revisions, with effective dates",NOT_INCLUDED_IN_CASE_PACKET,Establish legal/operational interpretability
+J17,SLS Block 1B,HOLD_DOCUMENTS,J17-D02,Milestone-definition crosswalk and dated current committed schedule estimate,NOT_INCLUDED_IN_CASE_PACKET,Establish legal/operational interpretability
+J17,SLS Block 1B,HOLD_DOCUMENTS,J17-D03,Stop-work decision and scope disposition,NOT_INCLUDED_IN_CASE_PACKET,Resolve comparison qualification
+J17,SLS Block 1B,HOLD_DOCUMENTS,J17-D04,Completed review and approved schedule for any continuing scope,NOT_INCLUDED_IN_CASE_PACKET,Resolve comparison qualification
+J18,USDV,BELOW_COMPARISON,J18-D01,"Governing statutory Baseline Report and subsequent approved revisions, with effective dates",NOT_INCLUDED_IN_CASE_PACKET,Establish legal/operational interpretability
+J18,USDV,BELOW_COMPARISON,J18-D02,Milestone-definition crosswalk and dated current committed schedule estimate,NOT_INCLUDED_IN_CASE_PACKET,Establish legal/operational interpretability

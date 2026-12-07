@@ -1,0 +1,17 @@
+{
+  "cards": 266,
+  "rounded_endpoint_challenges": 532,
+  "display_interpretation_disagreements": 279,
+  "affected_cards": 193,
+  "lower_rounding_false_positive_certification": 136,
+  "upper_rounding_lost_negative_certification": 143,
+  "actual_browser_R35_boundary_checks": 1064,
+  "approximate_endpoints_flagged": 513,
+  "invalid_input_hold_cases": 7,
+  "exact_fraction_export": "PASS",
+  "mobile_overflow": "PASS",
+  "engine_errors": [],
+  "metadata_fields_corrected": 263,
+  "arithmetic_card_fields_changed": 0,
+  "scope": "Designed boundary stress, not frequency of human errors or evidence of human usability."
+}

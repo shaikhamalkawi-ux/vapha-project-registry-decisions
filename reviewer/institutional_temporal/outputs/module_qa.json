@@ -1,0 +1,43 @@
+{
+  "status": "PASS",
+  "raw_to_source_fields_to_output_replay": "All outputs byte-identical on default replay after raw workbook extraction.",
+  "output_hashes": {
+    "temporal_qa.json": "350391738e990b33384c3844416744714600d4bc6ad938e75291c2e5e791c0f7",
+    "temporal_bounds.csv": "c7db837c1eacebd6c4d04f605493417a8dfccc3da76d68d84e8c34f307e1739d",
+    "temporal_ledger.csv": "45f2636e7b2be2698be7946e7708b3bdc71e132f7a3d174f5ef420ebeaf88bf4",
+    "institutional_qa.json": "d97c3c0a55e799579597ff4230cf6358762e1a3620681d4fd7c1178496241663",
+    "temporal_joint_contrasts.csv": "a254ad356f79e85534c0ec9cda365225a4db008a75c4082e48056fc0120e73cb",
+    "institutional_review_cards.json": "10d8203aedf0da91ef7e2c0c801f2535d96fe3c20036e88dcfa7031d8c39bf6d",
+    "institutional_review_cards.csv": "6551f895f907ea92d38317b338459dfada8d4ae4df5a84002a670d722a1a804d",
+    "institutional_document_requests.csv": "1ea791d4bfe75528a3bdc5ac3e2b41a50a0a09eb136c7da48ba7293917a3e8d5",
+    "institutional_summary.csv": "8187fd3089786058d59641cc56c1bbafdba07a7f89258772e79b633ef1952716",
+    "temporal_summary.json": "71981a1301b4799fa6ebb209ae937909b8a2309c8590a737a8b70cdc9176ce84",
+    "temporal_source_manifest.json": "b4952efa55536497609084bad7cffa06920cb17d8c03a8cdaebda37dfae87b82",
+    "temporal_transitions.csv": "917e39f834b0c3f4c2a018b3c0c167a4f5be67a43a11ff7b70b094724d57a9ea"
+  },
+  "python_syntax": "PASS for all three scripts",
+  "private_link_scan": "No private Drive URLs, private ZIP names or workspace paths in public module.",
+  "institutional_parent_labels_compared": 54,
+  "EIA_readout_classifications": 1413,
+  "temporal_protocol_sha256": "8cf1c22c82c0c1e386b71316e6698c5dc69a28689c9a69a86970085a93111f1b",
+  "institutional_protocol_sha256": "12b238ab343c85ac5d68da9c25fc28f1435c9935323b117d655cd9a4f83b27fb",
+  "source_field_rows": {
+    "2022-12": 33805,
+    "2023-06": 34674,
+    "2023-07": 34797,
+    "2023-09": 34932
+  },
+  "source_field_bytes": 26560859,
+  "all_code_standard_library": true,
+  "validation_limit": "AI-assisted source inspection and computational reproducibility; no independent human or field validation.",
+  "lossless_gzip_migration": "PASS: all scientific outputs byte-identical to uncompressed-input replay",
+  "source_fields_storage": {
+    "path": "inputs/temporal_source_fields.json.gz",
+    "gzip_mtime": 0,
+    "compressed_bytes": 1830510,
+    "compressed_sha256": "3abbbfd0201a20b7d750cab7cf21cc134ea90046253ddb686efe3cf0069863eb",
+    "uncompressed_bytes": 26560859,
+    "uncompressed_sha256": "37af3442caa565a852400cb01db643d74634115ff3b80fc8b053b7e76f40f3f8",
+    "lossless_check": "PASS"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "source_fields_sha256": "bf3e0c430a4bcf429cda30bcf55cbd993025b4d9b4012c511b3f863198dce51d",
+  "protocol_sha256": "12b238ab343c85ac5d68da9c25fc28f1435c9935323b117d655cd9a4f83b27fb",
+  "projects": 18,
+  "parent_label_comparisons": 54,
+  "parent_label_parity": "PASS",
+  "source_weight_parity": "Checked against admitted parent weights for all 18 projects during transcription",
+  "visual_review": "AI inspected physical pages 103,104,105,109,110 at 150 dpi; not independent human audit.",
+  "totals": {
+    "count": "18",
+    "original_lcc": "216619/5",
+    "original_development": "287291/10"
+  }
+}

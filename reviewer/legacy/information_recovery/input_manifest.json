@@ -1,0 +1,27 @@
+{
+  "archive": "R19 InformationRecovery",
+  "archive_sha256": "492c0e0bbd939d026ffe06e5ef8974c062fddc160a71a8c7e05cc9bd5cbf8c80",
+  "stage": "normalized EIA and UK fields; aggregated GEM coverage only",
+  "files": [
+    {
+      "path": "inputs/eia_aggregate.csv",
+      "sha256": "c5196430ad38ee7b926b799c12c2b1fae1baa5ebf2b6d6566beef1d58df814bd",
+      "bytes": 72731
+    },
+    {
+      "path": "inputs/eia_readout.csv.gz",
+      "sha256": "90838e34082c1a951ed6843d4d845a89fc8c2d2daf225c7c92d2b7a9b1813a20",
+      "bytes": 440891
+    },
+    {
+      "path": "inputs/gem_coverage.csv",
+      "sha256": "18dcf99266921828643af56dcf7712b18ce6c9d92e5d908a9e6e42fbcf8969f2",
+      "bytes": 5987
+    },
+    {
+      "path": "inputs/uk_revision.csv",
+      "sha256": "15c3dadf41eef4f4ef59b8aa423e3272bc06848a4450a4ca4a6ae0f3b3d1d14d",
+      "bytes": 63101
+    }
+  ]
+}

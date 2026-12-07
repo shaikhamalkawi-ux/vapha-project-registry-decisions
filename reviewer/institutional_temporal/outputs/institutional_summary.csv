@@ -1,0 +1,13 @@
+scenario,metric,total,review,below_comparison,hold,review_share_pct,hold_share_pct,lower_bound_exact,upper_bound_exact,lower_bound_pct,upper_bound_pct
+original_literal,count,18,5,13,0,27.78,0.00,5/18,5/18,27.78,27.78
+original_literal,original_lcc,216619/5,85012/5,131607/5,0,39.24,0.00,85012/216619,85012/216619,39.24,39.24
+original_literal,original_development,287291/10,109511/10,17778,0,38.12,0.00,109511/287291,109511/287291,38.12,38.12
+approved_literal,count,18,4,14,0,22.22,0.00,2/9,2/9,22.22,22.22
+approved_literal,original_lcc,216619/5,83334/5,26657,0,38.47,0.00,4386/11401,4386/11401,38.47,38.47
+approved_literal,original_development,287291/10,53976/5,179339/10,0,37.58,0.00,107952/287291,107952/287291,37.58,37.58
+original_qualified,count,18,4,8,6,22.22,33.33,2/9,5/9,22.22,55.56
+original_qualified,original_lcc,216619/5,83334/5,86817/10,179753/10,38.47,41.49,4386/11401,346421/433238,38.47,79.96
+original_qualified,original_development,287291/10,53976/5,12183/2,59212/5,37.58,41.22,107952/287291,226376/287291,37.58,78.80
+approved_qualified,count,18,4,8,6,22.22,33.33,2/9,5/9,22.22,55.56
+approved_qualified,original_lcc,216619/5,83334/5,86817/10,179753/10,38.47,41.49,4386/11401,346421/433238,38.47,79.96
+approved_qualified,original_development,287291/10,53976/5,12183/2,59212/5,37.58,41.22,107952/287291,226376/287291,37.58,78.80

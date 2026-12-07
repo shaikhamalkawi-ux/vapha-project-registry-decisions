@@ -1,6 +1,23 @@
 # VAPHA — Project-registry decision sufficiency
 
-Research companion for **When Are Historical Project-Registry Percentages Sufficient for Threshold Decisions? Evidence from Reporting Vintages and Weighting Choices**.
+Research companion for **Auditing Threshold Decisions in Incomplete Project Registries: Evidence from Electricity Reporting Vintages**, R51-SR1, 7 December 2026.
+
+## Reviewer evidence package
+
+The [reviewer package](reviewer/README.md) supplies executable calculations and frozen evidence fields for the manuscript and supplement. It expands the earlier 156-card public electricity replay to all 266 archived aggregate cards and 54 archived temporal paths. The primary electricity analysis remains 26 cohorts and 52 metric paths; the two clinical paths belong to a separate secondary analysis.
+
+```sh
+python -m pip install -r reviewer/requirements.txt
+python reviewer/reproduce.py
+```
+
+The default command runs the self-contained calculation modules without network access. Predictive comparisons use the pinned numerical dependencies. A `--core-only` option runs the standard-library modules. [The source-to-claim register](reviewer/SOURCE_TO_CLAIM.md) identifies inputs, outputs, commands and the evidential level of each result. [Source rights and scope](SOURCE_RIGHTS_AND_SCOPE.md) records attribution and access boundaries.
+
+Included evidence covers aggregate bounds and joint aerospace completions; electricity, UK and clinical ledgers; clinical milestone, revision and mirror calculations; intermediate-readout and composition sensitivity; an earlier 471-generator cohort; an 18-project documentary review queue; predictive comparators; information-recovery rechecks; and the five restored sensitivity families. Selected source fields and derived labels are explicitly distinguished from original-file extraction. The formal mathematical check reproduces 296,506 small synthetic assertions.
+
+Two optional source-file replays need the exact provider workbooks: GEM and the archived 22-workbook EIA ingestion. GEM code, aggregates, hashes and source notices are included; its complete mixed-rights source workbooks and record-level projections are not redistributed. Clinical raw responses containing contact fields are replaced by a documented field whitelist. Archived browser checks are supplied with their code and reference logs; they are not rerun by the default command.
+
+The new analyses remain retrospective. The documentary aerospace case is an inspectable review procedure, not evidence of adoption by NASA or GAO or improved real decisions. Threshold lengths are descriptive ranges, not probabilities or estimated policy losses.
 
 ## Try the decision explorer
 
@@ -19,20 +36,11 @@ The application opens with a real electricity example (December 2025 baseline, s
 
 Automated verification of v0.2: 7,720 exact arithmetic cases, 243 hypothetical assignments, 31,955 total assertions. See `APP_QA.json` and optional `test_application.py` (Python with Playwright/Chromium for verification only; not required to run the HTML). No human usability or live-site validation is claimed.
 
-## Reproduce the released calculations
 
-Download this repository and run from its root:
+## Earlier aggregate interface
 
-```sh
-python replay.py
-```
-
-Python 3 standard library only. The script checks the input/reference SHA-256 manifest, recomputes seven CSV files in `results/`, compares every row with the frozen references in `expected/`, and writes `results/QA.json`. See [scope and source attribution](SOURCE_RIGHTS_AND_SCOPE.md) and [input dictionary](DATA_DICTIONARY.md).
-
-Released scope: 156 electricity aggregate reference cards, 52 fixed-cohort temporal paths (416 comparisons including sensitivity comparators), and 579 formal aerospace completions across 12 scenario/threshold cells. The public package is **not** a complete reproduction of the manuscript's 266-card private atlas, 54 primary paths, original ingestion or field validation. The UK, clinical, AACT, GEM and historical aerospace materials are excluded. No source PDFs, private archives or person-level records are provided.
-
-The application is a research demonstration, not a predictive model, recommended policy threshold, decision-effectiveness claim or independent observation of outcomes. Exact rational arithmetic is used for decisions. Percentages displayed are rounded.
+The original root-level `python replay.py` command and `docs/index.html` continue to cover 156 electricity cards, 52 temporal paths and 579 formal aerospace completions. The expanded manuscript replay is in `reviewer/`; the HTML interface is not the complete reviewer dataset.
 
 ## Citation and access
 
-Manuscript in author review; no journal publication or archive DOI is asserted. Cite the exact repository commit used. Code and derived materials are publicly viewable; no software or dataset license is assigned pending the authors' final license decision. Source-specific reuse terms continue to apply.
+Cite the exact Git commit and R51-SR1 version. No journal publication or archival DOI is asserted. Public access permits inspection; no software or blanket dataset license is assigned pending the authors' license decision. Source-specific reuse terms continue to apply. See [citation metadata](CITATION.md) and [release checksums](reviewer/FILE_MANIFEST.json).

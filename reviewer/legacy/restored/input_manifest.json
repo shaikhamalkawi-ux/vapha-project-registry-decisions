@@ -1,0 +1,45 @@
+{
+  "source_level": {
+    "R8": "project identifiers, exact reported end-date ordinals and identity eligibility from frozen normalized records",
+    "R12": "paired coverage counts per historical group/threshold/window; aggregate input level",
+    "R15": "frozen scalar window predictions and attainable endpoints; predictive module separately refits original models",
+    "R18": "project-level cost and schedule fields; events reconstructed here",
+    "R31": "74 version-zero planned-enrollment fields and 370 posting-clock labels"
+  },
+  "clinical_source_hashes": {
+    "reviewer/clinical/inputs/selected_version_fields.json.gz": "79b792848d9467219798f124d166509022e936144cff8b8edeed2ea2ec44ef7e",
+    "reviewer/ledger/inputs/clinical_ledger.csv.gz": "97ccc37c11ace73dca6ff9b9102a1abbb75dba97612ed2bdbd0b7e8e4b61c367"
+  },
+  "files": [
+    {
+      "path": "inputs/clinical_planned_enrollment.csv",
+      "sha256": "68a9c43f89a43802f3e4ca4c32ed923fcf6769f5948907476d10744757f53c82",
+      "bytes": 2660
+    },
+    {
+      "path": "inputs/clinical_posting_labels.csv",
+      "sha256": "bd0ac66811b15943e092e69e937b10f970c30dbc4e5991c0013e143d18362abd",
+      "bytes": 11509
+    },
+    {
+      "path": "inputs/eia_coverage_counts.csv",
+      "sha256": "ee35d1f798806cc59867916c9f0a95db26e2166f92af6502ca27a85c7456ab96",
+      "bytes": 14511
+    },
+    {
+      "path": "inputs/eia_prediction_windows.csv",
+      "sha256": "8f4c8c95380d5f278d4af1802bf305804a78d3089b247f4e806354b6feebc34e",
+      "bytes": 13190
+    },
+    {
+      "path": "inputs/uk_cost_schedule_records.csv",
+      "sha256": "8472a8375b023ce6f48bf5ca254cdbdf868f0114579bfc33af5152f5e0ab62fc",
+      "bytes": 109905
+    },
+    {
+      "path": "inputs/uk_path_records.csv",
+      "sha256": "bc341283f6510ac5d8eec4620e506cef38f39aa00f1e4c8d15cc933514ca0cf6",
+      "bytes": 86907
+    }
+  ]
+}

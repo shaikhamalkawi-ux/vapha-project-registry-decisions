@@ -1,0 +1,2402 @@
+[
+  {
+    "bytes": 15888,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-25",
+    "nct_id": "NCT03815981",
+    "sha256": "b5f1145e075e1ea9871b6c89b3a69ea0e38149957ca1e92db8b0276886486a2a",
+    "versions": 4
+  },
+  {
+    "bytes": 10770,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-25",
+    "nct_id": "NCT03817658",
+    "sha256": "41f7854d43be26657d83622f769da68e74fb402f5d90c2634e4cc1a37b558d6c",
+    "versions": 1
+  },
+  {
+    "bytes": 32872,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-07",
+    "nct_id": "NCT03794908",
+    "sha256": "86181a32e47d336645b5438a502f03a427dc7fc4415e24980cc120655deb0593",
+    "versions": 7
+  },
+  {
+    "bytes": 9339,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-15",
+    "nct_id": "NCT03804749",
+    "sha256": "80a0816a68b7b304bdfab0c762e97bf48ed3c5d21b916ce8c138f4ecdfc22336",
+    "versions": 1
+  },
+  {
+    "bytes": 6677,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-11",
+    "nct_id": "NCT03800615",
+    "sha256": "40bfb3ec90e301fdeaa86640173b8557f221c60ae3963b32bcbfa5aa93babd02",
+    "versions": 2
+  },
+  {
+    "bytes": 25345,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-04",
+    "nct_id": "NCT03793439",
+    "sha256": "2c32f8b19efb42dde6c07a1d0da9466639c8ddeae22c95bd9736c3f9fdf71ca7",
+    "versions": 3
+  },
+  {
+    "bytes": 68253,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-09",
+    "nct_id": "NCT03797404",
+    "sha256": "3d26b4d264fd1dfb8ae5a024a4cae78f5e323eaf51b7d9d14b7a9b3290432f6d",
+    "versions": 10
+  },
+  {
+    "bytes": 140138,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-23",
+    "nct_id": "NCT03813615",
+    "sha256": "83e5d12a4333e1f081bcd2791ec068c364f14eee2db9707cff6d717dd8cf5b4d",
+    "versions": 27
+  },
+  {
+    "bytes": 38336,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-04",
+    "nct_id": "NCT03793855",
+    "sha256": "9e760dadbc5b9462a970d853a80ea8a7dfbbdbbe295ff43c0322a544be7876f2",
+    "versions": 8
+  },
+  {
+    "bytes": 5468,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-25",
+    "nct_id": "NCT03816124",
+    "sha256": "947a144044c70e672ff34620fe55a573403d480d7c06d3b2c33a951f9416db56",
+    "versions": 1
+  },
+  {
+    "bytes": 16038,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-16",
+    "nct_id": "NCT03806907",
+    "sha256": "afe82cae6fab3b1e68bfd03371a1a45b8e01ac6dbd6bdc67564ec04457d79b9b",
+    "versions": 2
+  },
+  {
+    "bytes": 8389,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-17",
+    "nct_id": "NCT03807986",
+    "sha256": "fcba44479bbee5276a0bf1696e113de8b022f374d6d8f5ebb8da267d48447b23",
+    "versions": 1
+  },
+  {
+    "bytes": 8977,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-23",
+    "nct_id": "NCT03813173",
+    "sha256": "83b0975a70ac8ae84486aacb4a9864384f3cff64bf5d540c742a21d3292f9f39",
+    "versions": 2
+  },
+  {
+    "bytes": 15538,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-31",
+    "nct_id": "NCT03825393",
+    "sha256": "bde52481d7ac2985d8543fbd52dd656b146f7dcb42becd6d09bbda415be6af6f",
+    "versions": 3
+  },
+  {
+    "bytes": 31966,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-28",
+    "nct_id": "NCT03819088",
+    "sha256": "8faffd6bbda8ef01d1258710020e7f668d48d613ecbfaf248188c789de82906d",
+    "versions": 10
+  },
+  {
+    "bytes": 23883,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-30",
+    "nct_id": "NCT03822936",
+    "sha256": "72855cb884b8e504cde98b0171398861ae04df1ca9d157273041741cd67f5072",
+    "versions": 5
+  },
+  {
+    "bytes": 12130,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-22",
+    "nct_id": "NCT03811548",
+    "sha256": "9d0516df86002e8f5b888d654d37c2725104b5868a6ff98377d078e3607b854e",
+    "versions": 2
+  },
+  {
+    "bytes": 54335,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-22",
+    "nct_id": "NCT03811834",
+    "sha256": "0c7af3141fec65dfbc24d34eb175512f0719eabf43f53d88c045aff371890768",
+    "versions": 5
+  },
+  {
+    "bytes": 29134,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-16",
+    "nct_id": "NCT03806686",
+    "sha256": "872bcd094a0900b0ae4f15c57c82157d44d7647200d766382fb4e4d423146296",
+    "versions": 4
+  },
+  {
+    "bytes": 47361,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-18",
+    "nct_id": "NCT03810014",
+    "sha256": "a7a283351a0635819c82a834d1b3e622a0111bdb8f42f06277b2a4d529db58db",
+    "versions": 7
+  },
+  {
+    "bytes": 33715,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-07",
+    "nct_id": "NCT03794765",
+    "sha256": "1d782a64c7b3e241a4921155781ea270f8a9268106c6bff941fc617449a4b562",
+    "versions": 7
+  },
+  {
+    "bytes": 15930,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-25",
+    "nct_id": "NCT03816202",
+    "sha256": "93aaa370737c49ed07f6e14d06a2331390030d7cdf1588f7e27fe9c6304ff49a",
+    "versions": 5
+  },
+  {
+    "bytes": 136984,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-14",
+    "nct_id": "NCT03802565",
+    "sha256": "9677bb7237ab42fe99ce2d94eb076c156e1859f68272162684bf63c6e387d540",
+    "versions": 24
+  },
+  {
+    "bytes": 20090,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-24",
+    "nct_id": "NCT03814460",
+    "sha256": "11644946f243d11094f1348d6f68fbca43f1850d6cb17b0376752354be801764",
+    "versions": 4
+  },
+  {
+    "bytes": 22684,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-28",
+    "nct_id": "NCT03818672",
+    "sha256": "b3fe74d01608f73f738e4d107de87765306c754ece3127323a530f926d2fe823",
+    "versions": 7
+  },
+  {
+    "bytes": 77997,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-17",
+    "nct_id": "NCT03808142",
+    "sha256": "10ee678fb8e5d168db8e1ed1656fa297a947b6073aef14338541a0cabae0108b",
+    "versions": 19
+  },
+  {
+    "bytes": 76902,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-09",
+    "nct_id": "NCT03797586",
+    "sha256": "65a7c7107e08cb2e33e9e9c2791091f5ea2934149cd03ef98f5f43ed08599a61",
+    "versions": 7
+  },
+  {
+    "bytes": 17570,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-10",
+    "nct_id": "NCT03798860",
+    "sha256": "db00c092876e9683fdddfea9003dfbe1cf31d0bf440314bc81d650015c585f66",
+    "versions": 7
+  },
+  {
+    "bytes": 42985,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-08",
+    "nct_id": "NCT03796208",
+    "sha256": "856bc0a2beb6999b0cce2ff476d6be0eeadf728058a5c8d55b90454478953be2",
+    "versions": 7
+  },
+  {
+    "bytes": 69276,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-04",
+    "nct_id": "NCT03793361",
+    "sha256": "11b62f24f91f0b9094a87f289246a095ecafb95b5efbceac532d6af9d4b2a6da",
+    "versions": 9
+  },
+  {
+    "bytes": 51579,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-14",
+    "nct_id": "NCT03801863",
+    "sha256": "f583b918d3666c99426bdd8dfab58c5a23b531493f6a18f1a675ae6ca1fa99cc",
+    "versions": 9
+  },
+  {
+    "bytes": 5239,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-23",
+    "nct_id": "NCT03813914",
+    "sha256": "de3c13158af46f67979316111750239f948144489193377cd3046500c1269dae",
+    "versions": 1
+  },
+  {
+    "bytes": 11181,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-30",
+    "nct_id": "NCT03821818",
+    "sha256": "71d05f4cc19686a0c48ddcb725e09b6b527de77c9f72cf9ae1e3b92db3bf2721",
+    "versions": 1
+  },
+  {
+    "bytes": 503490,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-08",
+    "nct_id": "NCT03796676",
+    "sha256": "1e96fa4a51673a850b3f4963d243da75993a568d781a37c11035056f5fb4aefa",
+    "versions": 31
+  },
+  {
+    "bytes": 11865,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-22",
+    "nct_id": "NCT03811080",
+    "sha256": "efadbcc1b52668296e2ba3e0ea423252e74249cbff3eef894395ce3b93c2eae0",
+    "versions": 3
+  },
+  {
+    "bytes": 121319,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-29",
+    "nct_id": "NCT03821233",
+    "sha256": "02f7a9a21e16151cfe8f983da993ae48144765be34e60da953874dc7e28d3ed0",
+    "versions": 26
+  },
+  {
+    "bytes": 7263,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-25",
+    "nct_id": "NCT03816605",
+    "sha256": "9ce5a4615f7df2bd836f97c723cd0776dfb53f0052f299c95862ff2893f19331",
+    "versions": 1
+  },
+  {
+    "bytes": 26075,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-14",
+    "nct_id": "NCT03803462",
+    "sha256": "999834e854935606efb5b5c0ceea47190a8a99f0ae711e3635ea1da33f2f2918",
+    "versions": 2
+  },
+  {
+    "bytes": 17148,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-30",
+    "nct_id": "NCT03823118",
+    "sha256": "800d804324375c0bd0fe92e825bcc7943e0a51db4d028a82c78bd4262b2edd58",
+    "versions": 4
+  },
+  {
+    "bytes": 6286,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-15",
+    "nct_id": "NCT03804333",
+    "sha256": "997ba872426a5bf72792650ea512422c07f4dbdae0589cbcd7e7c02926ece920",
+    "versions": 1
+  },
+  {
+    "bytes": 21134,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-29",
+    "nct_id": "NCT03820310",
+    "sha256": "acf3aa2dc2f5c8e78c1de974724712103ffc67bbc3059f8afc7de5eec9ed70fc",
+    "versions": 5
+  },
+  {
+    "bytes": 28898,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-24",
+    "nct_id": "NCT03815162",
+    "sha256": "fcdfe2b0f3d6c428ef7377cd27dfd9f7554816d1da4bb991413a07e8788fa127",
+    "versions": 4
+  },
+  {
+    "bytes": 21257,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-18",
+    "nct_id": "NCT03808974",
+    "sha256": "01db1665288b56ac160128beaac925873002c724e2116d99b6c01ace7fd53132",
+    "versions": 6
+  },
+  {
+    "bytes": 7183,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-16",
+    "nct_id": "NCT03806855",
+    "sha256": "39ecd62be4e8307b36ed1967794b703e1810134427742406bef219b8b81dda8e",
+    "versions": 1
+  },
+  {
+    "bytes": 13849,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-25",
+    "nct_id": "NCT03816475",
+    "sha256": "32c537c7f4172b45fba7dc57b3d7dc0ccbe7b9d15fc706fc6a414243024d17b9",
+    "versions": 2
+  },
+  {
+    "bytes": 23056,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-17",
+    "nct_id": "NCT03807492",
+    "sha256": "da4128a11aa7480618bb169433fddd54aaed6ef945a19906664969fb06b2de52",
+    "versions": 8
+  },
+  {
+    "bytes": 35871,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-03",
+    "nct_id": "NCT03792191",
+    "sha256": "1f36237ec80fd824df850ff7c64fe0d310369afd86fcb8727a5802a394db0703",
+    "versions": 8
+  },
+  {
+    "bytes": 15372,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-10",
+    "nct_id": "NCT03800069",
+    "sha256": "26b6f259d7660a402fe4c9b36692922fed607b15a115996dd6102499d85e1b6e",
+    "versions": 4
+  },
+  {
+    "bytes": 33221,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-10",
+    "nct_id": "NCT03799263",
+    "sha256": "39d00ebac417ed0970128cdfaa2c89646bb182b1986fcf5bc076af6d426750b9",
+    "versions": 6
+  },
+  {
+    "bytes": 13590,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-24",
+    "nct_id": "NCT03814915",
+    "sha256": "027d0490992a149e6a7e552ec7c0e7a20bea517919d750f24310e854d979759d",
+    "versions": 2
+  },
+  {
+    "bytes": 12533,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-23",
+    "nct_id": "NCT03813628",
+    "sha256": "f2b4550ab7755dae5b58595e6cf7476be28909516e3b3cda4c97770b31e2ebae",
+    "versions": 3
+  },
+  {
+    "bytes": 7590,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-25",
+    "nct_id": "NCT03816657",
+    "sha256": "8a2467a034d667b396d9d818929395f79d8a3d885075ca8e27a4b737341527ea",
+    "versions": 1
+  },
+  {
+    "bytes": 108539,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-14",
+    "nct_id": "NCT03802877",
+    "sha256": "6730d6a8bdb1d2dc9a5fa737f63b1b908a5863dac9b680342adc982b8b9ecdc5",
+    "versions": 11
+  },
+  {
+    "bytes": 30041,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-17",
+    "nct_id": "NCT03808155",
+    "sha256": "e0ab01314139fda92273d3069388c54871729a99c08a5eb41f9b9ff629f93d21",
+    "versions": 7
+  },
+  {
+    "bytes": 69385,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-30",
+    "nct_id": "NCT03822871",
+    "sha256": "c101da55c1464bac76e8007fec1cf794ae45806f908e062c719419866929cedc",
+    "versions": 15
+  },
+  {
+    "bytes": 12440,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-23",
+    "nct_id": "NCT03813459",
+    "sha256": "ebd3c752e7092e5659471b2979aee68c6941967c23635f9d03c636e7f20ac29f",
+    "versions": 2
+  },
+  {
+    "bytes": 14381,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-14",
+    "nct_id": "NCT03801824",
+    "sha256": "99dd1aa2d85b3ffd5c3a3c6281aa07ef2387bc8d69027bc8f3792b9f4fb530dd",
+    "versions": 2
+  },
+  {
+    "bytes": 11694,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-24",
+    "nct_id": "NCT03815786",
+    "sha256": "b7b94d307caad9116b49827c15c833bd47d592006b3c96b487b88e051c2b7bdb",
+    "versions": 2
+  },
+  {
+    "bytes": 11042,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-25",
+    "nct_id": "NCT03817541",
+    "sha256": "e86902856c4ec7368a3e880937e5bc64686a867f9d5f009ad64a169ac822de44",
+    "versions": 3
+  },
+  {
+    "bytes": 22480,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-22",
+    "nct_id": "NCT03810976",
+    "sha256": "74b93191a02e83cd15f0671ef271f7968bb95230f8fd9621fb9598823520546e",
+    "versions": 6
+  },
+  {
+    "bytes": 34002,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-11",
+    "nct_id": "NCT03801564",
+    "sha256": "ab15b53284f2c37afbdd05f5626042ae3ecc2f0e7baf41970c9cd171a7c883ab",
+    "versions": 2
+  },
+  {
+    "bytes": 80226,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-16",
+    "nct_id": "NCT03806296",
+    "sha256": "c5daafb948dc3799b03d6c660bae0256136e08fa76fcdf560c59c4726d8c2f50",
+    "versions": 14
+  },
+  {
+    "bytes": 22837,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-24",
+    "nct_id": "NCT03815409",
+    "sha256": "f4f47aed07af5cbc629b71e49acd23b0c2248c683d85f1cfeea9ac4ecaa252b6",
+    "versions": 2
+  },
+  {
+    "bytes": 15177,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-04",
+    "nct_id": "NCT03792893",
+    "sha256": "9cf4c31b4e59f7c2bf89178a0175442f30e1e023d633968ad709c4ed7299b078",
+    "versions": 3
+  },
+  {
+    "bytes": 30100,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-07",
+    "nct_id": "NCT03795441",
+    "sha256": "b34786351012e1ed2e824320521f841c4b937709985f9ce41799f14d354c553f",
+    "versions": 6
+  },
+  {
+    "bytes": 70637,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-28",
+    "nct_id": "NCT03818191",
+    "sha256": "f70a12b0043ff9086dd5e58743fea63bf4e9477f05446fabe5e39256d76a1659",
+    "versions": 14
+  },
+  {
+    "bytes": 19235,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-29",
+    "nct_id": "NCT03821467",
+    "sha256": "b00ae4e301d7a09923d16db025413ccb66b5230aee385770ff3ae43c0bafd333",
+    "versions": 5
+  },
+  {
+    "bytes": 15900,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-22",
+    "nct_id": "NCT03811587",
+    "sha256": "707770c8f4ca47f0c6de1bf4d85aa12aff890239fd23ee656712ddabad431bc4",
+    "versions": 3
+  },
+  {
+    "bytes": 23342,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-31",
+    "nct_id": "NCT03823859",
+    "sha256": "0c73ca461420bf198f3ab756ce7d6cfb13b5bcd14539a4e780a1a379d9d28593",
+    "versions": 6
+  },
+  {
+    "bytes": 31850,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-04",
+    "nct_id": "NCT03793543",
+    "sha256": "164a1e09f646e567d5a8b9918ebd61eaf12889d306422d0a0ec3d2b90e5c773c",
+    "versions": 8
+  },
+  {
+    "bytes": 17075,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-16",
+    "nct_id": "NCT03805971",
+    "sha256": "871427725dfcdb6ea04ebf42637424e28ffc4c29c2ba2054c97130f46a733d43",
+    "versions": 3
+  },
+  {
+    "bytes": 41647,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-08",
+    "nct_id": "NCT03796143",
+    "sha256": "50217f239d667367710ebd8225067f8f7346422bf6618b11400bb568c44915a5",
+    "versions": 4
+  },
+  {
+    "bytes": 8917,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-09",
+    "nct_id": "NCT03797417",
+    "sha256": "0010b96abda22dc8da0cc1f556d9b8dc3e165f44477eac0c2c9bd13bd3b87b19",
+    "versions": 1
+  },
+  {
+    "bytes": 46873,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-17",
+    "nct_id": "NCT03807661",
+    "sha256": "00607743c2d53397a5e4a81fd6db72edccd5501ca77c22dddd7a2e64dab4e6e2",
+    "versions": 9
+  },
+  {
+    "bytes": 16011,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-31",
+    "nct_id": "NCT03824223",
+    "sha256": "cda979501f5bbde2d3df46852b3625cfd8444f9c631e13fa120e52e83b8b28d0",
+    "versions": 5
+  },
+  {
+    "bytes": 355746,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-02",
+    "nct_id": "NCT03791476",
+    "sha256": "496d44a8227496362066dfc7581c5c7e3c44ef2aa397947488998a2d2aa44d6c",
+    "versions": 24
+  },
+  {
+    "bytes": 9086,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-07",
+    "nct_id": "NCT03794622",
+    "sha256": "7ef106b87304bb1cf1c6939398e40c41f9668a1419a740afdf227fec1a1bb402",
+    "versions": 2
+  },
+  {
+    "bytes": 14113,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-24",
+    "nct_id": "NCT03814954",
+    "sha256": "27f16b1a978b3169a7a0d0e90e3c7f34ea53861b26c75dea408c5a3175999327",
+    "versions": 4
+  },
+  {
+    "bytes": 8561,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-02",
+    "nct_id": "NCT03791333",
+    "sha256": "9a2b6c9a8e889372a739ce8948c7efa6b1f8b93074c61780d606e5da951034fc",
+    "versions": 1
+  },
+  {
+    "bytes": 41620,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-22",
+    "nct_id": "NCT03811041",
+    "sha256": "157867205a4abfa8b6b7e1d2f00ed5fb2e5362ee6bcd092088b49ae600d820f2",
+    "versions": 8
+  },
+  {
+    "bytes": 184616,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-11",
+    "nct_id": "NCT03801369",
+    "sha256": "733b168879f4782d34bbeed3000d6b43fade86c291dc41d357a45b92e59b6854",
+    "versions": 16
+  },
+  {
+    "bytes": 33178,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-07",
+    "nct_id": "NCT03794284",
+    "sha256": "fb792e7cf3325d77cf337e773559021c92db80bfe77cf70e6f130e3fe317cc4d",
+    "versions": 6
+  },
+  {
+    "bytes": 71182,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-08",
+    "nct_id": "NCT03795922",
+    "sha256": "9b3e1dddbe5ee3b9910c82715aeeda1d3e7c2afa7a1f091caab525cf980eafdb",
+    "versions": 13
+  },
+  {
+    "bytes": 7796,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-25",
+    "nct_id": "NCT03816813",
+    "sha256": "52ae1427e5fbfe3f0a8fe193bee9a2aaaedfb4ef3d5ccbe36c983948fa2f1233",
+    "versions": 2
+  },
+  {
+    "bytes": 9603,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-24",
+    "nct_id": "NCT03815123",
+    "sha256": "ed6da81c14d4878d5fde8ea1944f3de7a003e73678833f378ad896b0ea789ae3",
+    "versions": 3
+  },
+  {
+    "bytes": 52616,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-14",
+    "nct_id": "NCT03802292",
+    "sha256": "d76c24d9df97320f6083e654ed6d841de2d73cd7a0273b144bbe4b74865b322e",
+    "versions": 9
+  },
+  {
+    "bytes": 10446,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-25",
+    "nct_id": "NCT03817567",
+    "sha256": "d941f7b2ddc51565bc71b5287347cc7f849ab0264fff5852c6c6911a80b666b8",
+    "versions": 1
+  },
+  {
+    "bytes": 39820,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-09",
+    "nct_id": "NCT03797391",
+    "sha256": "19fa65579ed16a6651e0ee49b317449dd1df5d174f5e703ec640a13e26283ded",
+    "versions": 8
+  },
+  {
+    "bytes": 30658,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-18",
+    "nct_id": "NCT03810118",
+    "sha256": "12088d7d1624046a2e13c6168f5d24bbca23c43bbd2dbe44ff15bb618d83191b",
+    "versions": 5
+  },
+  {
+    "bytes": 26103,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-23",
+    "nct_id": "NCT03813550",
+    "sha256": "0cd2bf8b398713076a10dc49659692556c0cb7171b09cecbebdf6e91eab732a1",
+    "versions": 2
+  },
+  {
+    "bytes": 20867,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-07",
+    "nct_id": "NCT03794310",
+    "sha256": "7029bc05bea2866f4d7147700662edf51cdcd3e5e3670912b304c5af5140d1f8",
+    "versions": 4
+  },
+  {
+    "bytes": 50206,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-30",
+    "nct_id": "NCT03823456",
+    "sha256": "9594c7dad9b9960438cf5d0c86a4e6a6a16e737aa7e581b20a72478eeacbc10e",
+    "versions": 2
+  },
+  {
+    "bytes": 82700,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-11",
+    "nct_id": "NCT03800693",
+    "sha256": "7c798e260eed885ab873a99f87d2082e64690bb11a66c4b6a85a42216d112d6d",
+    "versions": 15
+  },
+  {
+    "bytes": 60756,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-08",
+    "nct_id": "NCT03796156",
+    "sha256": "4d4c4e77b1771ca17d66f2df9c7388acd5d3557074b51ecff525cae38f3e46f7",
+    "versions": 7
+  },
+  {
+    "bytes": 51123,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-02",
+    "nct_id": "NCT03791086",
+    "sha256": "589cf846ac55322cde0355771e80aed024080954ec6fc67427a9a0dec37b907b",
+    "versions": 10
+  },
+  {
+    "bytes": 21727,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-23",
+    "nct_id": "NCT03812913",
+    "sha256": "4bdf876794a5becefe6da145e64cb53a0766ef3a4fd87fcf7f6716afd22134a2",
+    "versions": 3
+  },
+  {
+    "bytes": 27865,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-17",
+    "nct_id": "NCT03807817",
+    "sha256": "bfd86100095635b0b27d2d48622416cb4f0f390188b0b80b0985ddb8ee6ac400",
+    "versions": 6
+  },
+  {
+    "bytes": 12155,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-24",
+    "nct_id": "NCT03814369",
+    "sha256": "60e3f1bea34e2dea52781c703795d3f812188497375aa4ee062bcdbdd1039d04",
+    "versions": 2
+  },
+  {
+    "bytes": 14577,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-31",
+    "nct_id": "NCT03824197",
+    "sha256": "ff94bb99ba9ef2ecfe20956d0a6e66b6daa2064fa8b14982ddf448976e8cbe40",
+    "versions": 4
+  },
+  {
+    "bytes": 12529,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-23",
+    "nct_id": "NCT03814018",
+    "sha256": "8a699486b1e5b6c4909138d669e0732e60ef77062ff15f9440a0ad290f593a8b",
+    "versions": 4
+  },
+  {
+    "bytes": 8479,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-30",
+    "nct_id": "NCT03822520",
+    "sha256": "93371117e15ad0eed9785b4a793e5fb49bd503632b06ca39a0507d61bbca6f69",
+    "versions": 1
+  },
+  {
+    "bytes": 13976,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-14",
+    "nct_id": "NCT03801889",
+    "sha256": "5ae6b16af8b69188d406d5e5da55eb534a94550f6c7c9307aa244e4d74cffd2d",
+    "versions": 3
+  },
+  {
+    "bytes": 99007,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-14",
+    "nct_id": "NCT03802994",
+    "sha256": "e91041a6c09c4ca445391b45689edc1394cad767780bd9a0248ce6a31ea0bc50",
+    "versions": 7
+  },
+  {
+    "bytes": 12838,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-02",
+    "nct_id": "NCT03790826",
+    "sha256": "79c4d568a39b4f6c5907d2f0a30e650a24c42a6cf73cb0936d6a309596cec557",
+    "versions": 3
+  },
+  {
+    "bytes": 15945,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-15",
+    "nct_id": "NCT03805113",
+    "sha256": "1441c2c5f753025f312b3e2322cf87471a15ef23cc18e490d2c8e97d476656dd",
+    "versions": 2
+  },
+  {
+    "bytes": 22651,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-09",
+    "nct_id": "NCT03798210",
+    "sha256": "262d9379a8c45080880e9de4fe00b665d011dead389ca4ca6cadf561aad83ef8",
+    "versions": 3
+  },
+  {
+    "bytes": 1109620,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-14",
+    "nct_id": "NCT03801902",
+    "sha256": "e22cfcefe51a38828fe10458e48f75bfe6f021d823100f043303bde6f69e5910",
+    "versions": 104
+  },
+  {
+    "bytes": 19445,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-09",
+    "nct_id": "NCT03797274",
+    "sha256": "fbf25ebc406f96d7affa313f026056ff92ab28d3ba0c4e464742ed62e5063bb8",
+    "versions": 4
+  },
+  {
+    "bytes": 68081,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-25",
+    "nct_id": "NCT03816007",
+    "sha256": "635e4e978b9c7dfbc7b4e152ae713750413ab4d5ad273787c046356683849a88",
+    "versions": 11
+  },
+  {
+    "bytes": 6843,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-03",
+    "nct_id": "NCT03792204",
+    "sha256": "bf95a6caa26cc4768a11830eb925f71273c8e72f4a809b529d1aab5d900a15b0",
+    "versions": 1
+  },
+  {
+    "bytes": 75606,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-29",
+    "nct_id": "NCT03820596",
+    "sha256": "de8b1c234720ee3f6f22cb293276807866968ae4b63f069e5d5c42125e3c7585",
+    "versions": 10
+  },
+  {
+    "bytes": 6795,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-15",
+    "nct_id": "NCT03804762",
+    "sha256": "c57bada63fb25598d79881a0bd41b392857008dac654309664bcf62f7eaad7b4",
+    "versions": 1
+  },
+  {
+    "bytes": 37429,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-31",
+    "nct_id": "NCT03825120",
+    "sha256": "4bb1f8f39953f9bcc3574597b2f8de871cdfcb14cf316b1bc29559d8921277ac",
+    "versions": 8
+  },
+  {
+    "bytes": 8506,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-02",
+    "nct_id": "NCT03790982",
+    "sha256": "ea329e49e4f6c4567dd77baa8bb81bdde1662a3cb0428556fccb527d61e06c3c",
+    "versions": 1
+  },
+  {
+    "bytes": 8137,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-18",
+    "nct_id": "NCT03810001",
+    "sha256": "216cfa6ccf20ee7c6cda7b6e511f96e09e60777e1d1660d6de939e216c1b60f6",
+    "versions": 2
+  },
+  {
+    "bytes": 26733,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-29",
+    "nct_id": "NCT03820700",
+    "sha256": "2238c7e8b83243912b53b49a237c804fa287602da4125caa4f1751781b7ed73e",
+    "versions": 4
+  },
+  {
+    "bytes": 21494,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-11",
+    "nct_id": "NCT03801694",
+    "sha256": "1b98c66c941a01cd927258c49aa592b5630e28e3f2ac1555abe54c842823ab2b",
+    "versions": 6
+  },
+  {
+    "bytes": 16955,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-02",
+    "nct_id": "NCT03790787",
+    "sha256": "04da3aa39be25af172a33ec72f895ebf9e164c750599d6d842b5956e77b8a938",
+    "versions": 4
+  },
+  {
+    "bytes": 19507,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-23",
+    "nct_id": "NCT03813537",
+    "sha256": "311dfe292d675aa4dda05a1813dac4f81e2cd7794a915bb8b323b952c324c3c8",
+    "versions": 6
+  },
+  {
+    "bytes": 58826,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-30",
+    "nct_id": "NCT03823690",
+    "sha256": "d48ebf29e422841036db1138adb7156469e8f10686cb8b6a53f073316f969af0",
+    "versions": 8
+  },
+  {
+    "bytes": 33403,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-31",
+    "nct_id": "NCT03824041",
+    "sha256": "a7e2a07ced125197329162d8e19673c5e80e6889fe3cef9dfd3c4259c4e9d938",
+    "versions": 7
+  },
+  {
+    "bytes": 12300,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-16",
+    "nct_id": "NCT03805633",
+    "sha256": "24f73634e62b4e06fae3c530cc8e57683606d7bc75ced91d70d5c3a7f66ea31d",
+    "versions": 3
+  },
+  {
+    "bytes": 8399,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-24",
+    "nct_id": "NCT03815539",
+    "sha256": "1d8a72c84e7b7ac24352d635ba7505075bb0e26c142385fa3805c4bb46690631",
+    "versions": 1
+  },
+  {
+    "bytes": 87768,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-29",
+    "nct_id": "NCT03821064",
+    "sha256": "155297fc1acd6e511a0dbb18bd06054024037dce2b52bfc568e2ef81e8507684",
+    "versions": 12
+  },
+  {
+    "bytes": 14023,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-30",
+    "nct_id": "NCT03822169",
+    "sha256": "30bae4c8a2fdd1187bef78342eaaaf20f8a29a05a817424eedd4195b9dbaa627",
+    "versions": 3
+  },
+  {
+    "bytes": 14189,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-22",
+    "nct_id": "NCT03811626",
+    "sha256": "43b082063737207666a9a6af50ee6e3295d41e18615945aa58931aa21dfa42e6",
+    "versions": 3
+  },
+  {
+    "bytes": 29779,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-29",
+    "nct_id": "NCT03820531",
+    "sha256": "4bfa400546b12bc4db9a0a2d30043153a668ad79d6c6df0ce1d05c8b1cbc3fb3",
+    "versions": 5
+  },
+  {
+    "bytes": 209845,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-17",
+    "nct_id": "NCT03808337",
+    "sha256": "11d7708b8e96be5a14f92e84f80726a09d4c6dee8a3c2d71995bc7f9760a64a2",
+    "versions": 38
+  },
+  {
+    "bytes": 15652,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-02",
+    "nct_id": "NCT03791424",
+    "sha256": "404e7019499a2d63112084ac847bcea264c7868a6a394d9c4c46f617a253d353",
+    "versions": 2
+  },
+  {
+    "bytes": 37322,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-07",
+    "nct_id": "NCT03795350",
+    "sha256": "c7636a4cc871bb5f8fe2bd0199b0bb1ad0a52ffb98b469818e701c8c4373ab76",
+    "versions": 6
+  },
+  {
+    "bytes": 55708,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-18",
+    "nct_id": "NCT03809286",
+    "sha256": "b651400211477a7ec5852ddd2dcd72e2d14d711198584b087912337a2396c53c",
+    "versions": 11
+  },
+  {
+    "bytes": 16152,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-11",
+    "nct_id": "NCT03800160",
+    "sha256": "896467db0c61eb4ea8ddf6da866ba4376a2eb024e812884d1020526f2ebd94f0",
+    "versions": 5
+  },
+  {
+    "bytes": 49716,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-11",
+    "nct_id": "NCT03800979",
+    "sha256": "2a734efbf76349418f78df3eb9899a24ecc0b204de3651ef9e4e58e8de754db8",
+    "versions": 8
+  },
+  {
+    "bytes": 47082,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-17",
+    "nct_id": "NCT03808311",
+    "sha256": "081fac7a5f2790668ef5625560a5c0cbd8b5791ef0606edd0ea3bb929232ad80",
+    "versions": 8
+  },
+  {
+    "bytes": 18583,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-23",
+    "nct_id": "NCT03812861",
+    "sha256": "9bd5dd961865ffd95684c461bc3024edd480f1678f75252d00c93dc19a976ace",
+    "versions": 1
+  },
+  {
+    "bytes": 6763,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-25",
+    "nct_id": "NCT03817762",
+    "sha256": "f58a6c41227815c02c7da842d3df94ce9c75efccd0f9f7d54557ac03708f4c00",
+    "versions": 2
+  },
+  {
+    "bytes": 18432,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-02",
+    "nct_id": "NCT03791307",
+    "sha256": "d688f97652c5da662998d789304c40efc3ae3dfa32f7fec34a68ec2c18eeca18",
+    "versions": 2
+  },
+  {
+    "bytes": 10829,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-16",
+    "nct_id": "NCT03807258",
+    "sha256": "7364e1f59f08758ecd61e084ed7333cf97f66bb421ee9b742bde184404b1910f",
+    "versions": 2
+  },
+  {
+    "bytes": 6486,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-04",
+    "nct_id": "NCT03794102",
+    "sha256": "1d0f06b969d3d69011b09dbe021c91aa993379f6fb073094c223727757c26003",
+    "versions": 1
+  },
+  {
+    "bytes": 16408,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-30",
+    "nct_id": "NCT03823755",
+    "sha256": "4d96bd80cfdde0f1e022daa6318164c3ce6229c1d76994387803669bc22d2837",
+    "versions": 6
+  },
+  {
+    "bytes": 37694,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-14",
+    "nct_id": "NCT03802227",
+    "sha256": "9b54627aad89fd4b21663bab20d96b3c288419443738f1e361254a16979e6d1a",
+    "versions": 6
+  },
+  {
+    "bytes": 36283,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-16",
+    "nct_id": "NCT03807128",
+    "sha256": "649acb3840157a8444afe5d8fbd95fc07acd91b71a646ce733d6f39e409d5d00",
+    "versions": 9
+  },
+  {
+    "bytes": 90258,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-17",
+    "nct_id": "NCT03808558",
+    "sha256": "9d51a998fe71bc5209bf1fdda826b9ceb3809247f2df507f8fa116f2beec0a3e",
+    "versions": 16
+  },
+  {
+    "bytes": 30361,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-30",
+    "nct_id": "NCT03822455",
+    "sha256": "5d8986a87ee2ea4e8bedc9ad259f4feccf3bfb288c9c467c5e3132bbeda16a61",
+    "versions": 5
+  },
+  {
+    "bytes": 8289,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-30",
+    "nct_id": "NCT03823040",
+    "sha256": "4768b95fa8c014db21b4b43fbbdd80483f977558ccf429a9c9927ad39787e051",
+    "versions": 1
+  },
+  {
+    "bytes": 105264,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-04",
+    "nct_id": "NCT03794089",
+    "sha256": "7ade01241bb8c387172c5c0f116c3eae6855517428ea8fc0bba7f43fab7c8666",
+    "versions": 15
+  },
+  {
+    "bytes": 40942,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-22",
+    "nct_id": "NCT03810755",
+    "sha256": "6c01d9e9004a98df4f9b02b451601a6ef8da24670e938cc13523a7c3a1df8247",
+    "versions": 3
+  },
+  {
+    "bytes": 21241,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-09",
+    "nct_id": "NCT03798119",
+    "sha256": "1e1485fc70d679e8da1d555f2cae3c41e778ba2f23ef09e8a19ab45bf9d31662",
+    "versions": 2
+  },
+  {
+    "bytes": 7399,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-14",
+    "nct_id": "NCT03803020",
+    "sha256": "bb9318216496d942fb073030110a4859a874d9b4a16641db8b298464ddf43c7d",
+    "versions": 1
+  },
+  {
+    "bytes": 23195,
+    "cohort": "2019-01",
+    "first_post_roster": "2019-01-31",
+    "nct_id": "NCT03823872",
+    "sha256": "1fda07e51e7dfb5688f33898e44e389c1e293887152556e2f5073c1dfecb781b",
+    "versions": 3
+  },
+  {
+    "bytes": 26483,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-04",
+    "nct_id": "NCT05177510",
+    "sha256": "0e8810f780468dd955032f4e0d1e2a8cbb72334b3502a64ca68d07456753d73f",
+    "versions": 6
+  },
+  {
+    "bytes": 38494,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-31",
+    "nct_id": "NCT05215288",
+    "sha256": "104425f8134d92a265aa753eaf783dce3ccf39e39bfe160b9d16148251023e9e",
+    "versions": 13
+  },
+  {
+    "bytes": 9917,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-31",
+    "nct_id": "NCT05215977",
+    "sha256": "71daa51e94dbe8a000e9e24a226d94a54a6934bb2be1d7c853711e6857dc0092",
+    "versions": 2
+  },
+  {
+    "bytes": 18583,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-10",
+    "nct_id": "NCT05182086",
+    "sha256": "2de69eb7c7beb10575962d580b7c68f435cdbfe4887776ff4e402a4ca76629ee",
+    "versions": 2
+  },
+  {
+    "bytes": 16345,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-31",
+    "nct_id": "NCT05216237",
+    "sha256": "cc2a8737c0a0223d232a5ad87c5594412e4c1c4032079fe89e1d98501df90847",
+    "versions": 2
+  },
+  {
+    "bytes": 65830,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-06",
+    "nct_id": "NCT05180188",
+    "sha256": "41e9815783c7251c719e023fb3d89d5560b5f3368809e7ca60045c218b4d7d09",
+    "versions": 5
+  },
+  {
+    "bytes": 52286,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-10",
+    "nct_id": "NCT05183230",
+    "sha256": "7f67000f1be4b3c9fe11fdd8a19520d37d72c717791c0172e551fd91e3d2c7cc",
+    "versions": 10
+  },
+  {
+    "bytes": 76261,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-18",
+    "nct_id": "NCT05193578",
+    "sha256": "8c0bdbd92eec6890b0075a5941102ded0decc6ac22df31ac9b9ea63a69b38562",
+    "versions": 6
+  },
+  {
+    "bytes": 11459,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-27",
+    "nct_id": "NCT05211375",
+    "sha256": "7446c90dfa24458fffca9c852546870bd06a9efcaa134d033caee867d7864def",
+    "versions": 1
+  },
+  {
+    "bytes": 23956,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-27",
+    "nct_id": "NCT05210556",
+    "sha256": "af9d979d68b7e6829a4fa362ada0ad4c1dd70d5a5d6ce52be9309d4e1dd113e7",
+    "versions": 7
+  },
+  {
+    "bytes": 5341,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-19",
+    "nct_id": "NCT05197101",
+    "sha256": "4f5910d45364ff60873e14cb4a8c416773a9edb360cce7d72986a198d6e798e9",
+    "versions": 1
+  },
+  {
+    "bytes": 12068,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-21",
+    "nct_id": "NCT05202236",
+    "sha256": "78bdfb8ef3ca1544beab6348e3dbeedf47168141b0010c22579a3806b1f0bf5c",
+    "versions": 1
+  },
+  {
+    "bytes": 7773,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-11",
+    "nct_id": "NCT05184400",
+    "sha256": "745d01742e9ffbb81159e07c3b7b30455b38c01e00720e7125abfeca83ad7d3a",
+    "versions": 1
+  },
+  {
+    "bytes": 9551,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-31",
+    "nct_id": "NCT05216640",
+    "sha256": "a3dc28b2b2658a0002af4ef3cafdec7048b6f5b3d8e0b82f4d560dd7d2c906fa",
+    "versions": 1
+  },
+  {
+    "bytes": 7648,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-13",
+    "nct_id": "NCT05191433",
+    "sha256": "64d506d92f56582343524b84d0fc8ba760864b47db10157ad95beb52f778809e",
+    "versions": 1
+  },
+  {
+    "bytes": 41968,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-11",
+    "nct_id": "NCT05183919",
+    "sha256": "8a5b490842b0a9502404cd30e8fe7928cb099fced2cacc5e5f0d45862cc19dff",
+    "versions": 5
+  },
+  {
+    "bytes": 25595,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-04",
+    "nct_id": "NCT05175664",
+    "sha256": "8cc5a3b3cb9b2b9c014cb1d80d616cc11b3f8a481b2144cc318d3d91b073f82c",
+    "versions": 5
+  },
+  {
+    "bytes": 9359,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-12",
+    "nct_id": "NCT05188768",
+    "sha256": "aa8dfaaaaed3d45ff9451831b644f13773363dd366c533a11cf35aab6c064151",
+    "versions": 1
+  },
+  {
+    "bytes": 34883,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-21",
+    "nct_id": "NCT05202106",
+    "sha256": "513e014268cb504943e6b2fc96a8858153887871d055d0c65b466052db7dd02a",
+    "versions": 6
+  },
+  {
+    "bytes": 246863,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-18",
+    "nct_id": "NCT05194072",
+    "sha256": "732c48d65bc60dc1b8330005c78ac8c342a0b3e920715e88a68ef7d13b892b08",
+    "versions": 48
+  },
+  {
+    "bytes": 19605,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-21",
+    "nct_id": "NCT05201040",
+    "sha256": "53878055c90d84c8e85c8c3241df50e93c9b045fa4232935de7ab819509fa0e1",
+    "versions": 4
+  },
+  {
+    "bytes": 18537,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-21",
+    "nct_id": "NCT05202028",
+    "sha256": "53882450db1c6033559685a1a90cc3dfb7232ebab6fd527ea95c0fd06875e587",
+    "versions": 2
+  },
+  {
+    "bytes": 12364,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-20",
+    "nct_id": "NCT05199363",
+    "sha256": "2ca45e99f075e79e3e4da352840fe0deae5d94a41689dc6c68aff549b3e654f5",
+    "versions": 1
+  },
+  {
+    "bytes": 19978,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-06",
+    "nct_id": "NCT05181683",
+    "sha256": "a4f7a0f705f6dbbee27ede3f55d9ac3d8e9b6900ccc54739943682813aa17059",
+    "versions": 4
+  },
+  {
+    "bytes": 7657,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-13",
+    "nct_id": "NCT05191654",
+    "sha256": "350ad8c53bef727202002dc673d4a61a3d47431a6dd600d5934253daa7415333",
+    "versions": 1
+  },
+  {
+    "bytes": 24971,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-11",
+    "nct_id": "NCT05186064",
+    "sha256": "ee88a7cd5c47f38ed23a831e0a19f1415a58da32b7a23cae006683354b542d9e",
+    "versions": 5
+  },
+  {
+    "bytes": 9440,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-20",
+    "nct_id": "NCT05199727",
+    "sha256": "be8edd0060720fd5035ea4fcb6d481811aa951767b22005c191cd192c427f14c",
+    "versions": 1
+  },
+  {
+    "bytes": 10847,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-11",
+    "nct_id": "NCT05186220",
+    "sha256": "b7d394983deeef19b3c33576d8f2b847addf770367da7489cd59ac82665cd792",
+    "versions": 1
+  },
+  {
+    "bytes": 41977,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-31",
+    "nct_id": "NCT05216016",
+    "sha256": "db49e22861e400fa28a3f3716c049db6b4ebb62df20ee3014c2317cfe0d209c6",
+    "versions": 11
+  },
+  {
+    "bytes": 7439,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-12",
+    "nct_id": "NCT05189743",
+    "sha256": "806210f3b92f07eb48ddf0cd72ee1e1cab60cc0935ca4c2db6c3903b7e1f9741",
+    "versions": 1
+  },
+  {
+    "bytes": 9392,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-13",
+    "nct_id": "NCT05191628",
+    "sha256": "7714444e886b73a4c8dc30cc56afe9f1445e6bae6d8cfc262617a01e2feccd44",
+    "versions": 2
+  },
+  {
+    "bytes": 11690,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-14",
+    "nct_id": "NCT05192551",
+    "sha256": "9f5c2f6597fa1cf8ee5f7b85bd7c26639a51857bde0c118590ccdf41a1c4ff64",
+    "versions": 2
+  },
+  {
+    "bytes": 335380,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-11",
+    "nct_id": "NCT05186818",
+    "sha256": "ec047c5f87b0cc48160d1753865463483545cb13aad36fa3337b035b6f7591b6",
+    "versions": 36
+  },
+  {
+    "bytes": 9792,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-04",
+    "nct_id": "NCT05175703",
+    "sha256": "5f1e96a70d094fc323f71102693dd9b794768b3166f1c499f8f1fe3ad71de9f3",
+    "versions": 1
+  },
+  {
+    "bytes": 44215,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-20",
+    "nct_id": "NCT05198596",
+    "sha256": "8d6cbfe6a944723c9ea168523a1fea3ca04b4077c018561c2d489edd00486053",
+    "versions": 8
+  },
+  {
+    "bytes": 14913,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-13",
+    "nct_id": "NCT05190237",
+    "sha256": "5e97666c26ab63ceffaf245e37deb202a646f672b4af2cccec5f5a0ea08a82bb",
+    "versions": 3
+  },
+  {
+    "bytes": 14751,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-24",
+    "nct_id": "NCT05204901",
+    "sha256": "516e6471a273ac05f057b14ffb39ccf5fe98968576b8dafc622a5fab256aa349",
+    "versions": 2
+  },
+  {
+    "bytes": 19861,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-20",
+    "nct_id": "NCT05200338",
+    "sha256": "1bd08d9ef617dcead4df4db4239ccef82f905f413fe06566822bc4b45fa07cfc",
+    "versions": 3
+  },
+  {
+    "bytes": 22439,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-06",
+    "nct_id": "NCT05181878",
+    "sha256": "1c69a833e5b78570798a3f7bb2758e87584eaf3cedd6e964051de7fe4ed83e9e",
+    "versions": 8
+  },
+  {
+    "bytes": 6430,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-12",
+    "nct_id": "NCT05189327",
+    "sha256": "3b0eb6cd3f8d234344ff5650496b456b97729aa20d095702e18c988a6228c85d",
+    "versions": 1
+  },
+  {
+    "bytes": 75286,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-26",
+    "nct_id": "NCT05207917",
+    "sha256": "9d75e229d46aa72018c835a5cea89fb8db2a3589ce9bc8bdc6ea093fd3e7ca89",
+    "versions": 7
+  },
+  {
+    "bytes": 6210,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-28",
+    "nct_id": "NCT05213546",
+    "sha256": "4181c6032c90a4e69ea4b906302d730ed64289cc8f50239ea8fa327428fa352b",
+    "versions": 1
+  },
+  {
+    "bytes": 133062,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-11",
+    "nct_id": "NCT05186753",
+    "sha256": "878a06d80e56493afb71709b66493d4dbf65491242c88b52c3792dadd8efaf4d",
+    "versions": 22
+  },
+  {
+    "bytes": 16095,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-10",
+    "nct_id": "NCT05183516",
+    "sha256": "d782654ff1f4d70e6f147e83dbd256106553a850541f00c3034c80ecd47e48b9",
+    "versions": 3
+  },
+  {
+    "bytes": 9037,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-24",
+    "nct_id": "NCT05204043",
+    "sha256": "d264670318287315ece8e218882296e3778d83e8eb6262b160719bf41e5dfc1c",
+    "versions": 1
+  },
+  {
+    "bytes": 15478,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-24",
+    "nct_id": "NCT05204641",
+    "sha256": "2c6ba6ba215043ef3d8866cc1db139ff2ae39f1253b81da3606889b4f8531a0f",
+    "versions": 3
+  },
+  {
+    "bytes": 29561,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-10",
+    "nct_id": "NCT05182034",
+    "sha256": "ee055fa140108ff408d103e574527912095d687f88db592393f63e6cabfe9028",
+    "versions": 4
+  },
+  {
+    "bytes": 70132,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-13",
+    "nct_id": "NCT05191277",
+    "sha256": "ebf59731790b16716d29e56612adefd1f21a9d04e5b3d6e1bcb1e654cd39cdbb",
+    "versions": 6
+  },
+  {
+    "bytes": 7758,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-19",
+    "nct_id": "NCT05197660",
+    "sha256": "0ccb7810bc7b58f50658dcc985aa6ebf1c58cdaae163b8b3240bc9bf3666451f",
+    "versions": 2
+  },
+  {
+    "bytes": 43798,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-24",
+    "nct_id": "NCT05203315",
+    "sha256": "2b2474e570afb24f0f4ecc4d6c49e427a777b443ace7f77523b6c2d77aab8cb0",
+    "versions": 6
+  },
+  {
+    "bytes": 40584,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-26",
+    "nct_id": "NCT05208606",
+    "sha256": "38bb06f51464f279d3d7361ec5c9b9742adfa16e68dad9a05596fbd35aaa19a5",
+    "versions": 5
+  },
+  {
+    "bytes": 7362,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-27",
+    "nct_id": "NCT05211349",
+    "sha256": "16c2f4a1428585ae4397e12af76a50af5d7865c6c112aaf44d826d7e69e812ec",
+    "versions": 1
+  },
+  {
+    "bytes": 46941,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-04",
+    "nct_id": "NCT05176769",
+    "sha256": "6c436878bb40561c942ef25346fa448b23c8fe8128ec38ee628dd2674729d0fc",
+    "versions": 7
+  },
+  {
+    "bytes": 11799,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-11",
+    "nct_id": "NCT05187273",
+    "sha256": "1fb3184ee7dcf82502902b682d7d8c026dca1f1938c034a05ab383e708f9d017",
+    "versions": 4
+  },
+  {
+    "bytes": 46752,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-05",
+    "nct_id": "NCT05179200",
+    "sha256": "74a2eb37d25e201ec76c21f2687a1a91d64c233a39f35e1ac0bbe06cbdf1a18b",
+    "versions": 6
+  },
+  {
+    "bytes": 231905,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-21",
+    "nct_id": "NCT05201248",
+    "sha256": "5368aaaec62d3ebdfe097b793e9fc9f67b13d951b6172ce86f964e19052b1432",
+    "versions": 35
+  },
+  {
+    "bytes": 20524,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-18",
+    "nct_id": "NCT05193721",
+    "sha256": "d8f2a1d2a6f2bd4f5c42c3b096357ada05a1950259afc348fdad3eaa7c2ffb5c",
+    "versions": 4
+  },
+  {
+    "bytes": 54672,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-27",
+    "nct_id": "NCT05211726",
+    "sha256": "743f442b32c783b164f1e9cb2182b47cc74a779c021107c32cdfe171b86bbc02",
+    "versions": 8
+  },
+  {
+    "bytes": 67465,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-20",
+    "nct_id": "NCT05199051",
+    "sha256": "576d60340a95217e10a14d9d122a7e420ffd676ffb74d9b3343adc71eae137cd",
+    "versions": 9
+  },
+  {
+    "bytes": 41486,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-21",
+    "nct_id": "NCT05202756",
+    "sha256": "e36c3c767b63a10f1b15c8f58489832cad51143fdfbb3e78fa9f6ec51caa5787",
+    "versions": 10
+  },
+  {
+    "bytes": 62901,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-28",
+    "nct_id": "NCT05212233",
+    "sha256": "06993e3b91e4df90acf0d830867cec93fcbf4fa0bfcc8dda5a69c09e3058a838",
+    "versions": 10
+  },
+  {
+    "bytes": 119588,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-25",
+    "nct_id": "NCT05205161",
+    "sha256": "86ef5e9232fbde847624c9813ddca62e003bfa5c8a2cd9aa6b0adb77ff96eecd",
+    "versions": 12
+  },
+  {
+    "bytes": 15230,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-27",
+    "nct_id": "NCT05210582",
+    "sha256": "c8862dd6d96a947babd6f59fb67c66b52ac5dd11551425be84bb352531f50abc",
+    "versions": 4
+  },
+  {
+    "bytes": 82992,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-13",
+    "nct_id": "NCT05191472",
+    "sha256": "5d743d04134d0e86442a9249e209131d0221a3a04fb59a6fc48a0292bf0c4813",
+    "versions": 8
+  },
+  {
+    "bytes": 38295,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-19",
+    "nct_id": "NCT05195840",
+    "sha256": "e6bfbb1d486ea8e6905decfc7d4d947cf2cc1c28565dbddfa3f51dd71957fc4a",
+    "versions": 9
+  },
+  {
+    "bytes": 44952,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-28",
+    "nct_id": "NCT05212363",
+    "sha256": "140c08fdb1752ec8c7e34c4f51b2f835609190d4c4d0e032dfc09b18ff824ae7",
+    "versions": 4
+  },
+  {
+    "bytes": 31133,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-14",
+    "nct_id": "NCT05193370",
+    "sha256": "ad1c6a6dbb6d637aea5be3a5efc3ad15a9bbce08bae15a077ac9e8418ebb0ad7",
+    "versions": 3
+  },
+  {
+    "bytes": 20830,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-24",
+    "nct_id": "NCT05204030",
+    "sha256": "55ff37f916c268ff98f8189c8458f3af27f45c6713e1ae16c770410cd320fa55",
+    "versions": 3
+  },
+  {
+    "bytes": 12968,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-11",
+    "nct_id": "NCT05184972",
+    "sha256": "2022439dae56524a681e8698be767296a8e2216ec6960c09ea38aebe70dc6d84",
+    "versions": 4
+  },
+  {
+    "bytes": 10086,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-28",
+    "nct_id": "NCT05212896",
+    "sha256": "476bd114add50235464be842c04847d3b87041560c9de6144bd6133f1cf069e3",
+    "versions": 1
+  },
+  {
+    "bytes": 18360,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-26",
+    "nct_id": "NCT05207501",
+    "sha256": "ab2d9282478cc60a9fc2e297344e42e8556027d6cb0788f391cd33eefdc6d1ef",
+    "versions": 3
+  },
+  {
+    "bytes": 9341,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-21",
+    "nct_id": "NCT05202639",
+    "sha256": "07d793fd663b49c03cef9da0313616211a61ace469436d8759ae583d10238fec",
+    "versions": 2
+  },
+  {
+    "bytes": 7180,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-12",
+    "nct_id": "NCT05189431",
+    "sha256": "5cdee3912f2021befa996535726610977a7bd37050f42e12ba6c927290ca1e74",
+    "versions": 1
+  },
+  {
+    "bytes": 70326,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-14",
+    "nct_id": "NCT05192486",
+    "sha256": "678d2349d7514103fcd4ccfd62cec6cb9957b28d9e11911429a043f72bbb6d36",
+    "versions": 10
+  },
+  {
+    "bytes": 27889,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-06",
+    "nct_id": "NCT05180344",
+    "sha256": "e8e409069f5ff2806e4873db2e81d95efcf752912fb3824410a6866c3039153d",
+    "versions": 8
+  },
+  {
+    "bytes": 8124,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-21",
+    "nct_id": "NCT05201131",
+    "sha256": "cd8d67b63e9281a9e54124e09f46c262f039628f1ff34c820aebf03cae79bb86",
+    "versions": 2
+  },
+  {
+    "bytes": 15076,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-27",
+    "nct_id": "NCT05210309",
+    "sha256": "ab1220e4dae8437eca88cdb71a5309e08d4b3c14c1c783c058be0ccbe722c4d5",
+    "versions": 3
+  },
+  {
+    "bytes": 190757,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-24",
+    "nct_id": "NCT05204927",
+    "sha256": "277532797db5a5bd239855df29169a027399d20295c31d72ffdbd2230bd5fe0a",
+    "versions": 26
+  },
+  {
+    "bytes": 14179,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-14",
+    "nct_id": "NCT05193045",
+    "sha256": "8b5f2de91093647836913fa82ef5a2ba29e8276ef870c179af0d3925e99a0121",
+    "versions": 2
+  },
+  {
+    "bytes": 15919,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-27",
+    "nct_id": "NCT05210660",
+    "sha256": "66b82760334cc905c4fc8818914733a890326f9327777b0802d3d6b5e68bd13d",
+    "versions": 2
+  },
+  {
+    "bytes": 6857,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-21",
+    "nct_id": "NCT05201365",
+    "sha256": "680f46bc1b50825840cb3db0be0b96e50fed4e90bda624e28066089366ca419b",
+    "versions": 1
+  },
+  {
+    "bytes": 6171,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-11",
+    "nct_id": "NCT05187390",
+    "sha256": "fc0b6203a501025ad8b2de16d806b8a686040f82e8c5fbfdd2e9284b74fd31a1",
+    "versions": 1
+  },
+  {
+    "bytes": 14039,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-12",
+    "nct_id": "NCT05187949",
+    "sha256": "1fd40086da211e6de40b57848c45cf7d62098168c250e509e12146c440cbc7f3",
+    "versions": 3
+  },
+  {
+    "bytes": 175072,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-04",
+    "nct_id": "NCT05176639",
+    "sha256": "10b78abfab49eb817ae812ed29715712aadfb73e33ae7d2d56f2b85155a7c017",
+    "versions": 28
+  },
+  {
+    "bytes": 30265,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-18",
+    "nct_id": "NCT05194202",
+    "sha256": "cef37ee1fe3c9da827d1e155b76859bb96ed8f5c19de99f64c11cbdb85bbd4c3",
+    "versions": 6
+  },
+  {
+    "bytes": 43767,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-25",
+    "nct_id": "NCT05205460",
+    "sha256": "049839193ee0ef2387f496beaf6ae47a6ddbf36cd38f1671a2458d9dcea4cceb",
+    "versions": 6
+  },
+  {
+    "bytes": 11064,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-26",
+    "nct_id": "NCT05207488",
+    "sha256": "9a4b421740b979b82f362f68701a248c5f995d33a4e4bd2d4a2849eda7241ef1",
+    "versions": 2
+  },
+  {
+    "bytes": 37082,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-20",
+    "nct_id": "NCT05198518",
+    "sha256": "176dd29bcb4cb887c17c876b77c97f074546e27af77404c369ef76035f06f440",
+    "versions": 6
+  },
+  {
+    "bytes": 18943,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-24",
+    "nct_id": "NCT05204485",
+    "sha256": "ab9fcb526323da6b57d9648c07c23f5a939c6e9b7f0e3d567726c339da963c46",
+    "versions": 4
+  },
+  {
+    "bytes": 35703,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-10",
+    "nct_id": "NCT05182463",
+    "sha256": "7f2c23a8bd05a7c3f80021a4eaf484d63aa81d9b02c73d107c9cc1f34808280b",
+    "versions": 3
+  },
+  {
+    "bytes": 48675,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-04",
+    "nct_id": "NCT05176561",
+    "sha256": "dd346b62cc7a486cedd3995f5f48a8b2353b0e78561af50a7e1a9ad7bff8096f",
+    "versions": 8
+  },
+  {
+    "bytes": 54378,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-11",
+    "nct_id": "NCT05184062",
+    "sha256": "d70d5fce5147b0636e5587800bf8c42aba5a93cbbbae5414ddc96379aaac1d06",
+    "versions": 8
+  },
+  {
+    "bytes": 7752,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-11",
+    "nct_id": "NCT05185869",
+    "sha256": "177971eea7593b0a85105955ea6b20b412f48753496f242d4f056d15725d298e",
+    "versions": 1
+  },
+  {
+    "bytes": 59846,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-19",
+    "nct_id": "NCT05195970",
+    "sha256": "5e181ad3809a54c58f994cc10e4596ecf4e2938ebc9fc1dac161c052a7db022d",
+    "versions": 9
+  },
+  {
+    "bytes": 10358,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-19",
+    "nct_id": "NCT05196295",
+    "sha256": "c821fb3831d32039823fbd67fbc83a6b104ba81b8e88f9b3cdfd4c812ce7d516",
+    "versions": 2
+  },
+  {
+    "bytes": 39024,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-12",
+    "nct_id": "NCT05188664",
+    "sha256": "19a11b9894727f4cefb831ae4876d229709e674becc3a3039da1a1f504d3982a",
+    "versions": 7
+  },
+  {
+    "bytes": 17157,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-27",
+    "nct_id": "NCT05210777",
+    "sha256": "e44058f868e2cf4dcedfd627689363fbcad34a0b7f0891c292f5ee6ab4aeae1d",
+    "versions": 3
+  },
+  {
+    "bytes": 19473,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-11",
+    "nct_id": "NCT05184855",
+    "sha256": "98daef362524180c41ad07e68cb64ff4fab1191fdab148a412eafb32d02f038c",
+    "versions": 2
+  },
+  {
+    "bytes": 9610,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-14",
+    "nct_id": "NCT05192967",
+    "sha256": "d545d45e3e8f86103a002ed8c40cb14bf028d801013297b2bb1918824a6ffde4",
+    "versions": 1
+  },
+  {
+    "bytes": 18139,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-11",
+    "nct_id": "NCT05187195",
+    "sha256": "78f16467413294fa0ae9b7faca8cbcc2ecbbb6982875d02fe4c4eca6cbaccc9b",
+    "versions": 3
+  },
+  {
+    "bytes": 24557,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-31",
+    "nct_id": "NCT05216497",
+    "sha256": "a6728d0ef64b452f564bfe41831fbfe36ab46267d6e0a47b350edffd0d43a303",
+    "versions": 3
+  },
+  {
+    "bytes": 12820,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-18",
+    "nct_id": "NCT05193799",
+    "sha256": "e98b2c38145b184a4bcd0ad8456f0f45f640fd2d99399c3cf28ff77ed08a7ae3",
+    "versions": 3
+  },
+  {
+    "bytes": 11903,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-04",
+    "nct_id": "NCT05176834",
+    "sha256": "9167cc157445494214501759475f04dc045382000be4efc573a9bd613c95f58c",
+    "versions": 2
+  },
+  {
+    "bytes": 23304,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-28",
+    "nct_id": "NCT05212376",
+    "sha256": "7481f94f5229aa7920659c1ec7aa7adf7f595bdc4715723d8a940b1fcfe305f4",
+    "versions": 4
+  },
+  {
+    "bytes": 7810,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-05",
+    "nct_id": "NCT05179707",
+    "sha256": "767bf366afe4affa39ebd9ad3af53f35bb3e92c14a8149a89e09309c68efe7e4",
+    "versions": 2
+  },
+  {
+    "bytes": 10271,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-13",
+    "nct_id": "NCT05191147",
+    "sha256": "01be1617d4fc47742984274abde9b79a4613fbca43cafe1a7f7c74f71aa436e3",
+    "versions": 2
+  },
+  {
+    "bytes": 42682,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-12",
+    "nct_id": "NCT05189483",
+    "sha256": "72c9251a7e50fb392adecc6d38b6382bc6799764db9deeed642af339a6148f2e",
+    "versions": 7
+  },
+  {
+    "bytes": 57074,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-24",
+    "nct_id": "NCT05204147",
+    "sha256": "c3dcf1b7d47749a0406db6b01ffa0ad756468470817917c9e25ab45076981747",
+    "versions": 11
+  },
+  {
+    "bytes": 7105,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-06",
+    "nct_id": "NCT05181397",
+    "sha256": "377f73c6f46ceba6eac8d2e6848f15d1648040b09d85bfa4dc68bc6154751f19",
+    "versions": 1
+  },
+  {
+    "bytes": 5705,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-26",
+    "nct_id": "NCT05208398",
+    "sha256": "bf72cb580c3e7879e61411b5cc5c0b46eb69d673a4d6506b1d56be6ddc227c94",
+    "versions": 1
+  },
+  {
+    "bytes": 58114,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-12",
+    "nct_id": "NCT05188521",
+    "sha256": "fa2168acebe1c2a024f8dd4bf4c07b65e6345da90c0363421b780e27f4b865cd",
+    "versions": 7
+  },
+  {
+    "bytes": 74667,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-11",
+    "nct_id": "NCT05184569",
+    "sha256": "dd5562bfda0eedaa5aa98013eda064d8018accc49b08da6b5413477f714c46be",
+    "versions": 9
+  },
+  {
+    "bytes": 8663,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-12",
+    "nct_id": "NCT05187559",
+    "sha256": "c7315900ec30cd277b350e73de5f16e0e07ba3ee993ede5a1b1d8bc8f73582fe",
+    "versions": 1
+  },
+  {
+    "bytes": 17889,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-19",
+    "nct_id": "NCT05196906",
+    "sha256": "cf91d4e539fb16501b884799d9774878f32d96b280facf7da70cf5e36e1d5ef1",
+    "versions": 4
+  },
+  {
+    "bytes": 24648,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-19",
+    "nct_id": "NCT05195788",
+    "sha256": "2fbf41201e5e0bda5efa4420352d8846f255a90fe6e014ab6c7dc9306d995dce",
+    "versions": 4
+  },
+  {
+    "bytes": 9879,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-27",
+    "nct_id": "NCT05209906",
+    "sha256": "53a631cbe300792a0266c706bb61e5e15632cd894200b1d35045bbae9c64c699",
+    "versions": 2
+  },
+  {
+    "bytes": 13669,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-04",
+    "nct_id": "NCT05177575",
+    "sha256": "de4c4fa7d8cc54759364e3deebd157de6cb4cf948beba8c13905e33a0cc4f4dd",
+    "versions": 4
+  },
+  {
+    "bytes": 34834,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-27",
+    "nct_id": "NCT05211440",
+    "sha256": "8d23578c6ad1ba31ab33284dfcf42bc2a6ad1229694e72d7a35edfcd2bd19323",
+    "versions": 4
+  },
+  {
+    "bytes": 50363,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-04",
+    "nct_id": "NCT05177107",
+    "sha256": "bf93f7d7da662bac145499221275bad6f0d723e6691feefb896e57ff3d201814",
+    "versions": 10
+  },
+  {
+    "bytes": 8355,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-26",
+    "nct_id": "NCT05209321",
+    "sha256": "f2431daaa84df96bf7195479eef751878a4687563eab1cbaf6202d399bcae4fb",
+    "versions": 2
+  },
+  {
+    "bytes": 16120,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-21",
+    "nct_id": "NCT05201378",
+    "sha256": "540e56bb4e4b8609bfa8486e9b6eb87363123a96474288a504dd9f6b2b9eb3f5",
+    "versions": 3
+  },
+  {
+    "bytes": 35165,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-18",
+    "nct_id": "NCT05194267",
+    "sha256": "c5a657c009ee231320db35924219c93d361ae8b3380fae6e22e92b53cbec536b",
+    "versions": 8
+  },
+  {
+    "bytes": 29059,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-03",
+    "nct_id": "NCT05175443",
+    "sha256": "887e636243384e1b3d091813df900fa707db1dd56f1051219b6cc3e7318878c8",
+    "versions": 6
+  },
+  {
+    "bytes": 11409,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-28",
+    "nct_id": "NCT05213819",
+    "sha256": "ab1f4990132b1d14213fc289beedf792ed1f709a5473bf45df8650d2c0199684",
+    "versions": 1
+  },
+  {
+    "bytes": 9975,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-06",
+    "nct_id": "NCT05181215",
+    "sha256": "24eb45851e98e484bc121135529752304125bf9875816372e07b59c4fc05554b",
+    "versions": 1
+  },
+  {
+    "bytes": 19357,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-06",
+    "nct_id": "NCT05180435",
+    "sha256": "32ad054c4ceab2da3ec56a19884faa8b44ae5ac7870e244f7ff9519fae0ba553",
+    "versions": 5
+  },
+  {
+    "bytes": 16519,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-13",
+    "nct_id": "NCT05190250",
+    "sha256": "ab21f5abfed53898ac7fef05a4007e719b547202ce5cc50d5363d74d9126e469",
+    "versions": 1
+  },
+  {
+    "bytes": 1223782,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-27",
+    "nct_id": "NCT05211323",
+    "sha256": "63938019c2fc592bceab2ae52b931d09fa7f7e71dcb8a4b2e27cb59114c5a996",
+    "versions": 118
+  },
+  {
+    "bytes": 8746,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-06",
+    "nct_id": "NCT05181150",
+    "sha256": "a0dd01ab7b5ab1af1fdd1f45ef9aabc0beb2f6a0d79aff97fec3a32329a04681",
+    "versions": 2
+  },
+  {
+    "bytes": 9840,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-12",
+    "nct_id": "NCT05187741",
+    "sha256": "a495f545b5a2485e7ba4511d4194e67e3735872142720982e01d8e977aded79c",
+    "versions": 2
+  },
+  {
+    "bytes": 23698,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-03",
+    "nct_id": "NCT05175261",
+    "sha256": "95156ad6075b069f21c37acfb61d0d3d4819bff834abe031ad22fab92e53606c",
+    "versions": 5
+  },
+  {
+    "bytes": 9450,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-21",
+    "nct_id": "NCT05201326",
+    "sha256": "fa3ceaaa9f659ac8f4927d2c64881a908b1dc15fca17d22afd423e1aa869282c",
+    "versions": 1
+  },
+  {
+    "bytes": 25081,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-05",
+    "nct_id": "NCT05179863",
+    "sha256": "f83d88b1f0e7e7122d996982e5b5a5575ae1c25e5cafab6cf8af4b3cf0bdff50",
+    "versions": 5
+  },
+  {
+    "bytes": 5527,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-21",
+    "nct_id": "NCT05202444",
+    "sha256": "9ae721b14ee829234d226912e58ebf34be5279f146943db2d0c67fa0edb08959",
+    "versions": 1
+  },
+  {
+    "bytes": 27588,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-31",
+    "nct_id": "NCT05215457",
+    "sha256": "52f9cebc12b73b04fb2078b294b15f4024b70b97164ce8844ed52f5bbbc8f146",
+    "versions": 5
+  },
+  {
+    "bytes": 18165,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-06",
+    "nct_id": "NCT05181696",
+    "sha256": "626a1f9b7111b69d79a8b17e8017affe9efd1b62fe8e28670fab21f9ad025dc1",
+    "versions": 4
+  },
+  {
+    "bytes": 6825,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-11",
+    "nct_id": "NCT05184751",
+    "sha256": "09fddd7a5450dda398673cdd4f58af0bc0e6bc3d0f4978bf4fef7e0b2981358f",
+    "versions": 2
+  },
+  {
+    "bytes": 27577,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-31",
+    "nct_id": "NCT05216445",
+    "sha256": "1a998df2e250aecb1da6796821ebc8b737092dafccc79dc2e80191a215345a0d",
+    "versions": 4
+  },
+  {
+    "bytes": 7660,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-19",
+    "nct_id": "NCT05196282",
+    "sha256": "4118002e98bb38bb2de35d44e961db3ab0b3f8d0cece98ab28e33afa6a12acc6",
+    "versions": 1
+  },
+  {
+    "bytes": 11316,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-18",
+    "nct_id": "NCT05193747",
+    "sha256": "eb304395c1e8a7cc85211152413186d139f39a70e03669e74077a8626fed5430",
+    "versions": 2
+  },
+  {
+    "bytes": 8667,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-24",
+    "nct_id": "NCT05203094",
+    "sha256": "5bd52c37bbe75da1501c3781ecec9fe17e845a41e301adfda6b29ea793620c35",
+    "versions": 2
+  },
+  {
+    "bytes": 26732,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-24",
+    "nct_id": "NCT05203276",
+    "sha256": "2e34ba56500babce3b24956c10ac6bbbe4d0b0cb818d0efa060ccfe9ccc9c0db",
+    "versions": 3
+  },
+  {
+    "bytes": 6772,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-11",
+    "nct_id": "NCT05186792",
+    "sha256": "deb963887dfd88f36b655fde5b99254f606b29eedd9dc6c9cec96162a23cdf91",
+    "versions": 1
+  },
+  {
+    "bytes": 13829,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-31",
+    "nct_id": "NCT05215990",
+    "sha256": "369c01a792fca35d3fd421a7045f63b466dce7ab45655ae176bf233f7c11de4f",
+    "versions": 2
+  },
+  {
+    "bytes": 12387,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-25",
+    "nct_id": "NCT05205642",
+    "sha256": "732e6f84053ee934dcc11e5a24b46f266e80c5375ba37b3806db5c20f0cd45e2",
+    "versions": 1
+  },
+  {
+    "bytes": 54126,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-27",
+    "nct_id": "NCT05210101",
+    "sha256": "08c2bb22b4809faa41c72b23f8c1399a90ac14ba175c0ccce809a96a87b63940",
+    "versions": 6
+  },
+  {
+    "bytes": 137771,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-20",
+    "nct_id": "NCT05198843",
+    "sha256": "2b2c33d7390a2cedf19eea496c6426c61ee77d8fcd0f179f7071948c59a486a9",
+    "versions": 16
+  },
+  {
+    "bytes": 7064,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-11",
+    "nct_id": "NCT05185596",
+    "sha256": "f075d0982e882d97803480ba1fe98bcf43d4685c8b68c1a600155be5ec44d1dd",
+    "versions": 1
+  },
+  {
+    "bytes": 16918,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-12",
+    "nct_id": "NCT05188872",
+    "sha256": "7dc4e3da50f46b1ad7cf8d7cc998e19e6584a9be3937c5de240dfdfa90e31dd2",
+    "versions": 4
+  },
+  {
+    "bytes": 152003,
+    "cohort": "2022-01",
+    "first_post_roster": "2022-01-18",
+    "nct_id": "NCT05194345",
+    "sha256": "914563785e21639ce1038d478a6c551a529e6f365a6bd708794963af31f7fa1f",
+    "versions": 7
+  }
+]

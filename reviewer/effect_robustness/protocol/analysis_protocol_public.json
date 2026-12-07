@@ -1,0 +1,64 @@
+{
+  "id": "R51-SR1-EFFECT-v1",
+  "locked_at_utc": "2026-12-07 09:52:09 UTC",
+  "status": "FROZEN BEFORE NEW DERIVED ANALYSES",
+  "epistemic_status": "Retrospective, pre-computation analysis plan informed by the already published 11/52 and 0.0339904856 pp summaries. This is not prospective preregistration or an independently selected validation sample.",
+  "parent": "16b Carbon n / VAPHA R51-EP3; no changes to that frozen scientific/editorial source",
+  "input_manifest_sha256": "07926a7886a287d306110431757766f92ad7e86d9d5c5c54f823a5097e4857e4",
+  "input_manifest": "provenance/public_input_manifest.json",
+  "known_results_seen_before_lock": [
+    "26 electricity cohorts, 52 metric/cohort paths, 14954 cohort-generator instances",
+    "All-three common-certificate loss occurs in 11/52 paths with mean0.0339904856 pp; maximum0.2716208911 pp",
+    "No loss/opposition at50% among48 common all-three certificates",
+    "Pair comparison16/52, mean0.0608340963 pp; no opposite-side certificates",
+    "Original direct-edit reachability and model-loss coverage outputs, first rows/schema and README inspected for inventory"
+  ],
+  "admitted_inputs": {
+    "primary_record_labels": "inputs/eia_ledger.csv.gz; uncompressed hash e1918a1c7b19d43966c50e30794e59d617120f5d732e1bacf8f55435d7790b9b; lags0,1,3",
+    "intermediate_record_labels": "inputs/eia_intermediate_ledger.csv.gz; uncompressed hash1535b6bc4bf53f92c73679f6783e16d5a11143aac03ddc57d66ad59223030133; lag2",
+    "existing_comparators": "Exact EIA primary cards, vintage aggregates, intermediate geometry and coverage, compact replay inputs/expected outputs.",
+    "source_admission": "Accept only exact recorded cohort/key/weight/technology matches; no new filtering, fuzzy joining, imputation, case recoding or raw-source acquisition in this protocol."
+  },
+  "scope_and_units": [
+    "Keep all26 frozen cohorts and both count and baseline-MW metrics. A path is cohort x metric; the two metrics share records, and horizons/cohorts/readout months overlap.",
+    "The estimand is the recorded in-horizon operation event under the existing formal completion set. No physical delivery, financial loss, human decision error or probability is identified.",
+    "Threshold lengths are measured exactly in [0,1], reported as percentage points of that scale. Path incidence and length summaries are distinct quantities.",
+    "50% is the already declared illustrative portfolio target, not an externally established policy rule. Existing51.8% and56% figure thresholds remain retrospectively selected illustrations, never new validation thresholds."
+  ],
+  "primary_reproduction": [
+    "Independently rebuild all104 cohort x lag bounds for each metric from record labels and frozen baseline weights; reconcile156 primary cards and52 new lag2 pairs against exact archived fractions.",
+    "Independently partition [0,1] at all four-readout endpoints. Apply positive iff L>=t; negative iff U<t; unresolved otherwise. Evaluate each (a,b] cell by its right endpoint, with t=0 checked separately.",
+    "Main reference: common certified side at all original lags0,1,3. Intermediate loss: same thresholds unresolved at lag2. Separately retain the pair reference lags1,3. Keep opposite-side changes separate from loss.",
+    "Compare exact domain lengths,50% states and existing counts to the archived geometry. Run the supplied compact replay separately into a new reference_replay directory."
+  ],
+  "primary_new_summaries": [
+    "For each of52 paths report all four bounds, all common/loss/opposite interval components with exact endpoints and lower-exclusive/upper-inclusive convention, full-range loss length and conditional loss/common-domain ratio.",
+    "Report incidence, unconditioned mean, affected-only mean/median/type7 IQR/min/max, total path-domain length and concentration in largest1 and3 paths, separately for count, MW and combined equal-path summaries. Always retain zero-loss paths in unconditional summaries.",
+    "Report all affected intervals and their distance (infimum, in percentage points) from50%, whether50% belongs, and their union across paths. The union is a geometric support set, not an event rate.",
+    "Produce a prespecified mechanical5-percentage-point threshold display grid from0% to100%, plus the three previously used illustrative thresholds50%,51.8%,56%. No grid point is claimed to be a policy threshold and the exact full-domain analysis is primary.",
+    "For every affected path report baseline N/W, unknown count/MW at every lag, and loss length times its fixed denominator as an equivalent numerator-scale width. This is not lost capacity or monetary impact.",
+    "Report actual label-transition counts and baseline MW by cohort and technology for lag1-to2 and2-to3; list all off-endpoint excursions. Aggregate repeated cohort-record exposure separately from distinct generator identities and disclose capacity variation across repeated baseline appearances.",
+    "Report retained certificates and absence of reversals at50% with exact denominators; state explicitly where the empirical update added no target-specific decision change."
+  ],
+  "robustness_and_generalization": [
+    "Report all results by metric, horizon3/6/12, baseline calendar year, and intermediate reporting month. No stratum is selected after inspecting effect size.",
+    "Prespecified time block: original lag3 readout before2026-01 versus2026-01 or later. Report both blocks and their shared generator identities. This is retrospective transport sensitivity, not prospective external validation.",
+    "If support permits, create a separately labelled identity-purged later block by excluding from later cohorts every generator key present in the earlier block. Freeze the remaining baseline groups/weights across all four readouts; report empty/zero-weight groups explicitly. This changes the subpopulation and does not validate national performance.",
+    "For each horizon report held-group and complementary-group summaries, and generator overlap between horizons. No independent-cohort inference or fitted model performance is claimed.",
+    "For every recorded baseline technology, report technology-specific fixed-subportfolio summaries and leave-one-technology-out recomputations across cohorts. Preserve missing technology as its original category. Include every nonempty count/positive-MW group, with support sizes; no effect-driven size cutoff. These are exploratory estimand sensitivities, not independent trials.",
+    "Any new historical out-of-window dataset from the institutional workstream requires a separately frozen admission amendment before its outcomes are calculated. Never mix it silently into the52 existing paths."
+  ],
+  "statistics_and_interpretation": [
+    "Use fractions for bounds, interval geometry and sums; display decimals only at export. Type7 linear interpolation for descriptive quantiles is explicitly documented.",
+    "No p-values, bootstrap confidence intervals, causal claims or sampling-error estimates; overlapping cohorts and shared months prevent an unqualified independent-sample interpretation.",
+    "No new weighted composite score. Count and MW remain separate, with equal-path combined summaries labelled as such.",
+    "Updating implications are conditional: dated reassessment and threshold proximity can identify when evidence changes; actual preferred update frequency, acquisition costs, stakes and user thresholds are not measured. Do not infer economic benefits or an optimal update policy."
+  ],
+  "deliverables_and_privacy": [
+    "Write code, source hashes, CSV tables, an English technical report and Arabic findings summary; retain all zero and negative results.",
+    "This module contains EIA record labels and aggregates only. It contains no clinical contact data or private cloud locators; original label bytes and hashes are preserved.",
+    "Preserve original archives and R51-EP3. Any amendment is a new dated file referencing this protocol hash; do not overwrite this protocol after lock."
+  ],
+  "public_transcription_of_frozen_protocol_sha256": "90ce0ca8948f405c404578ca6eebf84b4375f2094b21321ffa8a2fd721f49fc2",
+  "public_transcription_note": "Publication copy: file locations normalized to this self-contained module; analysis plan and locked time unchanged. Original frozen protocol hash retained above."
+}

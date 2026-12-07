@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "transition_cells": 702,
+  "budget_cells": 1593,
+  "exhaustive_cardinality_checks": 2462,
+  "recheck_cells": 26,
+  "baseline_windows_instances": 14954,
+  "raw_hash_counts": {
+    "eia": 0,
+    "uk": 0,
+    "gem": 0
+  },
+  "raw_extraction": "Inherited R15/R17/R13; not independently recoded in this release",
+  "scope": "arithmetic and identity check, not actual information-retrieval validation"
+}

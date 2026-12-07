@@ -1,0 +1,114 @@
+[
+  {
+    "nct_id": "NCT03796676",
+    "cohort": "2019-01",
+    "version": 28,
+    "history_date": "2021-03-18",
+    "reviewNotPassed": true,
+    "unposted_event_count": 1
+  },
+  {
+    "nct_id": "NCT03800979",
+    "cohort": "2019-01",
+    "version": 5,
+    "history_date": "2022-01-23",
+    "reviewNotPassed": true,
+    "unposted_event_count": 1
+  },
+  {
+    "nct_id": "NCT03801369",
+    "cohort": "2019-01",
+    "version": 13,
+    "history_date": "2025-10-22",
+    "reviewNotPassed": true,
+    "unposted_event_count": 1
+  },
+  {
+    "nct_id": "NCT03808558",
+    "cohort": "2019-01",
+    "version": 14,
+    "history_date": "2026-04-03",
+    "reviewNotPassed": true,
+    "unposted_event_count": 1
+  },
+  {
+    "nct_id": "NCT03818191",
+    "cohort": "2019-01",
+    "version": 12,
+    "history_date": "2024-10-25",
+    "reviewNotPassed": true,
+    "unposted_event_count": 1
+  },
+  {
+    "nct_id": "NCT05186818",
+    "cohort": "2022-01",
+    "version": 34,
+    "history_date": "2026-01-15",
+    "reviewNotPassed": true,
+    "unposted_event_count": 1
+  },
+  {
+    "nct_id": "NCT05191472",
+    "cohort": "2022-01",
+    "version": 6,
+    "history_date": "2024-12-16",
+    "reviewNotPassed": true,
+    "unposted_event_count": 1
+  },
+  {
+    "nct_id": "NCT05198518",
+    "cohort": "2022-01",
+    "version": 4,
+    "history_date": "2025-03-19",
+    "reviewNotPassed": true,
+    "unposted_event_count": 1
+  },
+  {
+    "nct_id": "NCT05198843",
+    "cohort": "2022-01",
+    "version": 13,
+    "history_date": "2024-04-24",
+    "reviewNotPassed": true,
+    "unposted_event_count": 1
+  },
+  {
+    "nct_id": "NCT05210101",
+    "cohort": "2022-01",
+    "version": 2,
+    "history_date": "2024-04-20",
+    "reviewNotPassed": true,
+    "unposted_event_count": 1
+  },
+  {
+    "nct_id": "NCT05210101",
+    "cohort": "2022-01",
+    "version": 3,
+    "history_date": "2024-06-27",
+    "reviewNotPassed": true,
+    "unposted_event_count": 1
+  },
+  {
+    "nct_id": "NCT05210101",
+    "cohort": "2022-01",
+    "version": 4,
+    "history_date": "2024-07-23",
+    "reviewNotPassed": true,
+    "unposted_event_count": 1
+  },
+  {
+    "nct_id": "NCT05212363",
+    "cohort": "2022-01",
+    "version": 2,
+    "history_date": "2023-11-20",
+    "reviewNotPassed": true,
+    "unposted_event_count": 1
+  },
+  {
+    "nct_id": "NCT05212363",
+    "cohort": "2022-01",
+    "version": 3,
+    "history_date": "2024-04-03",
+    "reviewNotPassed": true,
+    "unposted_event_count": 1
+  }
+]

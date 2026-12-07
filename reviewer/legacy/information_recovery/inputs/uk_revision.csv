@@ -1,0 +1,657 @@
+from_year,to_year,id,category,department,old_day,new_day,matched,revision_days,lead_bin
+2021,2022,BEIS_0001_1617-Q2,Infrastructure and Construction,BEIS,738245.0,738245.0,True,0.0,1_365
+2021,2022,BEIS_0005_1920-Q4,ICT,BEIS,742031.0,742031.0,True,0.0,over_730
+2021,2022,BEIS_0006_2021-Q3,Government Transformation and Service Delivery,BEIS,737941.0,738245.0,True,304.0,1_365
+2021,2022,BEIS_0007_2021-Q3,Infrastructure and Construction,BEIS,740538.0,740538.0,True,0.0,over_730
+2021,2022,BEIS_0008_2021-Q3,Infrastructure and Construction,BEIS,739922.0,740944.0,True,1022.0,over_730
+2021,2022,BEIS_0009_2021-Q3,Infrastructure and Construction,BEIS,740335.0,741465.0,True,1130.0,over_730
+2021,2022,BEIS_0010_2021-Q3,Infrastructure and Construction,BEIS,741258.0,,False,,over_730
+2021,2022,BEIS_0011_2021-Q4,Government Transformation and Service Delivery,BEIS,738245.0,738638.0,True,393.0,1_365
+2021,2022,BEIS_0012_2021-Q4,Government Transformation and Service Delivery,BEIS,738610.0,738732.0,True,122.0,366_730
+2021,2022,BEIS_0013_2021-Q4,Infrastructure and Construction,BEIS,738245.0,739341.0,True,1096.0,1_365
+2021,2022,BEIS_0014_2021-Q4,Infrastructure and Construction,BEIS,741167.0,741167.0,True,0.0,over_730
+2021,2022,BEIS_0015_2021-Q4,Government Transformation and Service Delivery,BEIS,738520.0,738520.0,True,0.0,366_730
+2021,2022,BIS_0014_1415-Q3,Infrastructure and Construction,BEIS,738520.0,738520.0,True,0.0,366_730
+2021,2022,BIS_0015_1516-Q1,Government Transformation and Service Delivery,HMLR,740071.0,740071.0,True,0.0,over_730
+2021,2022,CO_0014_1516-Q2,Government Transformation and Service Delivery,CO,739706.0,739706.0,True,0.0,over_730
+2021,2022,CO_0015_1516-Q2,ICT,CO,737515.0,737515.0,True,0.0,past_or_due
+2021,2022,CO_0018_1617-Q3,Government Transformation and Service Delivery,CO,737515.0,,False,,past_or_due
+2021,2022,CO_0019_1617-Q4,ICT,CO,737515.0,,False,,past_or_due
+2021,2022,CO_0020_1718-Q4,Government Transformation and Service Delivery,CO,738610.0,738610.0,True,0.0,366_730
+2021,2022,CO_0022_1819-Q4,Government Transformation and Service Delivery,CO,737576.0,,False,,past_or_due
+2021,2022,CO_0023_1920-Q1,Government Transformation and Service Delivery,CO,738245.0,738245.0,True,0.0,1_365
+2021,2022,CO_0024_2021-Q2,Government Transformation and Service Delivery,CO,739159.0,739159.0,True,0.0,over_730
+2021,2022,CO_0025_2021-Q3,Government Transformation and Service Delivery,CO,739251.0,739251.0,True,0.0,over_730
+2021,2022,CO_0026_2021-Q3,Government Transformation and Service Delivery,CO,738610.0,738610.0,True,0.0,366_730
+2021,2022,CO_0028_2021-Q4,Government Transformation and Service Delivery,CO,738610.0,738610.0,True,0.0,366_730
+2021,2022,CO_0029_2021-Q4,Government Transformation and Service Delivery,CO,738764.0,739068.0,True,304.0,over_730
+2021,2022,DCMS_0008_1516-Q4,Infrastructure and Construction,DCMS,738610.0,738610.0,True,0.0,366_730
+2021,2022,DCMS_0009_1516-Q4,Infrastructure and Construction,DCMS,738156.0,,False,,1_365
+2021,2022,DCMS_0010_1718-Q3,Infrastructure and Construction,DCMS,738155.0,738155.0,True,0.0,1_365
+2021,2022,DCMS_0011_1718-Q3,Infrastructure and Construction,DCMS,738245.0,738610.0,True,365.0,1_365
+2021,2022,DCMS_0012_1819-Q2,Infrastructure and Construction,DCMS,738610.0,738610.0,True,0.0,366_730
+2021,2022,DCMS_0013_1819-Q3,Government Transformation and Service Delivery,DCMS,738917.0,738917.0,True,0.0,over_730
+2021,2022,DCMS_0014_1920-Q2,Infrastructure and Construction,DCMS,737911.0,,False,,1_365
+2021,2022,DCMS_0017_2021-Q2,Government Transformation and Service Delivery,DCMS,738610.0,738610.0,True,0.0,366_730
+2021,2022,DCMS_0018_2021-Q3,Infrastructure and Construction,DCMS,739980.0,739980.0,True,0.0,over_730
+2021,2022,DCMS_0019_2021-Q4,Infrastructure and Construction,DCMS,741442.0,741442.0,True,0.0,over_730
+2021,2022,DECC_0005_1112-Q1,Infrastructure and Construction,BEIS,745095.0,745095.0,True,0.0,over_730
+2021,2022,DECC_0010_1112-Q1,Infrastructure and Construction,BEIS,739432.0,739616.0,True,184.0,over_730
+2021,2022,DEFRA_0007_2021-Q1,Infrastructure and Construction,DEFRA,740893.0,743542.0,True,2649.0,over_730
+2021,2022,DEFRA_0008_2021-Q1,Government Transformation and Service Delivery,DEFRA,740712.0,740712.0,True,0.0,over_730
+2021,2022,DEFRA_0009_2021-Q3,Infrastructure and Construction,DEFRA,741442.0,741442.0,True,0.0,over_730
+2021,2022,DEFRA_0010_2021-Q3,Infrastructure and Construction,DEFRA,739177.0,739177.0,True,0.0,over_730
+2021,2022,DEFRA_0011_2021-Q3,Infrastructure and Construction,DEFRA,741086.0,741086.0,True,0.0,over_730
+2021,2022,DEFRA_0012_2021-Q3,Infrastructure and Construction,DEFRA,740814.0,741168.0,True,354.0,over_730
+2021,2022,DEFRA_0013_2021-Q4,Infrastructure and Construction,DEFRA,739341.0,739341.0,True,0.0,over_730
+2021,2022,DFE_0006_1415-Q3,Infrastructure and Construction,DFE,739307.0,739307.0,True,0.0,over_730
+2021,2022,DFE_0009_1617-Q2,Government Transformation and Service Delivery,DFE,737881.0,,False,,1_365
+2021,2022,DFE_0010_1819-Q1,Government Transformation and Service Delivery,DFE,738793.0,738793.0,True,0.0,over_730
+2021,2022,DFE_0013_1920-Q3,Government Transformation and Service Delivery,DFE,738428.0,739341.0,True,913.0,366_730
+2021,2022,DFE_0014_2021-Q2,Government Transformation and Service Delivery,DFE,739659.0,739659.0,True,0.0,over_730
+2021,2022,DFE_0015_2021-Q3,Infrastructure and Construction,DFE,739432.0,739432.0,True,0.0,over_730
+2021,2022,DFE_0016_2021-Q3,Government Transformation and Service Delivery,DFE,739617.0,739617.0,True,0.0,over_730
+2021,2022,DFE_0017_2021-Q3,Government Transformation and Service Delivery,DFE,738976.0,738976.0,True,0.0,over_730
+2021,2022,DFE_0018_2021-Q3,Infrastructure and Construction,DFE,742263.0,,True,,over_730
+2021,2022,DFE_0019_2021-Q3,Government Transformation and Service Delivery,DFE,739341.0,739341.0,True,0.0,over_730
+2021,2022,DFE_0020_2021-Q4,Government Transformation and Service Delivery,DFE,739098.0,739098.0,True,0.0,over_730
+2021,2022,DFID_0001_1112-Q1,Infrastructure and Construction,FCDO,739859.0,,False,,over_730
+2021,2022,DFT_0001_1112-Q1,Infrastructure and Construction,DFT,738654.0,738654.0,True,0.0,over_730
+2021,2022,DFT_0016_1112-Q1,Infrastructure and Construction,DFT,739981.0,,False,,over_730
+2021,2022,DFT_0022_1415-Q4,Infrastructure and Construction,DFT,740863.0,740863.0,True,0.0,over_730
+2021,2022,DFT_0024_1516-Q4,Infrastructure and Construction,DFT,742538.0,742538.0,True,0.0,over_730
+2021,2022,DFT_0026_1617-Q1,Infrastructure and Construction,DFT,739251.0,,False,,over_730
+2021,2022,DFT_0027_1617-Q1,Infrastructure and Construction,DFT,739251.0,739251.0,True,0.0,over_730
+2021,2022,DFT_0029_1617-Q1,Infrastructure and Construction,DFT,738033.0,,False,,1_365
+2021,2022,DFT_0031_1819-Q1,Infrastructure and Construction,DFT,739342.0,740233.0,True,891.0,over_730
+2021,2022,DFT_0033_1819-Q1,Infrastructure and Construction,DFT,739221.0,739221.0,True,0.0,over_730
+2021,2022,DFT_0034_1920-Q2,Infrastructure and Construction,DFT,740590.0,740559.0,True,-31.0,over_730
+2021,2022,DFT_0035_1920-Q3,Infrastructure and Construction,DFT,,,False,,missing
+2021,2022,DFT_0037_1920-Q3,Infrastructure and Construction,DFT,740559.0,745385.0,True,4826.0,over_730
+2021,2022,DFT_0038_1920-Q4,Infrastructure and Construction,DFT,741077.0,741364.0,True,287.0,over_730
+2021,2022,DFT_0039_2021-Q1,Infrastructure and Construction,DFT,744851.0,,False,,over_730
+2021,2022,DFT_0040_2021-Q1,Infrastructure and Construction,DFT,741046.0,741258.0,True,212.0,over_730
+2021,2022,DFT_0041_2021-Q1,Infrastructure and Construction,DFT,740346.0,,True,,over_730
+2021,2022,DFT_0042_2021-Q1,Infrastructure and Construction,DFT,745095.0,,True,,over_730
+2021,2022,DFT_0043_2021-Q2,Infrastructure and Construction,DFT,742354.0,742354.0,True,0.0,over_730
+2021,2022,DFT_0044_2021-Q2,Infrastructure and Construction,DFT,739432.0,740101.0,True,669.0,over_730
+2021,2022,DFT_0046_2021-Q2,Infrastructure and Construction,DFT,739495.0,739495.0,True,0.0,over_730
+2021,2022,DFT_0047_2021-Q3,Infrastructure and Construction,DFT,741167.0,741167.0,True,0.0,over_730
+2021,2022,DFT_0048_2021-Q3,Government Transformation and Service Delivery,DFT,739981.0,739981.0,True,0.0,over_730
+2021,2022,DFT_0049_2021-Q4,Infrastructure and Construction,DFT,741960.0,,False,,over_730
+2021,2022,DFT_0050_2021-Q4,Government Transformation and Service Delivery,DFT,738246.0,738444.0,True,198.0,366_730
+2021,2022,DHSC_0066_2021-Q2,Infrastructure and Construction,DHSC,741442.0,741442.0,True,0.0,over_730
+2021,2022,DHSC_0067_2021-Q3,ICT,DHSC,739190.0,739190.0,True,0.0,over_730
+2021,2022,DHSC_0068_2021-Q4,Government Transformation and Service Delivery,DHSC,738976.0,738976.0,True,0.0,over_730
+2021,2022,DOH_0017_1112-Q1,Infrastructure and Construction,DHSC,739432.0,739432.0,True,0.0,over_730
+2021,2022,DOH_0031_1314-Q1,Government Transformation and Service Delivery,DHSC,736844.0,,False,,past_or_due
+2021,2022,DOH_0062_1819-Q3,ICT,DHSC,738245.0,,False,,1_365
+2021,2022,DOH_0063_1819-Q3,ICT,DHSC,738610.0,738610.0,True,0.0,366_730
+2021,2022,DWP_0001_2021-Q3,Government Transformation and Service Delivery,DWP,738082.0,738103.0,True,21.0,1_365
+2021,2022,DWP_0009_1112-Q1,Government Transformation and Service Delivery,DWP,739251.0,739251.0,True,0.0,over_730
+2021,2022,DWP_0016_1213-Q2,Government Transformation and Service Delivery,DWP,737760.0,,False,,past_or_due
+2021,2022,DWP_0028_1819-Q3,Government Transformation and Service Delivery,DWP,,740710.0,True,,missing
+2021,2022,DWP_0029_2021-Q4,ICT,DWP,739341.0,739341.0,True,0.0,over_730
+2021,2022,FCO_0010_1617-Q3,ICT,FCDO,738763.0,738908.0,True,145.0,over_730
+2021,2022,FCO_0011_1718-Q3,Infrastructure and Construction,FCDO,738501.0,738501.0,True,0.0,366_730
+2021,2022,FCO_0012_1718-Q4,ICT,FCDO,738459.0,738459.0,True,0.0,366_730
+2021,2022,FCO_0013_1920-Q3,Infrastructure and Construction,FCDO,739586.0,,True,,over_730
+2021,2022,HMRC_0015_1617-Q1,Government Transformation and Service Delivery,HMRC,739706.0,739706.0,True,0.0,over_730
+2021,2022,HMRC_0017_1617-Q2,ICT,HMRC,739341.0,739342.0,True,1.0,over_730
+2021,2022,HMRC_0020_1819-Q3,ICT,HMRC,738336.0,738336.0,True,0.0,366_730
+2021,2022,HMRC_0022_2021-Q1,Government Transformation and Service Delivery,HMRC,737880.0,,False,,past_or_due
+2021,2022,HMRC_0023_2021-Q1,ICT,HMRC,737880.0,,False,,past_or_due
+2021,2022,HMRC_0024_2021-Q1,ICT,HMRC,737879.0,,False,,past_or_due
+2021,2022,HMRC_0025_2021-Q1,ICT,HMRC,738336.0,739616.0,True,1280.0,366_730
+2021,2022,HMRC_0026_2021-Q1,Government Transformation and Service Delivery,HMRC,738336.0,738336.0,True,0.0,366_730
+2021,2022,HMRC_0027_2021-Q2,Government Transformation and Service Delivery,HMRC,738610.0,739341.0,True,731.0,366_730
+2021,2022,HMRC_0028_2021-Q3,Government Transformation and Service Delivery,HMRC,738306.0,738306.0,True,0.0,366_730
+2021,2022,HMRC_0029_2021-Q3,Government Transformation and Service Delivery,HMRC,738520.0,738520.0,True,0.0,366_730
+2021,2022,HMT_0004_2021-Q2,Government Transformation and Service Delivery,HMT,739098.0,739098.0,True,0.0,over_730
+2021,2022,HO_0016_1213-Q1,Infrastructure and Construction,HO,739209.0,739981.0,True,772.0,over_730
+2021,2022,HO_0029_1314-Q4,ICT,HO,738092.0,738092.0,True,0.0,1_365
+2021,2022,HO_0031_1415-Q1,ICT,HO,738245.0,738640.0,True,395.0,1_365
+2021,2022,HO_0033_1415-Q3,ICT,HO,738245.0,739159.0,True,914.0,1_365
+2021,2022,HO_0036_1617-Q2,ICT,HO,738610.0,739616.0,True,1006.0,366_730
+2021,2022,HO_0039_1920-Q4,Government Transformation and Service Delivery,HO,739341.0,739341.0,True,0.0,over_730
+2021,2022,HO_0040_1920-Q4,Government Transformation and Service Delivery,HO,738978.0,738978.0,True,0.0,over_730
+2021,2022,HO_0041_2021-Q3,Government Transformation and Service Delivery,HO,738976.0,738976.0,True,0.0,over_730
+2021,2022,HO_0042_2021-Q3,Government Transformation and Service Delivery,HO,738977.0,738977.0,True,0.0,over_730
+2021,2022,HO_0043_2021-Q4,Government Transformation and Service Delivery,HO,739007.0,739098.0,True,91.0,over_730
+2021,2022,HO_0044_2021-Q4,Government Transformation and Service Delivery,HO,738245.0,738610.0,True,365.0,1_365
+2021,2022,MHCLG_0001_1920-Q3,Infrastructure and Construction,MHCLG,739736.0,740528.0,True,792.0,over_730
+2021,2022,MHCLG_0002_1920-Q4,Infrastructure and Construction,MHCLG,738336.0,738336.0,True,0.0,366_730
+2021,2022,MHCLG_0003_2021-Q2,Infrastructure and Construction,MHCLG,738610.0,740346.0,True,1736.0,366_730
+2021,2022,MHCLG_0004_2021-Q4,Infrastructure and Construction,MHCLG,740437.0,740437.0,True,0.0,over_730
+2021,2022,MHCLG_0005_2021-Q4,Infrastructure and Construction,MHCLG,,,True,,missing
+2021,2022,MOD_0001_1112-Q1,Military Capability,MOD,738976.0,738976.0,True,0.0,over_730
+2021,2022,MOD_0017_1112-Q1,Military Capability,MOD,738731.0,738701.0,True,-30.0,over_730
+2021,2022,MOD_0033_1112-Q1,Military Capability,MOD,739251.0,739251.0,True,0.0,over_730
+2021,2022,MOD_0038_1112-Q1,Military Capability,MOD,739371.0,,False,,over_730
+2021,2022,MOD_0047_1112-Q1,Military Capability,MOD,738976.0,738976.0,True,0.0,over_730
+2021,2022,MOD_0055_1112-Q1,Military Capability,MOD,743024.0,743024.0,True,0.0,over_730
+2021,2022,MOD_0076_1213-Q1,Military Capability,MOD,,,True,,missing
+2021,2022,MOD_0077_1213-Q1,Military Capability,MOD,741899.0,,False,,over_730
+2021,2022,MOD_0078_1213-Q1,Military Capability,MOD,740467.0,740467.0,True,0.0,over_730
+2021,2022,MOD_0079_1213-Q1,Military Capability,MOD,742993.0,747741.0,True,4748.0,over_730
+2021,2022,MOD_0080_1213-Q1,Military Capability,MOD,,,True,,missing
+2021,2022,MOD_0091_1415-Q3,Military Capability,MOD,739371.0,739371.0,True,0.0,over_730
+2021,2022,MOD_0100_1516-Q1,ICT,MOD,745460.0,745460.0,True,0.0,over_730
+2021,2022,MOD_0101_1516-Q1,ICT,MOD,737880.0,738610.0,True,730.0,past_or_due
+2021,2022,MOD_0104_1617-Q1,Military Capability,MOD,739768.0,739768.0,True,0.0,over_730
+2021,2022,MOD_0105_1617-Q1,Military Capability,MOD,743268.0,743268.0,True,0.0,over_730
+2021,2022,MOD_0106_1617-Q1,Military Capability,MOD,738977.0,738977.0,True,0.0,over_730
+2021,2022,MOD_0107_1617-Q1,Military Capability,MOD,744088.0,744088.0,True,0.0,over_730
+2021,2022,MOD_0109_1617-Q2,Military Capability,MOD,739335.0,,True,,over_730
+2021,2022,MOD_0110_1718-Q1,ICT,MOD,739950.0,739950.0,True,0.0,over_730
+2021,2022,MOD_0111_1718-Q1,Military Capability,MOD,,,True,,missing
+2021,2022,MOD_0112_1718-Q1,Military Capability,MOD,741228.0,740802.0,True,-426.0,over_730
+2021,2022,MOD_0114_1718-Q1,Military Capability,MOD,745185.0,745185.0,True,0.0,over_730
+2021,2022,MOD_0115_1718-Q2,Military Capability,MOD,742173.0,742263.0,True,90.0,over_730
+2021,2022,MOD_0116_1718-Q2,Military Capability,MOD,741197.0,741197.0,True,0.0,over_730
+2021,2022,MOD_0117_1718-Q2,Military Capability,MOD,739889.0,739889.0,True,0.0,over_730
+2021,2022,MOD_0118_1718-Q3,Military Capability,MOD,741897.0,741899.0,True,2.0,over_730
+2021,2022,MOD_0119_1920-Q2,Military Capability,MOD,739159.0,739159.0,True,0.0,over_730
+2021,2022,MOD_0120_2021-Q2,Military Capability,MOD,739797.0,740133.0,True,336.0,over_730
+2021,2022,MOD_0121_2021-Q4,Military Capability,MOD,741808.0,741808.0,True,0.0,over_730
+2021,2022,MOD_0122_2021-Q4,Military Capability,MOD,756052.0,756052.0,True,0.0,over_730
+2021,2022,MOD_0123_2021-Q4,Military Capability,MOD,746403.0,742719.0,True,-3684.0,over_730
+2021,2022,MOD_0124_2021-Q4,Military Capability,MOD,741258.0,742628.0,True,1370.0,over_730
+2021,2022,MOD_0125_2021-Q4,Military Capability,MOD,743359.0,740535.0,True,-2824.0,over_730
+2021,2022,MOD_0126_2021-Q4,ICT,MOD,741532.0,741532.0,True,0.0,over_730
+2021,2022,MOD_0128_2021-Q4,ICT,MOD,741167.0,,True,,over_730
+2021,2022,MOJ_0003_1112-Q1,Government Transformation and Service Delivery,MOJ,738246.0,738245.0,True,-1.0,366_730
+2021,2022,MOJ_0028_1314-Q2,Government Transformation and Service Delivery,MOJ,738885.0,738885.0,True,0.0,over_730
+2021,2022,MOJ_0040_1718-Q3,Government Transformation and Service Delivery,MOJ,738520.0,738520.0,True,0.0,366_730
+2021,2022,MOJ_0041_1819-Q1,Government Transformation and Service Delivery,MOJ,737971.0,,False,,1_365
+2021,2022,MOJ_0042_1819-Q2,Government Transformation and Service Delivery,MOJ,738520.0,738519.0,True,-1.0,366_730
+2021,2022,MOJ_0043_1920-Q2,Infrastructure and Construction,MOJ,738829.0,738829.0,True,0.0,over_730
+2021,2022,MOJ_0044_1920-Q2,ICT,MOJ,738763.0,738885.0,True,122.0,over_730
+2021,2022,MOJ_0045_1920-Q2,Infrastructure and Construction,MOJ,738320.0,738367.0,True,47.0,366_730
+2021,2022,MOJ_0046_1920-Q4,Government Transformation and Service Delivery,MOJ,739067.0,,False,,over_730
+2021,2022,MOJ_0047_1920-Q4,Government Transformation and Service Delivery,MOJ,737865.0,,False,,past_or_due
+2021,2022,MOJ_0048_2021-Q1,Government Transformation and Service Delivery,MOJ,738245.0,738245.0,True,0.0,1_365
+2021,2022,MOJ_0049_2021-Q1,Infrastructure and Construction,MOJ,740070.0,739372.0,True,-698.0,over_730
+2021,2022,MOJ_0050_2021-Q1,Infrastructure and Construction,MOJ,740070.0,740070.0,True,0.0,over_730
+2021,2022,MOJ_0051_2021-Q2,Government Transformation and Service Delivery,MOJ,738793.0,738793.0,True,0.0,over_730
+2021,2022,MOJ_0052_2021-Q3,Government Transformation and Service Delivery,MOJ,738976.0,738976.0,True,0.0,over_730
+2021,2022,MOJ_0053_2021-Q4,Infrastructure and Construction,MOJ,739019.0,739019.0,True,0.0,over_730
+2021,2022,MOJ_0054_2021-Q4,ICT,MOJ,738578.0,738683.0,True,105.0,366_730
+2021,2022,MOJ_0055_2021-Q4,Government Transformation and Service Delivery,MOJ,738459.0,738610.0,True,151.0,366_730
+2021,2022,MOJ_0056_2021-Q4,Government Transformation and Service Delivery,MOJ,738610.0,738610.0,True,0.0,366_730
+2022,2023,BEIS_0001_1617-Q2,Infrastructure and Construction,BEIS,738245.0,,False,,past_or_due
+2022,2023,BEIS_0001_2122-Q2,Infrastructure and Construction,BEIS,739341.0,739341.0,True,0.0,over_730
+2022,2023,BEIS_0002_2122-Q2,Infrastructure and Construction,BEIS,739341.0,739341.0,True,0.0,over_730
+2022,2023,BEIS_0004_2122-Q2,Government Transformation and Service Delivery,BEIS,,748746.0,True,,missing
+2022,2023,BEIS_0005_1920-Q4,ICT,BEIS,742031.0,742031.0,True,0.0,over_730
+2022,2023,BEIS_0006_2021-Q3,Government Transformation and Service Delivery,BEIS,738245.0,,False,,past_or_due
+2022,2023,BEIS_0007_2021-Q3,Infrastructure and Construction,BEIS,740538.0,740538.0,True,0.0,over_730
+2022,2023,BEIS_0008_2021-Q3,Infrastructure and Construction,BEIS,740944.0,740994.0,True,50.0,over_730
+2022,2023,BEIS_0009_2021-Q3,Infrastructure and Construction,BEIS,741465.0,741465.0,True,0.0,over_730
+2022,2023,BEIS_0011_2021-Q4,Government Transformation and Service Delivery,BEIS,738638.0,738638.0,True,0.0,366_730
+2022,2023,BEIS_0012_2021-Q4,Government Transformation and Service Delivery,BEIS,738732.0,738976.0,True,244.0,366_730
+2022,2023,BEIS_0013_2021-Q4,Infrastructure and Construction,BEIS,739341.0,739341.0,True,0.0,over_730
+2022,2023,BEIS_0014_2021-Q4,Infrastructure and Construction,BEIS,741167.0,741167.0,True,0.0,over_730
+2022,2023,BEIS_0015_2021-Q4,Government Transformation and Service Delivery,BEIS,738520.0,,False,,1_365
+2022,2023,BEIS_0016_2122-Q1,Government Transformation and Service Delivery,BEIS,739271.0,,False,,over_730
+2022,2023,BEIS_0017_2122-Q1,Government Transformation and Service Delivery,BEIS,739338.0,,False,,over_730
+2022,2023,BEIS_0018_2122-Q1,Infrastructure and Construction,BEIS,741442.0,741442.0,True,0.0,over_730
+2022,2023,BEIS_0019_2122-Q1,Infrastructure and Construction,BEIS,738631.0,,True,,366_730
+2022,2023,BEIS_0068_2122-Q3,Government Transformation and Service Delivery,BEIS,738732.0,738946.0,True,214.0,366_730
+2022,2023,BIS_0014_1415-Q3,Infrastructure and Construction,BEIS,738520.0,738520.0,True,0.0,1_365
+2022,2023,BIS_0015_1516-Q1,Government Transformation and Service Delivery,HMLR,740071.0,740071.0,True,0.0,over_730
+2022,2023,CO_0014_1516-Q2,Government Transformation and Service Delivery,CO,739706.0,,False,,over_730
+2022,2023,CO_0014_2122-Q2,Government Transformation and Service Delivery,CO,739159.0,739159.0,True,0.0,over_730
+2022,2023,CO_0015_1516-Q2,ICT,CO,737515.0,,False,,past_or_due
+2022,2023,CO_0020_1718-Q4,Government Transformation and Service Delivery,CO,738610.0,738610.0,True,0.0,1_365
+2022,2023,CO_0023_1920-Q1,Government Transformation and Service Delivery,CO,738245.0,,False,,past_or_due
+2022,2023,CO_0024_2021-Q2,Government Transformation and Service Delivery,CO,739159.0,739159.0,True,0.0,over_730
+2022,2023,CO_0025_2021-Q3,Government Transformation and Service Delivery,DLUHC,739251.0,739341.0,True,90.0,over_730
+2022,2023,CO_0026_2021-Q3,Government Transformation and Service Delivery,CO,738610.0,,False,,1_365
+2022,2023,CO_0027_2021-Q4,Government Transformation and Service Delivery,CO,739251.0,739616.0,True,365.0,over_730
+2022,2023,CO_0028_2021-Q4,Government Transformation and Service Delivery,CO,738610.0,738610.0,True,0.0,1_365
+2022,2023,CO_0029_2021-Q4,Government Transformation and Service Delivery,CO,739068.0,739068.0,True,0.0,over_730
+2022,2023,CO_0032_2122-Q1,Government Transformation and Service Delivery,CO,739706.0,,False,,over_730
+2022,2023,CO_0033_2122-Q1,ICT,CO,739341.0,739341.0,True,0.0,over_730
+2022,2023,CO_0035_2122-Q1,Government Transformation and Service Delivery,HMRC,740071.0,740071.0,True,0.0,over_730
+2022,2023,DCMS_0008_1516-Q4,Infrastructure and Construction,DCMS,738610.0,739065.0,True,455.0,1_365
+2022,2023,DCMS_0010_1718-Q3,Infrastructure and Construction,DCMS,738155.0,,False,,past_or_due
+2022,2023,DCMS_0011_1718-Q3,Infrastructure and Construction,DCMS,738610.0,,False,,1_365
+2022,2023,DCMS_0012_1819-Q2,Infrastructure and Construction,DCMS,738610.0,,False,,1_365
+2022,2023,DCMS_0013_1819-Q3,Government Transformation and Service Delivery,DCMS,738917.0,738917.0,True,0.0,366_730
+2022,2023,DCMS_0017_2021-Q2,Government Transformation and Service Delivery,DCMS,738610.0,,False,,1_365
+2022,2023,DCMS_0018_2021-Q3,Infrastructure and Construction,DCMS,739980.0,741715.0,True,1735.0,over_730
+2022,2023,DCMS_0019_2021-Q4,Infrastructure and Construction,DCMS,741442.0,741442.0,True,0.0,over_730
+2022,2023,DCMS_0020_2122-Q1,Infrastructure and Construction,DCMS,744800.0,744800.0,True,0.0,over_730
+2022,2023,DECC_0005_1112-Q1,Infrastructure and Construction,BEIS,745095.0,748472.0,True,3377.0,over_730
+2022,2023,DECC_0010_1112-Q1,Infrastructure and Construction,BEIS,739616.0,739616.0,True,0.0,over_730
+2022,2023,DEFRA_0007_2021-Q1,Infrastructure and Construction,DEFRA,743542.0,743542.0,True,0.0,over_730
+2022,2023,DEFRA_0008_2021-Q1,Government Transformation and Service Delivery,DEFRA,740712.0,740712.0,True,0.0,over_730
+2022,2023,DEFRA_0009_2021-Q3,Infrastructure and Construction,DEFRA,741442.0,741442.0,True,0.0,over_730
+2022,2023,DEFRA_0010_2021-Q3,Infrastructure and Construction,DEFRA,739177.0,739177.0,True,0.0,over_730
+2022,2023,DEFRA_0011_2021-Q3,Infrastructure and Construction,DEFRA,741086.0,741086.0,True,0.0,over_730
+2022,2023,DEFRA_0012_2021-Q3,Infrastructure and Construction,DEFRA,741168.0,741168.0,True,0.0,over_730
+2022,2023,DEFRA_0012_2122-Q2,Government Transformation and Service Delivery,DEFRA,739251.0,739190.0,True,-61.0,over_730
+2022,2023,DEFRA_0013_2021-Q4,Infrastructure and Construction,DEFRA,739341.0,739341.0,True,0.0,over_730
+2022,2023,DEFRA_0014_2021-Q4,Infrastructure and Construction,DEFRA,740346.0,740346.0,True,0.0,over_730
+2022,2023,DEFRA_0015_2122-Q1,Government Transformation and Service Delivery,DEFRA,,,True,,missing
+2022,2023,DEFRA_0016_2122-Q1,Government Transformation and Service Delivery,DEFRA,739341.0,739341.0,True,0.0,over_730
+2022,2023,DEFRA_0017_2122-Q1,Government Transformation and Service Delivery,DEFRA,738976.0,739341.0,True,365.0,over_730
+2022,2023,DEFRA_0040_2122-Q3,Government Transformation and Service Delivery,DEFRA,740071.0,740071.0,True,0.0,over_730
+2022,2023,DFE_0006_1415-Q3,Infrastructure and Construction,DFE,739307.0,,False,,over_730
+2022,2023,DFE_0010_1819-Q1,Government Transformation and Service Delivery,DFE,738793.0,738793.0,True,0.0,366_730
+2022,2023,DFE_0013_1920-Q3,Government Transformation and Service Delivery,DFE,739341.0,739341.0,True,0.0,over_730
+2022,2023,DFE_0014_2021-Q2,Government Transformation and Service Delivery,DFE,739659.0,739659.0,True,0.0,over_730
+2022,2023,DFE_0015_2021-Q3,Infrastructure and Construction,DFE,739432.0,739432.0,True,0.0,over_730
+2022,2023,DFE_0016_2021-Q3,Government Transformation and Service Delivery,DFE,739617.0,739617.0,True,0.0,over_730
+2022,2023,DFE_0017_2021-Q3,Government Transformation and Service Delivery,DFE,738976.0,738976.0,True,0.0,over_730
+2022,2023,DFE_0018_2021-Q3,Infrastructure and Construction,DFE,,,True,,missing
+2022,2023,DFE_0019_2021-Q3,Government Transformation and Service Delivery,DFE,739341.0,739341.0,True,0.0,over_730
+2022,2023,DFE_0020_2021-Q4,Government Transformation and Service Delivery,DFE,739098.0,739098.0,True,0.0,over_730
+2022,2023,DFE_0051_2122-Q3,Government Transformation and Service Delivery,DFE,739159.0,739159.0,True,0.0,over_730
+2022,2023,DFT_0001_1112-Q1,Infrastructure and Construction,DFT,738654.0,738654.0,True,0.0,366_730
+2022,2023,DFT_0020_2122-Q2,Government Transformation and Service Delivery,DFT,739255.0,739255.0,True,0.0,over_730
+2022,2023,DFT_0022_1415-Q4,Infrastructure and Construction,DFT,740863.0,741877.0,True,1014.0,over_730
+2022,2023,DFT_0024_1516-Q4,Infrastructure and Construction,DFT,742538.0,,True,,over_730
+2022,2023,DFT_0027_1617-Q1,Infrastructure and Construction,DFT,739251.0,739251.0,True,0.0,over_730
+2022,2023,DFT_0031_1819-Q1,Infrastructure and Construction,DFT,740233.0,,True,,over_730
+2022,2023,DFT_0033_1819-Q1,Infrastructure and Construction,DFT,739221.0,739221.0,True,0.0,over_730
+2022,2023,DFT_0034_1920-Q2,Infrastructure and Construction,DFT,740559.0,740559.0,True,0.0,over_730
+2022,2023,DFT_0037_1920-Q3,Infrastructure and Construction,DFT,745385.0,745385.0,True,0.0,over_730
+2022,2023,DFT_0038_1920-Q4,Infrastructure and Construction,DFT,741364.0,741364.0,True,0.0,over_730
+2022,2023,DFT_0039_2122-Q3,Infrastructure and Construction,DFT,741442.0,741442.0,True,0.0,over_730
+2022,2023,DFT_0040_2021-Q1,Infrastructure and Construction,DFT,741258.0,,True,,over_730
+2022,2023,DFT_0041_2021-Q1,Infrastructure and Construction,DFT,,,True,,missing
+2022,2023,DFT_0042_2021-Q1,Infrastructure and Construction,DFT,,,True,,missing
+2022,2023,DFT_0043_2021-Q2,Infrastructure and Construction,DFT,742354.0,742354.0,True,0.0,over_730
+2022,2023,DFT_0044_2021-Q2,Infrastructure and Construction,DFT,740101.0,740224.0,True,123.0,over_730
+2022,2023,DFT_0046_2021-Q2,Infrastructure and Construction,DFT,739495.0,739495.0,True,0.0,over_730
+2022,2023,DFT_0047_2021-Q3,Infrastructure and Construction,DFT,741167.0,741167.0,True,0.0,over_730
+2022,2023,DFT_0048_2021-Q3,Government Transformation and Service Delivery,DFT,739981.0,739981.0,True,0.0,over_730
+2022,2023,DFT_0050_2021-Q4,Government Transformation and Service Delivery,DFT,738444.0,738977.0,True,533.0,1_365
+2022,2023,DFT_0052_2122-Q1,Infrastructure and Construction,DFT,,741359.0,True,,missing
+2022,2023,DFT_0054_2122-Q1,Infrastructure and Construction,DFT,740467.0,740467.0,True,0.0,over_730
+2022,2023,DHSC_0041_2122-Q3,ICT,DHSC,741501.0,741501.0,True,0.0,over_730
+2022,2023,DHSC_0066_2021-Q2,Infrastructure and Construction,DHSC,741442.0,,True,,over_730
+2022,2023,DHSC_0067_2021-Q3,ICT,DHSC,739190.0,739190.0,True,0.0,over_730
+2022,2023,DHSC_0068_2021-Q4,Government Transformation and Service Delivery,DHSC,738976.0,738976.0,True,0.0,over_730
+2022,2023,DHSC_0069_2122-Q1,ICT,DHSC,738245.0,,False,,past_or_due
+2022,2023,DHSC_0070_2122-Q1,ICT,DHSC,738976.0,,False,,over_730
+2022,2023,DHSC_0071_2122-Q1,ICT,DHSC,739341.0,739341.0,True,0.0,over_730
+2022,2023,DOH_0017_1112-Q1,Infrastructure and Construction,DHSC,739432.0,742831.0,True,3399.0,over_730
+2022,2023,DOH_0063_1819-Q3,ICT,DHSC,738610.0,738610.0,True,0.0,1_365
+2022,2023,DWP_0001_2021-Q3,Government Transformation and Service Delivery,DWP,738103.0,,False,,past_or_due
+2022,2023,DWP_0008_2122-Q2,Government Transformation and Service Delivery,DWP,739341.0,739341.0,True,0.0,over_730
+2022,2023,DWP_0009_1112-Q1,Government Transformation and Service Delivery,DWP,739251.0,739341.0,True,90.0,over_730
+2022,2023,DWP_0013_2122-Q2,Government Transformation and Service Delivery,DWP,741167.0,741167.0,True,0.0,over_730
+2022,2023,DWP_0028_1819-Q3,Government Transformation and Service Delivery,DWP,740710.0,740802.0,True,92.0,over_730
+2022,2023,DWP_0029_2021-Q4,ICT,DWP,739341.0,,True,,over_730
+2022,2023,FCO_0010_1617-Q3,ICT,FCDO,738908.0,739098.0,True,190.0,366_730
+2022,2023,FCO_0011_1718-Q3,Infrastructure and Construction,FCDO,738501.0,738733.0,True,232.0,1_365
+2022,2023,FCO_0012_1718-Q4,ICT,FCDO,738459.0,738885.0,True,426.0,1_365
+2022,2023,FCO_0013_1920-Q3,Infrastructure and Construction,FCDO,,,False,,missing
+2022,2023,FCO_0014_2122-Q1,Government Transformation and Service Delivery,FCDO,739341.0,739341.0,True,0.0,over_730
+2022,2023,HMRC_0015_1617-Q1,Government Transformation and Service Delivery,HMRC,739706.0,739706.0,True,0.0,over_730
+2022,2023,HMRC_0017_1617-Q2,ICT,HMRC,739342.0,740437.0,True,1095.0,over_730
+2022,2023,HMRC_0020_1819-Q3,ICT,HMRC,738336.0,738976.0,True,640.0,1_365
+2022,2023,HMRC_0025_2021-Q1,ICT,HMRC,739616.0,739616.0,True,0.0,over_730
+2022,2023,HMRC_0026_2021-Q1,Government Transformation and Service Delivery,HMRC,738336.0,738336.0,True,0.0,1_365
+2022,2023,HMRC_0027_2021-Q2,Government Transformation and Service Delivery,HMRC,739341.0,739341.0,True,0.0,over_730
+2022,2023,HMRC_0027_2122-Q2,Government Transformation and Service Delivery,HMRC,739706.0,739706.0,True,0.0,over_730
+2022,2023,HMRC_0028_2021-Q3,Government Transformation and Service Delivery,HMRC,738306.0,738768.0,True,462.0,1_365
+2022,2023,HMRC_0028_2122-Q3,Government Transformation and Service Delivery,HMRC,739586.0,739586.0,True,0.0,over_730
+2022,2023,HMRC_0029_2021-Q3,Government Transformation and Service Delivery,HMRC,738520.0,738885.0,True,365.0,1_365
+2022,2023,HMRC_0029_2122-Q3,Government Transformation and Service Delivery,HMRC,739341.0,739341.0,True,0.0,over_730
+2022,2023,HMRC_0030_2122-Q1,Government Transformation and Service Delivery,HMRC,738245.0,,False,,past_or_due
+2022,2023,HMRC_0031_2122-Q1,Government Transformation and Service Delivery,HMRC,739221.0,738610.0,True,-611.0,over_730
+2022,2023,HMRC_0031_2122-Q3,Government Transformation and Service Delivery,HMRC,739981.0,739981.0,True,0.0,over_730
+2022,2023,HMRC_0032_2122-Q1,ICT,HMRC,738245.0,739341.0,True,1096.0,past_or_due
+2022,2023,HMRC_0032_2122-Q3,Government Transformation and Service Delivery,HMRC,739706.0,739706.0,True,0.0,over_730
+2022,2023,HMRC_0033_2122-Q1,ICT,HMRC,738245.0,739341.0,True,1096.0,past_or_due
+2022,2023,HMRC_0033_2122-Q3,Government Transformation and Service Delivery,HMRC,739798.0,739013.0,True,-785.0,over_730
+2022,2023,HMT_0004_2021-Q2,Government Transformation and Service Delivery,HMT,739098.0,739463.0,True,365.0,over_730
+2022,2023,HO_0016_1213-Q1,Infrastructure and Construction,HO,739981.0,739981.0,True,0.0,over_730
+2022,2023,HO_0029_1314-Q4,ICT,HO,738092.0,738547.0,True,455.0,past_or_due
+2022,2023,HO_0031_1415-Q1,ICT,HO,738640.0,738793.0,True,153.0,366_730
+2022,2023,HO_0033_1415-Q3,ICT,HO,739159.0,739341.0,True,182.0,over_730
+2022,2023,HO_0034_2122-Q3,Government Transformation and Service Delivery,HO,739341.0,739341.0,True,0.0,over_730
+2022,2023,HO_0036_1617-Q2,ICT,HO,739616.0,739616.0,True,0.0,over_730
+2022,2023,HO_0039_1920-Q4,Government Transformation and Service Delivery,HO,739341.0,739341.0,True,0.0,over_730
+2022,2023,HO_0040_1920-Q4,Government Transformation and Service Delivery,HO,738978.0,739068.0,True,90.0,over_730
+2022,2023,HO_0041_2021-Q3,Government Transformation and Service Delivery,HO,738976.0,738793.0,True,-183.0,over_730
+2022,2023,HO_0042_2021-Q3,Government Transformation and Service Delivery,HO,738977.0,739341.0,True,364.0,over_730
+2022,2023,HO_0043_2021-Q4,Government Transformation and Service Delivery,HO,739098.0,739187.0,True,89.0,over_730
+2022,2023,HO_0044_2021-Q4,Government Transformation and Service Delivery,HO,738610.0,738610.0,True,0.0,1_365
+2022,2023,HO_0045_2122-Q1,Government Transformation and Service Delivery,HO,739129.0,739129.0,True,0.0,over_730
+2022,2023,HO_0046_2122-Q1,Government Transformation and Service Delivery,HO,738976.0,,False,,over_730
+2022,2023,HO_0047_2122-Q1,Government Transformation and Service Delivery,HO,739341.0,738793.0,True,-548.0,over_730
+2022,2023,HO_0048_2122-Q1,Government Transformation and Service Delivery,HO,738977.0,740374.0,True,1397.0,over_730
+2022,2023,MHCLG_0001_1920-Q3,Infrastructure and Construction,DLUHC,740528.0,740801.0,True,273.0,over_730
+2022,2023,MHCLG_0002_1920-Q4,Infrastructure and Construction,DLUHC,738336.0,741532.0,True,3196.0,1_365
+2022,2023,MHCLG_0003_2021-Q2,Infrastructure and Construction,DLUHC,740346.0,,False,,over_730
+2022,2023,MHCLG_0004_2021-Q4,Infrastructure and Construction,DLUHC,740437.0,740437.0,True,0.0,over_730
+2022,2023,MHCLG_0005_2021-Q4,Infrastructure and Construction,DLUHC,,,True,,missing
+2022,2023,MHCLG_0006_2122-Q1,Government Transformation and Service Delivery,DLUHC,740346.0,,False,,over_730
+2022,2023,MHCLG_0007_2122-Q1,Infrastructure and Construction,DLUHC,739705.0,739705.0,True,0.0,over_730
+2022,2023,MHCLG_0008_2122-Q1,Infrastructure and Construction,DLUHC,740346.0,740346.0,True,0.0,over_730
+2022,2023,MHCLG_0017_2122-Q2,Infrastructure and Construction,DLUHC,739706.0,739706.0,True,0.0,over_730
+2022,2023,MOD_0001_1112-Q1,Military Capability,MOD,738976.0,738976.0,True,0.0,over_730
+2022,2023,MOD_0009_2122-Q2,Military Capability,MOD,741442.0,741442.0,True,0.0,over_730
+2022,2023,MOD_0011_2122-Q2,Infrastructure and Construction,MOD,740696.0,740285.0,True,-411.0,over_730
+2022,2023,MOD_0017_1112-Q1,Military Capability,MOD,738701.0,738701.0,True,0.0,366_730
+2022,2023,MOD_0033_1112-Q1,Military Capability,MOD,739251.0,739251.0,True,0.0,over_730
+2022,2023,MOD_0047_1112-Q1,Military Capability,MOD,738976.0,738976.0,True,0.0,over_730
+2022,2023,MOD_0055_1112-Q1,Military Capability,MOD,743024.0,743024.0,True,0.0,over_730
+2022,2023,MOD_0056_2122-Q3,Military Capability,MOD,740346.0,740346.0,True,0.0,over_730
+2022,2023,MOD_0076_1213-Q1,Military Capability,MOD,,,True,,missing
+2022,2023,MOD_0078_1213-Q1,Military Capability,MOD,740467.0,740467.0,True,0.0,over_730
+2022,2023,MOD_0079_1213-Q1,Military Capability,MOD,747741.0,755412.0,True,7671.0,over_730
+2022,2023,MOD_0080_1213-Q1,Military Capability,MOD,,,True,,missing
+2022,2023,MOD_0091_1415-Q3,Military Capability,MOD,739371.0,741167.0,True,1796.0,over_730
+2022,2023,MOD_0100_1516-Q1,ICT,MOD,745460.0,745460.0,True,0.0,over_730
+2022,2023,MOD_0101_1516-Q1,ICT,MOD,738610.0,738610.0,True,0.0,1_365
+2022,2023,MOD_0104_1617-Q1,Military Capability,MOD,739768.0,741584.0,True,1816.0,over_730
+2022,2023,MOD_0105_1617-Q1,Military Capability,MOD,743268.0,743268.0,True,0.0,over_730
+2022,2023,MOD_0106_1617-Q1,Military Capability,MOD,738977.0,738701.0,True,-276.0,over_730
+2022,2023,MOD_0107_1617-Q1,Military Capability,MOD,744088.0,744088.0,True,0.0,over_730
+2022,2023,MOD_0109_1617-Q2,Military Capability,MOD,,740437.0,True,,missing
+2022,2023,MOD_0110_1718-Q1,ICT,MOD,739950.0,,True,,over_730
+2022,2023,MOD_0111_1718-Q1,Military Capability,MOD,,,True,,missing
+2022,2023,MOD_0112_1718-Q1,Military Capability,MOD,740802.0,740802.0,True,0.0,over_730
+2022,2023,MOD_0114_1718-Q1,Military Capability,MOD,745185.0,745185.0,True,0.0,over_730
+2022,2023,MOD_0115_1718-Q2,Military Capability,MOD,742263.0,742263.0,True,0.0,over_730
+2022,2023,MOD_0116_1718-Q2,Military Capability,MOD,741197.0,742263.0,True,1066.0,over_730
+2022,2023,MOD_0117_1718-Q2,Military Capability,MOD,739889.0,,False,,over_730
+2022,2023,MOD_0118_1718-Q3,Military Capability,MOD,741899.0,741899.0,True,0.0,over_730
+2022,2023,MOD_0119_1920-Q2,Military Capability,MOD,739159.0,739159.0,True,0.0,over_730
+2022,2023,MOD_0120_2021-Q2,Military Capability,MOD,740133.0,740133.0,True,0.0,over_730
+2022,2023,MOD_0121_2021-Q4,Military Capability,MOD,741808.0,744820.0,True,3012.0,over_730
+2022,2023,MOD_0122_2021-Q4,Military Capability,MOD,756052.0,756052.0,True,0.0,over_730
+2022,2023,MOD_0123_2021-Q4,Military Capability,MOD,742719.0,743205.0,True,486.0,over_730
+2022,2023,MOD_0124_2021-Q4,Military Capability,MOD,742628.0,742628.0,True,0.0,over_730
+2022,2023,MOD_0125_2021-Q4,Military Capability,MOD,740535.0,741715.0,True,1180.0,over_730
+2022,2023,MOD_0126_2021-Q4,ICT,MOD,741532.0,741422.0,True,-110.0,over_730
+2022,2023,MOD_0128_2021-Q4,ICT,MOD,,,True,,missing
+2022,2023,MOD_0129_2122-Q1,Infrastructure and Construction,MOD,738671.0,,True,,366_730
+2022,2023,MOD_0131_2122-Q1,Military Capability,MOD,,,True,,missing
+2022,2023,MOD_0132_2122-Q1,Military Capability,MOD,,,True,,missing
+2022,2023,MOD_0133_2122-Q1,Military Capability,MOD,,,True,,missing
+2022,2023,MOD_0134_2122-Q1,Military Capability,MOD,,753586.0,True,,missing
+2022,2023,MOD_0135_2122-Q1,Military Capability,MOD,739981.0,739981.0,True,0.0,over_730
+2022,2023,MOD_0136_2122-Q1,Military Capability,MOD,739890.0,740854.0,True,964.0,over_730
+2022,2023,MOD_0137_2122-Q1,Military Capability,MOD,744730.0,738540.0,True,-6190.0,over_730
+2022,2023,MOD_0138_2122-Q1,Military Capability,MOD,747651.0,747651.0,True,0.0,over_730
+2022,2023,MOD_0139_2122-Q1,Military Capability,MOD,755747.0,755747.0,True,0.0,over_730
+2022,2023,MOD_0140_2122-Q1,Military Capability,MOD,740162.0,747651.0,True,7489.0,over_730
+2022,2023,MOD_0141_2122-Q1,Military Capability,MOD,740832.0,740832.0,True,0.0,over_730
+2022,2023,MOD_0142_2122-Q1,Military Capability,MOD,746616.0,746645.0,True,29.0,over_730
+2022,2023,MOD_0143_2122-Q1,Military Capability,MOD,748017.0,748017.0,True,0.0,over_730
+2022,2023,MOD_0144_2122-Q1,Military Capability,MOD,742537.0,742537.0,True,0.0,over_730
+2022,2023,MOJ_0003_1112-Q1,Government Transformation and Service Delivery,MOJ,738245.0,,False,,past_or_due
+2022,2023,MOJ_0028_1314-Q2,Government Transformation and Service Delivery,MOJ,738885.0,738976.0,True,91.0,366_730
+2022,2023,MOJ_0040_1718-Q3,Government Transformation and Service Delivery,MOJ,738520.0,739129.0,True,609.0,1_365
+2022,2023,MOJ_0042_1819-Q2,Government Transformation and Service Delivery,MOJ,738519.0,,False,,1_365
+2022,2023,MOJ_0043_1920-Q2,Infrastructure and Construction,MOJ,738829.0,738829.0,True,0.0,366_730
+2022,2023,MOJ_0044_1920-Q2,ICT,MOJ,738885.0,738788.0,True,-97.0,366_730
+2022,2023,MOJ_0045_1920-Q2,Infrastructure and Construction,MOJ,738367.0,,False,,1_365
+2022,2023,MOJ_0048_2021-Q1,Government Transformation and Service Delivery,MOJ,738245.0,,False,,past_or_due
+2022,2023,MOJ_0049_2021-Q1,Infrastructure and Construction,MOJ,739372.0,,False,,over_730
+2022,2023,MOJ_0049_2122-Q3,ICT,MOJ,739371.0,740101.0,True,730.0,over_730
+2022,2023,MOJ_0050_2021-Q1,Infrastructure and Construction,MOJ,740070.0,,True,,over_730
+2022,2023,MOJ_0050_2122-Q3,ICT,MOJ,739858.0,739858.0,True,0.0,over_730
+2022,2023,MOJ_0051_2021-Q2,Government Transformation and Service Delivery,MOJ,738793.0,738905.0,True,112.0,366_730
+2022,2023,MOJ_0052_2021-Q3,Government Transformation and Service Delivery,MOJ,738976.0,738731.0,True,-245.0,over_730
+2022,2023,MOJ_0053_2021-Q4,Infrastructure and Construction,MOJ,739019.0,,True,,over_730
+2022,2023,MOJ_0054_2021-Q4,ICT,MOJ,738683.0,738884.0,True,201.0,366_730
+2022,2023,MOJ_0055_2021-Q4,Government Transformation and Service Delivery,MOJ,738610.0,738701.0,True,91.0,1_365
+2022,2023,MOJ_0056_2021-Q4,Government Transformation and Service Delivery,MOJ,738610.0,738610.0,True,0.0,1_365
+2022,2023,MOJ_0057_2122-Q1,Infrastructure and Construction,MOJ,738946.0,,True,,366_730
+2022,2023,MOJ_0058_2122-Q1,Government Transformation and Service Delivery,MOJ,739251.0,739251.0,True,0.0,over_730
+2022,2023,MOJ_0059_2122-Q1,Government Transformation and Service Delivery,MOJ,738610.0,738610.0,True,0.0,1_365
+2022,2023,MOJ_0060_2122-Q1,Government Transformation and Service Delivery,MOJ,739335.0,739335.0,True,0.0,over_730
+2022,2023,MOJ_0061_2122-Q3,ICT,MOJ,740437.0,740437.0,True,0.0,over_730
+2022,2023,MOJ_0073_2122-Q4,Government Transformation and Service Delivery,MOJ,738641.0,739079.0,True,438.0,366_730
+2023,2024,BEIS_0001_2122-Q2,Infrastructure and Construction,DESNZ,739341.0,739341.0,True,0.0,over_730
+2023,2024,BEIS_0002_2122-Q2,Infrastructure and Construction,DESNZ,739341.0,739341.0,True,0.0,over_730
+2023,2024,BEIS_0004_2122-Q2,Infrastructure and Construction,DESNZ,748746.0,,False,,over_730
+2023,2024,BEIS_0005_1920-Q4,ICT,DSIT,742031.0,742000.0,True,-31.0,over_730
+2023,2024,BEIS_0007_2021-Q3,Infrastructure and Construction,DESNZ,740538.0,740538.0,True,0.0,over_730
+2023,2024,BEIS_0008_2021-Q3,Infrastructure and Construction,DESNZ,740994.0,740994.0,True,0.0,over_730
+2023,2024,BEIS_0009_2021-Q3,Infrastructure and Construction,DESNZ,741465.0,741465.0,True,0.0,over_730
+2023,2024,BEIS_0011_2021-Q4,Government Transformation and Service Delivery,DESNZ,738638.0,,False,,1_365
+2023,2024,BEIS_0012_2021-Q4,Government Transformation and Service Delivery,DESNZ,738976.0,,False,,366_730
+2023,2024,BEIS_0013_2021-Q4,Infrastructure and Construction,DESNZ,739341.0,739341.0,True,0.0,over_730
+2023,2024,BEIS_0014_2021-Q4,Infrastructure and Construction,DESNZ,741167.0,741167.0,True,0.0,over_730
+2023,2024,BEIS_0018_2122-Q1,Infrastructure and Construction,DESNZ,741442.0,741442.0,True,0.0,over_730
+2023,2024,BEIS_0019_2122-Q1,Infrastructure and Construction,DESNZ,,,True,,missing
+2023,2024,BEIS_0068_2122-Q3,Government Transformation and Service Delivery,DESNZ,738946.0,,False,,1_365
+2023,2024,BEIS_0079_2122-Q4,Government Transformation and Service Delivery,DSIT,,,True,,missing
+2023,2024,BEIS_0090_2122-Q4,Infrastructure and Construction,DBT,739341.0,739341.0,True,0.0,over_730
+2023,2024,BEIS_0102_2122-Q4,Government Transformation and Service Delivery,DESNZ,738824.0,,False,,1_365
+2023,2024,BEIS_0115_2223-Q1,Infrastructure and Construction,DESNZ,739340.0,740528.0,True,1188.0,366_730
+2023,2024,BEIS_0153_2223-Q2,Infrastructure and Construction,DESNZ,738976.0,746647.0,True,7671.0,366_730
+2023,2024,BEIS_0169_2223-Q2,Infrastructure and Construction,DSIT,740620.0,,False,,over_730
+2023,2024,BEIS_0198_2223-Q4,Government Transformation and Service Delivery,DESNZ,739341.0,,False,,over_730
+2023,2024,BIS_0014_1415-Q3,Infrastructure and Construction,DSIT,738520.0,,False,,past_or_due
+2023,2024,BIS_0015_1516-Q1,Government Transformation and Service Delivery,HMLR,740071.0,740071.0,True,0.0,over_730
+2023,2024,CO_0014_2122-Q2,Government Transformation and Service Delivery,CO,739159.0,739159.0,True,0.0,366_730
+2023,2024,CO_0020_1718-Q4,Government Transformation and Service Delivery,CO,738610.0,,False,,past_or_due
+2023,2024,CO_0024_2021-Q2,Government Transformation and Service Delivery,CO,739159.0,739159.0,True,0.0,366_730
+2023,2024,CO_0025_2021-Q3,Government Transformation and Service Delivery,DLUHC,739341.0,739341.0,True,0.0,over_730
+2023,2024,CO_0027_2021-Q4,Government Transformation and Service Delivery,CO,739616.0,739251.0,True,-365.0,over_730
+2023,2024,CO_0028_2021-Q4,Government Transformation and Service Delivery,CO,738610.0,738610.0,True,0.0,past_or_due
+2023,2024,CO_0029_2021-Q4,Government Transformation and Service Delivery,CO,739068.0,739068.0,True,0.0,366_730
+2023,2024,CO_0033_2122-Q1,ICT,CO,739341.0,739341.0,True,0.0,over_730
+2023,2024,CO_0035_2122-Q1,Government Transformation and Service Delivery,HMRC,740071.0,740071.0,True,0.0,over_730
+2023,2024,CO_0120_2223-Q1,Government Transformation and Service Delivery,CO,739341.0,739341.0,True,0.0,over_730
+2023,2024,CO_0133_2223-Q1,Government Transformation and Service Delivery,CO,741167.0,741167.0,True,0.0,over_730
+2023,2024,CO_0176_2223-Q3,Government Transformation and Service Delivery,CO,739341.0,739706.0,True,365.0,over_730
+2023,2024,CO_0210_2223-Q4,ICT,CO,739341.0,739341.0,True,0.0,over_730
+2023,2024,DCMS_0008_1516-Q4,Infrastructure and Construction,DCMS,739065.0,739065.0,True,0.0,366_730
+2023,2024,DCMS_0013_1819-Q3,Government Transformation and Service Delivery,DCMS,738917.0,739310.0,True,393.0,1_365
+2023,2024,DCMS_0018_2021-Q3,Infrastructure and Construction,DCMS,741715.0,741715.0,True,0.0,over_730
+2023,2024,DCMS_0019_2021-Q4,Infrastructure and Construction,DSIT,741442.0,741442.0,True,0.0,over_730
+2023,2024,DCMS_0020_2122-Q1,Infrastructure and Construction,DSIT,744800.0,744800.0,True,0.0,over_730
+2023,2024,DCMS_0107_2223-Q1,Infrastructure and Construction,DSIT,739341.0,739341.0,True,0.0,over_730
+2023,2024,DCMS_0118_2223-Q1,Infrastructure and Construction,DCMS,739341.0,739341.0,True,0.0,over_730
+2023,2024,DECC_0005_1112-Q1,Infrastructure and Construction,DESNZ,748472.0,748472.0,True,0.0,over_730
+2023,2024,DECC_0010_1112-Q1,Infrastructure and Construction,DESNZ,739616.0,739616.0,True,0.0,over_730
+2023,2024,DEFRA_0007_2021-Q1,Infrastructure and Construction,DEFRA,743542.0,743542.0,True,0.0,over_730
+2023,2024,DEFRA_0008_2021-Q1,Government Transformation and Service Delivery,DEFRA,740712.0,740712.0,True,0.0,over_730
+2023,2024,DEFRA_0009_2021-Q3,Infrastructure and Construction,DEFRA,741442.0,,False,,over_730
+2023,2024,DEFRA_0010_2021-Q3,Infrastructure and Construction,DEFRA,739177.0,,False,,366_730
+2023,2024,DEFRA_0011_2021-Q3,Infrastructure and Construction,DEFRA,741086.0,,False,,over_730
+2023,2024,DEFRA_0012_2021-Q3,Infrastructure and Construction,DEFRA,741168.0,,False,,over_730
+2023,2024,DEFRA_0012_2122-Q2,Government Transformation and Service Delivery,DEFRA,739190.0,739190.0,True,0.0,366_730
+2023,2024,DEFRA_0013_2021-Q4,Infrastructure and Construction,DEFRA,739341.0,739341.0,True,0.0,over_730
+2023,2024,DEFRA_0014_2021-Q4,Infrastructure and Construction,DEFRA,740346.0,740346.0,True,0.0,over_730
+2023,2024,DEFRA_0015_2122-Q1,Government Transformation and Service Delivery,DEFRA,,739403.0,True,,missing
+2023,2024,DEFRA_0016_2122-Q1,Government Transformation and Service Delivery,DEFRA,739341.0,739341.0,True,0.0,over_730
+2023,2024,DEFRA_0017_2122-Q1,Government Transformation and Service Delivery,DEFRA,739341.0,,False,,over_730
+2023,2024,DEFRA_0040_2122-Q3,Government Transformation and Service Delivery,DEFRA,740071.0,740071.0,True,0.0,over_730
+2023,2024,DEFRA_0086_2122-Q4,Infrastructure and Construction,DEFRA,741165.0,,False,,over_730
+2023,2024,DEFRA_0190_2223-Q3,Government Transformation and Service Delivery,DEFRA,739342.0,739342.0,True,0.0,over_730
+2023,2024,DFE_0010_1819-Q1,Government Transformation and Service Delivery,DFE,738793.0,738793.0,True,0.0,1_365
+2023,2024,DFE_0013_1920-Q3,Government Transformation and Service Delivery,DFE,739341.0,,False,,over_730
+2023,2024,DFE_0014_2021-Q2,Government Transformation and Service Delivery,DFE,739659.0,739659.0,True,0.0,over_730
+2023,2024,DFE_0015_2021-Q3,Infrastructure and Construction,DFE,739432.0,739706.0,True,274.0,over_730
+2023,2024,DFE_0016_2021-Q3,Government Transformation and Service Delivery,DFE,739617.0,739341.0,True,-276.0,over_730
+2023,2024,DFE_0017_2021-Q3,Government Transformation and Service Delivery,DFE,738976.0,739765.0,True,789.0,366_730
+2023,2024,DFE_0018_2021-Q3,Infrastructure and Construction,DFE,,743359.0,True,,missing
+2023,2024,DFE_0019_2021-Q3,Government Transformation and Service Delivery,DFE,739341.0,,False,,over_730
+2023,2024,DFE_0020_2021-Q4,Government Transformation and Service Delivery,DFE,739098.0,739098.0,True,0.0,366_730
+2023,2024,DFE_0051_2122-Q3,Government Transformation and Service Delivery,DFE,739159.0,739159.0,True,0.0,366_730
+2023,2024,DFE_0109_2223-Q1,Government Transformation and Service Delivery,DFE,,740346.0,True,,missing
+2023,2024,DFE_0173_2223-Q2,Government Transformation and Service Delivery,DFE,740225.0,740225.0,True,0.0,over_730
+2023,2024,DFT_0001_1112-Q1,Infrastructure and Construction,DFT,738654.0,,False,,1_365
+2023,2024,DFT_0020_2122-Q2,Government Transformation and Service Delivery,DFT,739255.0,,True,,366_730
+2023,2024,DFT_0022_1415-Q4,Infrastructure and Construction,DFT,741877.0,742648.0,True,771.0,over_730
+2023,2024,DFT_0024_1516-Q4,Infrastructure and Construction,DFT,,,True,,missing
+2023,2024,DFT_0027_1617-Q1,Infrastructure and Construction,DFT,739251.0,739251.0,True,0.0,366_730
+2023,2024,DFT_0031_1819-Q1,Infrastructure and Construction,DFT,,,True,,missing
+2023,2024,DFT_0033_1819-Q1,Infrastructure and Construction,DFT,739221.0,739404.0,True,183.0,366_730
+2023,2024,DFT_0034_1920-Q2,Infrastructure and Construction,DFT,740559.0,740559.0,True,0.0,over_730
+2023,2024,DFT_0037_1920-Q3,Infrastructure and Construction,DFT,745385.0,745385.0,True,0.0,over_730
+2023,2024,DFT_0038_1920-Q4,Infrastructure and Construction,DFT,741364.0,741364.0,True,0.0,over_730
+2023,2024,DFT_0039_2122-Q3,Infrastructure and Construction,DFT,741442.0,742173.0,True,731.0,over_730
+2023,2024,DFT_0040_2021-Q1,Infrastructure and Construction,DFT,,,True,,missing
+2023,2024,DFT_0041_2021-Q1,Infrastructure and Construction,DFT,,,False,,missing
+2023,2024,DFT_0042_2021-Q1,Infrastructure and Construction,DFT,,,False,,missing
+2023,2024,DFT_0043_2021-Q2,Infrastructure and Construction,DFT,742354.0,745095.0,True,2741.0,over_730
+2023,2024,DFT_0044_2021-Q2,Infrastructure and Construction,DFT,740224.0,740224.0,True,0.0,over_730
+2023,2024,DFT_0046_2021-Q2,Infrastructure and Construction,DFT,739495.0,739495.0,True,0.0,over_730
+2023,2024,DFT_0047_2021-Q3,Infrastructure and Construction,DFT,741167.0,741167.0,True,0.0,over_730
+2023,2024,DFT_0048_2021-Q3,Government Transformation and Service Delivery,DFT,739981.0,739981.0,True,0.0,over_730
+2023,2024,DFT_0050_2021-Q4,Government Transformation and Service Delivery,DFT,738977.0,,False,,366_730
+2023,2024,DFT_0052_2122-Q1,Infrastructure and Construction,DFT,741359.0,741359.0,True,0.0,over_730
+2023,2024,DFT_0054_2122-Q1,Infrastructure and Construction,DFT,740467.0,740467.0,True,0.0,over_730
+2023,2024,DFT_0141_2223-Q1,Infrastructure and Construction,DFT,746557.0,746919.0,True,362.0,over_730
+2023,2024,DHSC_0041_2122-Q3,ICT,DHSC,741501.0,741501.0,True,0.0,over_730
+2023,2024,DHSC_0066_2021-Q2,Infrastructure and Construction,DHSC,,741442.0,True,,missing
+2023,2024,DHSC_0067_2021-Q3,ICT,DHSC,739190.0,739190.0,True,0.0,366_730
+2023,2024,DHSC_0068_2021-Q4,Government Transformation and Service Delivery,DHSC,738976.0,738976.0,True,0.0,366_730
+2023,2024,DHSC_0071_2122-Q1,ICT,DHSC,739341.0,739341.0,True,0.0,over_730
+2023,2024,DHSC_0096_2122-Q4,Government Transformation and Service Delivery,DHSC,739341.0,739341.0,True,0.0,over_730
+2023,2024,DIT_0097_2122-Q4,Government Transformation and Service Delivery,DBT,739037.0,,False,,366_730
+2023,2024,DIT_0098_2122-Q4,Government Transformation and Service Delivery,DBT,739341.0,,False,,over_730
+2023,2024,DLUHC_0135_2223-Q1,Infrastructure and Construction,DLUHC,741532.0,741532.0,True,0.0,over_730
+2023,2024,DLUHC_0138_2223-Q1,Infrastructure and Construction,DLUHC,740832.0,740832.0,True,0.0,over_730
+2023,2024,DLUHC_0181_2223-Q3,Government Transformation and Service Delivery,DLUHC,740346.0,740070.0,True,-276.0,over_730
+2023,2024,DOH_0017_1112-Q1,Infrastructure and Construction,DHSC,742831.0,,True,,over_730
+2023,2024,DOH_0063_1819-Q3,ICT,DHSC,738610.0,,False,,past_or_due
+2023,2024,DWP_0008_2122-Q2,Government Transformation and Service Delivery,DWP,739341.0,739341.0,True,0.0,over_730
+2023,2024,DWP_0009_1112-Q1,Government Transformation and Service Delivery,DWP,739341.0,739341.0,True,0.0,over_730
+2023,2024,DWP_0013_2122-Q2,Government Transformation and Service Delivery,DWP,741167.0,741167.0,True,0.0,over_730
+2023,2024,DWP_0028_1819-Q3,Government Transformation and Service Delivery,DWP,740802.0,740983.0,True,181.0,over_730
+2023,2024,DWP_0029_2021-Q4,ICT,DWP,,,True,,missing
+2023,2024,DWP_0042_2122-Q3,Government Transformation and Service Delivery,DWP,740710.0,740710.0,True,0.0,over_730
+2023,2024,FCO_0010_1617-Q3,ICT,FCDO,739098.0,739274.0,True,176.0,366_730
+2023,2024,FCO_0011_1718-Q3,Infrastructure and Construction,FCDO,738733.0,739159.0,True,426.0,1_365
+2023,2024,FCO_0012_1718-Q4,ICT,FCDO,738885.0,,False,,1_365
+2023,2024,FCO_0014_2122-Q1,Government Transformation and Service Delivery,FCDO,739341.0,,False,,over_730
+2023,2024,HMRC_0015_1617-Q1,Government Transformation and Service Delivery,HMRC,739706.0,741537.0,True,1831.0,over_730
+2023,2024,HMRC_0017_1617-Q2,ICT,HMRC,740437.0,740437.0,True,0.0,over_730
+2023,2024,HMRC_0020_1819-Q3,ICT,HMRC,738976.0,,False,,366_730
+2023,2024,HMRC_0025_2021-Q1,ICT,HMRC,739616.0,,False,,over_730
+2023,2024,HMRC_0026_2021-Q1,Government Transformation and Service Delivery,HMRC,738336.0,,False,,past_or_due
+2023,2024,HMRC_0027_2021-Q2,Government Transformation and Service Delivery,HMRC,739341.0,,False,,over_730
+2023,2024,HMRC_0027_2122-Q2,Government Transformation and Service Delivery,HMRC,739706.0,,False,,over_730
+2023,2024,HMRC_0028_2021-Q3,Government Transformation and Service Delivery,HMRC,738768.0,738767.0,True,-1.0,1_365
+2023,2024,HMRC_0028_2122-Q3,Government Transformation and Service Delivery,HMRC,739586.0,,False,,over_730
+2023,2024,HMRC_0029_2021-Q3,Government Transformation and Service Delivery,HMRC,738885.0,739251.0,True,366.0,1_365
+2023,2024,HMRC_0029_2122-Q3,Government Transformation and Service Delivery,HMRC,739341.0,,False,,over_730
+2023,2024,HMRC_0031_2122-Q1,Government Transformation and Service Delivery,HMRC,738610.0,,False,,past_or_due
+2023,2024,HMRC_0031_2122-Q3,Government Transformation and Service Delivery,HMRC,739981.0,740071.0,True,90.0,over_730
+2023,2024,HMRC_0032_2122-Q1,ICT,HMRC,739341.0,,False,,over_730
+2023,2024,HMRC_0032_2122-Q3,Government Transformation and Service Delivery,HMRC,739706.0,739432.0,True,-274.0,over_730
+2023,2024,HMRC_0033_2122-Q1,ICT,HMRC,739341.0,739341.0,True,0.0,over_730
+2023,2024,HMRC_0033_2122-Q3,Government Transformation and Service Delivery,HMRC,739013.0,739341.0,True,328.0,366_730
+2023,2024,HMRC_0095_2122-Q4,Government Transformation and Service Delivery,HMRC,740071.0,740437.0,True,366.0,over_730
+2023,2024,HMRC_0143_2223-Q2,Government Transformation and Service Delivery,VOA,740802.0,740802.0,True,0.0,over_730
+2023,2024,HMRC_0159_2223-Q2,ICT,HMRC,739341.0,739341.0,True,0.0,over_730
+2023,2024,HMRC_0164_2223-Q3,ICT,HMRC,739341.0,739341.0,True,0.0,over_730
+2023,2024,HMT_0004_2021-Q2,Government Transformation and Service Delivery,HMT,739463.0,739706.0,True,243.0,over_730
+2023,2024,HO_0016_1213-Q1,Infrastructure and Construction,HO,739981.0,739981.0,True,0.0,over_730
+2023,2024,HO_0029_1314-Q4,ICT,HO,738547.0,738547.0,True,0.0,past_or_due
+2023,2024,HO_0031_1415-Q1,ICT,HO,738793.0,738793.0,True,0.0,1_365
+2023,2024,HO_0033_1415-Q3,ICT,HO,739341.0,739706.0,True,365.0,over_730
+2023,2024,HO_0034_2122-Q3,Government Transformation and Service Delivery,HO,739341.0,739341.0,True,0.0,over_730
+2023,2024,HO_0036_1617-Q2,ICT,HO,739616.0,739706.0,True,90.0,over_730
+2023,2024,HO_0039_1920-Q4,Government Transformation and Service Delivery,HO,739341.0,739341.0,True,0.0,over_730
+2023,2024,HO_0040_1920-Q4,Government Transformation and Service Delivery,HO,739068.0,,False,,366_730
+2023,2024,HO_0041_2021-Q3,Government Transformation and Service Delivery,HO,738793.0,,False,,1_365
+2023,2024,HO_0042_2021-Q3,Government Transformation and Service Delivery,HO,739341.0,739341.0,True,0.0,over_730
+2023,2024,HO_0043_2021-Q4,Government Transformation and Service Delivery,HO,739187.0,739187.0,True,0.0,366_730
+2023,2024,HO_0044_2021-Q4,Government Transformation and Service Delivery,HO,738610.0,739371.0,True,761.0,past_or_due
+2023,2024,HO_0045_2122-Q1,Government Transformation and Service Delivery,HO,739129.0,739129.0,True,0.0,366_730
+2023,2024,HO_0047_2122-Q1,Government Transformation and Service Delivery,HO,738793.0,,True,,1_365
+2023,2024,HO_0048_2122-Q1,Government Transformation and Service Delivery,HO,740374.0,,False,,over_730
+2023,2024,MHCLG_0001_1920-Q3,Infrastructure and Construction,DLUHC,740801.0,741108.0,True,307.0,over_730
+2023,2024,MHCLG_0002_1920-Q4,Infrastructure and Construction,DLUHC,741532.0,,False,,over_730
+2023,2024,MHCLG_0004_2021-Q4,Infrastructure and Construction,DLUHC,740437.0,740437.0,True,0.0,over_730
+2023,2024,MHCLG_0005_2021-Q4,Infrastructure and Construction,DLUHC,,740743.0,True,,missing
+2023,2024,MHCLG_0007_2122-Q1,Infrastructure and Construction,DLUHC,739705.0,739705.0,True,0.0,over_730
+2023,2024,MHCLG_0008_2122-Q1,Infrastructure and Construction,DLUHC,740346.0,740346.0,True,0.0,over_730
+2023,2024,MHCLG_0017_2122-Q2,Infrastructure and Construction,DLUHC,739706.0,739706.0,True,0.0,over_730
+2023,2024,MOD_0001_1112-Q1,Military Capability,MOD,738976.0,739341.0,True,365.0,366_730
+2023,2024,MOD_0007_2122-Q2,Military Capability,MOD,,,True,,missing
+2023,2024,MOD_0009_2122-Q2,Military Capability,MOD,741442.0,741442.0,True,0.0,over_730
+2023,2024,MOD_0011_2122-Q2,Infrastructure and Construction,MOD,740285.0,740285.0,True,0.0,over_730
+2023,2024,MOD_0017_1112-Q1,Military Capability,MOD,738701.0,739469.0,True,768.0,1_365
+2023,2024,MOD_0033_1112-Q1,Military Capability,MOD,739251.0,739920.0,True,669.0,366_730
+2023,2024,MOD_0047_1112-Q1,Military Capability,MOD,738976.0,739341.0,True,365.0,366_730
+2023,2024,MOD_0055_1112-Q1,Military Capability,MOD,743024.0,743024.0,True,0.0,over_730
+2023,2024,MOD_0056_2122-Q3,Military Capability,MOD,740346.0,740346.0,True,0.0,over_730
+2023,2024,MOD_0076_1213-Q1,Military Capability,MOD,,,True,,missing
+2023,2024,MOD_0078_1213-Q1,Military Capability,MOD,740467.0,740467.0,True,0.0,over_730
+2023,2024,MOD_0079_1213-Q1,Military Capability,MOD,755412.0,739616.0,True,-15796.0,over_730
+2023,2024,MOD_0080_1213-Q1,Military Capability,MOD,,,True,,missing
+2023,2024,MOD_0091_1415-Q3,Military Capability,MOD,741167.0,739371.0,True,-1796.0,over_730
+2023,2024,MOD_0100_1516-Q1,ICT,MOD,745460.0,745460.0,True,0.0,over_730
+2023,2024,MOD_0101_1516-Q1,ICT,MOD,738610.0,,False,,past_or_due
+2023,2024,MOD_0104_1617-Q1,Military Capability,MOD,741584.0,741258.0,True,-326.0,over_730
+2023,2024,MOD_0105_1617-Q1,Military Capability,MOD,743268.0,743268.0,True,0.0,over_730
+2023,2024,MOD_0106_1617-Q1,Military Capability,MOD,738701.0,,False,,1_365
+2023,2024,MOD_0107_1617-Q1,Military Capability,MOD,744088.0,739797.0,True,-4291.0,over_730
+2023,2024,MOD_0109_1617-Q2,Military Capability,MOD,740437.0,740802.0,True,365.0,over_730
+2023,2024,MOD_0110_1718-Q1,ICT,MOD,,,True,,missing
+2023,2024,MOD_0111_1718-Q1,Military Capability,MOD,,,True,,missing
+2023,2024,MOD_0112_1718-Q1,Military Capability,MOD,740802.0,741228.0,True,426.0,over_730
+2023,2024,MOD_0114_1718-Q1,Military Capability,MOD,745185.0,745185.0,True,0.0,over_730
+2023,2024,MOD_0115_1718-Q2,Military Capability,MOD,742263.0,742263.0,True,0.0,over_730
+2023,2024,MOD_0116_1718-Q2,Military Capability,MOD,742263.0,742263.0,True,0.0,over_730
+2023,2024,MOD_0118_1718-Q3,Military Capability,MOD,741899.0,741899.0,True,0.0,over_730
+2023,2024,MOD_0119_1920-Q2,Military Capability,MOD,739159.0,740467.0,True,1308.0,366_730
+2023,2024,MOD_0120_2021-Q2,Military Capability,MOD,740133.0,740133.0,True,0.0,over_730
+2023,2024,MOD_0121_2021-Q4,Military Capability,MOD,744820.0,741898.0,True,-2922.0,over_730
+2023,2024,MOD_0122_2021-Q4,Military Capability,MOD,756052.0,,True,,over_730
+2023,2024,MOD_0123_2021-Q4,Military Capability,MOD,743205.0,743205.0,True,0.0,over_730
+2023,2024,MOD_0124_2021-Q4,Military Capability,MOD,742628.0,742628.0,True,0.0,over_730
+2023,2024,MOD_0125_2021-Q4,Military Capability,MOD,741715.0,742081.0,True,366.0,over_730
+2023,2024,MOD_0126_2021-Q4,ICT,MOD,741422.0,741422.0,True,0.0,over_730
+2023,2024,MOD_0128_2021-Q4,ICT,MOD,,,True,,missing
+2023,2024,MOD_0129_2122-Q1,Infrastructure and Construction,MOD,,,False,,missing
+2023,2024,MOD_0131_2122-Q1,Military Capability,MOD,,,False,,missing
+2023,2024,MOD_0132_2122-Q1,Military Capability,MOD,,,True,,missing
+2023,2024,MOD_0133_2122-Q1,Military Capability,MOD,,,False,,missing
+2023,2024,MOD_0134_2122-Q1,Military Capability,MOD,753586.0,,True,,over_730
+2023,2024,MOD_0135_2122-Q1,Military Capability,MOD,739981.0,740071.0,True,90.0,over_730
+2023,2024,MOD_0136_2122-Q1,Military Capability,MOD,740854.0,741158.0,True,304.0,over_730
+2023,2024,MOD_0137_2122-Q1,Military Capability,MOD,738540.0,742021.0,True,3481.0,past_or_due
+2023,2024,MOD_0138_2122-Q1,Military Capability,MOD,747651.0,741067.0,True,-6584.0,over_730
+2023,2024,MOD_0139_2122-Q1,Military Capability,MOD,755747.0,743999.0,True,-11748.0,over_730
+2023,2024,MOD_0140_2122-Q1,Military Capability,MOD,747651.0,741442.0,True,-6209.0,over_730
+2023,2024,MOD_0141_2122-Q1,Military Capability,MOD,740832.0,740712.0,True,-120.0,over_730
+2023,2024,MOD_0142_2122-Q1,Military Capability,MOD,746645.0,739604.0,True,-7041.0,over_730
+2023,2024,MOD_0143_2122-Q1,Military Capability,MOD,748017.0,742538.0,True,-5479.0,over_730
+2023,2024,MOD_0144_2122-Q1,Military Capability,MOD,742537.0,742538.0,True,1.0,over_730
+2023,2024,MOJ_0028_1314-Q2,Government Transformation and Service Delivery,MOJ,738976.0,739341.0,True,365.0,366_730
+2023,2024,MOJ_0040_1718-Q3,Government Transformation and Service Delivery,MOJ,739129.0,,False,,366_730
+2023,2024,MOJ_0043_1920-Q2,Infrastructure and Construction,MOJ,738829.0,,False,,1_365
+2023,2024,MOJ_0044_1920-Q2,ICT,MOJ,738788.0,,False,,1_365
+2023,2024,MOJ_0049_2122-Q3,ICT,MOJ,740101.0,740283.0,True,182.0,over_730
+2023,2024,MOJ_0050_2021-Q1,Infrastructure and Construction,MOJ,,,True,,missing
+2023,2024,MOJ_0050_2122-Q3,ICT,MOJ,739858.0,740401.0,True,543.0,over_730
+2023,2024,MOJ_0051_2021-Q2,Government Transformation and Service Delivery,MOJ,738905.0,,False,,1_365
+2023,2024,MOJ_0052_2021-Q3,Government Transformation and Service Delivery,MOJ,738731.0,,False,,1_365
+2023,2024,MOJ_0053_2021-Q4,Infrastructure and Construction,MOJ,,,True,,missing
+2023,2024,MOJ_0054_2021-Q4,ICT,MOJ,738884.0,739220.0,True,336.0,1_365
+2023,2024,MOJ_0055_2021-Q4,Government Transformation and Service Delivery,MOJ,738701.0,739067.0,True,366.0,1_365
+2023,2024,MOJ_0056_2021-Q4,Government Transformation and Service Delivery,MOJ,738610.0,,False,,past_or_due
+2023,2024,MOJ_0057_2122-Q1,Infrastructure and Construction,MOJ,,,True,,missing
+2023,2024,MOJ_0058_2122-Q1,Government Transformation and Service Delivery,MOJ,739251.0,739251.0,True,0.0,366_730
+2023,2024,MOJ_0059_2122-Q1,Government Transformation and Service Delivery,MOJ,738610.0,,False,,past_or_due
+2023,2024,MOJ_0060_2122-Q1,Government Transformation and Service Delivery,MOJ,739335.0,739341.0,True,6.0,366_730
+2023,2024,MOJ_0060_2122-Q3,Government Transformation and Service Delivery,MOJ,739828.0,739828.0,True,0.0,over_730
+2023,2024,MOJ_0061_2122-Q3,ICT,MOJ,740437.0,740437.0,True,0.0,over_730
+2023,2024,MOJ_0062_2122-Q3,ICT,MOJ,739371.0,739585.0,True,214.0,over_730
+2023,2024,MOJ_0064_2122-Q3,Government Transformation and Service Delivery,MOJ,739432.0,739432.0,True,0.0,over_730
+2023,2024,MOJ_0073_2122-Q4,Government Transformation and Service Delivery,MOJ,739079.0,739532.0,True,453.0,366_730
+2023,2024,MOJ_0083_2122-Q4,Government Transformation and Service Delivery,MOJ,738873.0,,False,,1_365
+2023,2024,MOJ_0111_2122-Q2,Infrastructure and Construction,MOJ,,,True,,missing
+2023,2024,MOJ_0112_2122-Q2,Infrastructure and Construction,MOJ,,,False,,missing
+2023,2024,MOJ_0113_2122-Q2,Infrastructure and Construction,MOJ,,,True,,missing
+2023,2024,MOJ_0144_2223-Q2,Infrastructure and Construction,MOJ,,,True,,missing
+2023,2024,NCA_0001_1415-Q2,Government Transformation and Service Delivery,NCA,741167.0,741167.0,True,0.0,over_730
+2023,2024,ONS_0002_1112-Q1,Government Transformation and Service Delivery,ONS,739341.0,738976.0,True,-365.0,over_730
+2023,2024,ONS_0003_2021-Q4,Government Transformation and Service Delivery,ONS,739341.0,739341.0,True,0.0,over_730

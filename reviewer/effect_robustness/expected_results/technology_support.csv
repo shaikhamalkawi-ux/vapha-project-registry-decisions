@@ -1,0 +1,937 @@
+mode,technology,cohort,N,MW_exact,excluded_count_empty,excluded_MW_zero
+technology_only,,2023-12_H12,1,3/10,False,False
+technology_only,,2023-12_H3,0,0,True,True
+technology_only,,2023-12_H6,0,0,True,True
+technology_only,,2024-03_H12,1,3/10,False,False
+technology_only,,2024-03_H3,0,0,True,True
+technology_only,,2024-03_H6,0,0,True,True
+technology_only,,2024-06_H12,0,0,True,True
+technology_only,,2024-06_H3,0,0,True,True
+technology_only,,2024-06_H6,0,0,True,True
+technology_only,,2024-09_H12,0,0,True,True
+technology_only,,2024-09_H3,0,0,True,True
+technology_only,,2024-09_H6,0,0,True,True
+technology_only,,2024-12_H12,0,0,True,True
+technology_only,,2024-12_H3,0,0,True,True
+technology_only,,2024-12_H6,0,0,True,True
+technology_only,,2025-03_H12,0,0,True,True
+technology_only,,2025-03_H3,0,0,True,True
+technology_only,,2025-03_H6,0,0,True,True
+technology_only,,2025-06_H12,0,0,True,True
+technology_only,,2025-06_H3,0,0,True,True
+technology_only,,2025-06_H6,0,0,True,True
+technology_only,,2025-09_H3,0,0,True,True
+technology_only,,2025-09_H6,0,0,True,True
+technology_only,,2025-12_H3,0,0,True,True
+technology_only,,2025-12_H6,0,0,True,True
+technology_only,,2026-03_H3,0,0,True,True
+leave_one_technology_out,,2023-12_H12,812,630319/10,False,False
+leave_one_technology_out,,2023-12_H3,319,39117/2,False,False
+leave_one_technology_out,,2023-12_H6,532,187053/5,False,False
+leave_one_technology_out,,2024-03_H12,821,598847/10,False,False
+leave_one_technology_out,,2024-03_H3,353,123849/5,False,False
+leave_one_technology_out,,2024-03_H6,522,172478/5,False,False
+leave_one_technology_out,,2024-06_H12,879,126469/2,False,False
+leave_one_technology_out,,2024-06_H3,340,211423/10,False,False
+leave_one_technology_out,,2024-06_H6,684,428121/10,False,False
+leave_one_technology_out,,2024-09_H12,867,619251/10,False,False
+leave_one_technology_out,,2024-09_H3,538,165503/5,False,False
+leave_one_technology_out,,2024-09_H6,665,41693,False,False
+leave_one_technology_out,,2024-12_H12,870,636657/10,False,False
+leave_one_technology_out,,2024-12_H3,352,101519/5,False,False
+leave_one_technology_out,,2024-12_H6,544,179176/5,False,False
+leave_one_technology_out,,2025-03_H12,851,658253/10,False,False
+leave_one_technology_out,,2025-03_H3,353,121583/5,False,False
+leave_one_technology_out,,2025-03_H6,520,356833/10,False,False
+leave_one_technology_out,,2025-06_H12,855,722141/10,False,False
+leave_one_technology_out,,2025-06_H3,343,228313/10,False,False
+leave_one_technology_out,,2025-06_H6,580,211238/5,False,False
+leave_one_technology_out,,2025-09_H3,392,31295,False,False
+leave_one_technology_out,,2025-09_H6,541,438511/10,False,False
+leave_one_technology_out,,2025-12_H3,357,55489/2,False,False
+leave_one_technology_out,,2025-12_H6,590,49221,False,False
+leave_one_technology_out,,2026-03_H3,472,75841/2,False,False
+technology_only,All Other,2023-12_H12,0,0,True,True
+technology_only,All Other,2023-12_H3,0,0,True,True
+technology_only,All Other,2023-12_H6,0,0,True,True
+technology_only,All Other,2024-03_H12,0,0,True,True
+technology_only,All Other,2024-03_H3,0,0,True,True
+technology_only,All Other,2024-03_H6,0,0,True,True
+technology_only,All Other,2024-06_H12,0,0,True,True
+technology_only,All Other,2024-06_H3,0,0,True,True
+technology_only,All Other,2024-06_H6,0,0,True,True
+technology_only,All Other,2024-09_H12,1,201/10,False,False
+technology_only,All Other,2024-09_H3,0,0,True,True
+technology_only,All Other,2024-09_H6,0,0,True,True
+technology_only,All Other,2024-12_H12,3,487/10,False,False
+technology_only,All Other,2024-12_H3,0,0,True,True
+technology_only,All Other,2024-12_H6,0,0,True,True
+technology_only,All Other,2025-03_H12,1,201/10,False,False
+technology_only,All Other,2025-03_H3,0,0,True,True
+technology_only,All Other,2025-03_H6,1,201/10,False,False
+technology_only,All Other,2025-06_H12,2,701/10,False,False
+technology_only,All Other,2025-06_H3,1,201/10,False,False
+technology_only,All Other,2025-06_H6,1,201/10,False,False
+technology_only,All Other,2025-09_H3,0,0,True,True
+technology_only,All Other,2025-09_H6,0,0,True,True
+technology_only,All Other,2025-12_H3,0,0,True,True
+technology_only,All Other,2025-12_H6,0,0,True,True
+technology_only,All Other,2026-03_H3,0,0,True,True
+leave_one_technology_out,All Other,2023-12_H12,813,315161/5,False,False
+leave_one_technology_out,All Other,2023-12_H3,319,39117/2,False,False
+leave_one_technology_out,All Other,2023-12_H6,532,187053/5,False,False
+leave_one_technology_out,All Other,2024-03_H12,822,59885,False,False
+leave_one_technology_out,All Other,2024-03_H3,353,123849/5,False,False
+leave_one_technology_out,All Other,2024-03_H6,522,172478/5,False,False
+leave_one_technology_out,All Other,2024-06_H12,879,126469/2,False,False
+leave_one_technology_out,All Other,2024-06_H3,340,211423/10,False,False
+leave_one_technology_out,All Other,2024-06_H6,684,428121/10,False,False
+leave_one_technology_out,All Other,2024-09_H12,866,61905,False,False
+leave_one_technology_out,All Other,2024-09_H3,538,165503/5,False,False
+leave_one_technology_out,All Other,2024-09_H6,665,41693,False,False
+leave_one_technology_out,All Other,2024-12_H12,867,63617,False,False
+leave_one_technology_out,All Other,2024-12_H3,352,101519/5,False,False
+leave_one_technology_out,All Other,2024-12_H6,544,179176/5,False,False
+leave_one_technology_out,All Other,2025-03_H12,850,329026/5,False,False
+leave_one_technology_out,All Other,2025-03_H3,353,121583/5,False,False
+leave_one_technology_out,All Other,2025-03_H6,519,178316/5,False,False
+leave_one_technology_out,All Other,2025-06_H12,853,72144,False,False
+leave_one_technology_out,All Other,2025-06_H3,342,114056/5,False,False
+leave_one_technology_out,All Other,2025-06_H6,579,84455/2,False,False
+leave_one_technology_out,All Other,2025-09_H3,392,31295,False,False
+leave_one_technology_out,All Other,2025-09_H6,541,438511/10,False,False
+leave_one_technology_out,All Other,2025-12_H3,357,55489/2,False,False
+leave_one_technology_out,All Other,2025-12_H6,590,49221,False,False
+leave_one_technology_out,All Other,2026-03_H3,472,75841/2,False,False
+technology_only,Batteries,2023-12_H12,220,71518/5,False,False
+technology_only,Batteries,2023-12_H3,89,21689/5,False,False
+technology_only,Batteries,2023-12_H6,139,83469/10,False,False
+technology_only,Batteries,2024-03_H12,222,74378/5,False,False
+technology_only,Batteries,2024-03_H3,94,13569/2,False,False
+technology_only,Batteries,2024-03_H6,146,45076/5,False,False
+technology_only,Batteries,2024-06_H12,228,85476/5,False,False
+technology_only,Batteries,2024-06_H3,104,11919/2,False,False
+technology_only,Batteries,2024-06_H6,171,54117/5,False,False
+technology_only,Batteries,2024-09_H12,208,80399/5,False,False
+technology_only,Batteries,2024-09_H3,133,40391/5,False,False
+technology_only,Batteries,2024-09_H6,154,49329/5,False,False
+technology_only,Batteries,2024-12_H12,205,91174/5,False,False
+technology_only,Batteries,2024-12_H3,72,22146/5,False,False
+technology_only,Batteries,2024-12_H6,135,10389,False,False
+technology_only,Batteries,2025-03_H12,223,42419/2,False,False
+technology_only,Batteries,2025-03_H3,96,78993/10,False,False
+technology_only,Batteries,2025-03_H6,135,118511/10,False,False
+technology_only,Batteries,2025-06_H12,217,210469/10,False,False
+technology_only,Batteries,2025-06_H3,87,40804/5,False,False
+technology_only,Batteries,2025-06_H6,134,124049/10,False,False
+technology_only,Batteries,2025-09_H3,86,45291/5,False,False
+technology_only,Batteries,2025-09_H6,120,124573/10,False,False
+technology_only,Batteries,2025-12_H3,110,85317/10,False,False
+technology_only,Batteries,2025-12_H6,174,29557/2,False,False
+technology_only,Batteries,2026-03_H3,125,103267/10,False,False
+leave_one_technology_out,Batteries,2023-12_H12,593,243643/5,False,False
+leave_one_technology_out,Batteries,2023-12_H3,230,152207/10,False,False
+leave_one_technology_out,Batteries,2023-12_H6,393,290637/10,False,False
+leave_one_technology_out,Batteries,2024-03_H12,600,225047/5,False,False
+leave_one_technology_out,Batteries,2024-03_H3,259,179853/10,False,False
+leave_one_technology_out,Batteries,2024-03_H6,376,127402/5,False,False
+leave_one_technology_out,Batteries,2024-06_H12,651,461393/10,False,False
+leave_one_technology_out,Batteries,2024-06_H3,236,75914/5,False,False
+leave_one_technology_out,Batteries,2024-06_H6,513,319887/10,False,False
+leave_one_technology_out,Batteries,2024-09_H12,659,458453/10,False,False
+leave_one_technology_out,Batteries,2024-09_H3,405,125112/5,False,False
+leave_one_technology_out,Batteries,2024-09_H6,511,159136/5,False,False
+leave_one_technology_out,Batteries,2024-12_H12,665,454309/10,False,False
+leave_one_technology_out,Batteries,2024-12_H3,280,79373/5,False,False
+leave_one_technology_out,Batteries,2024-12_H6,409,127231/5,False,False
+leave_one_technology_out,Batteries,2025-03_H12,628,223079/5,False,False
+leave_one_technology_out,Batteries,2025-03_H3,257,164173/10,False,False
+leave_one_technology_out,Batteries,2025-03_H6,385,119161/5,False,False
+leave_one_technology_out,Batteries,2025-06_H12,638,255836/5,False,False
+leave_one_technology_out,Batteries,2025-06_H3,256,29341/2,False,False
+leave_one_technology_out,Batteries,2025-06_H6,446,298427/10,False,False
+leave_one_technology_out,Batteries,2025-09_H3,306,111184/5,False,False
+leave_one_technology_out,Batteries,2025-09_H6,421,156969/5,False,False
+leave_one_technology_out,Batteries,2025-12_H3,247,96064/5,False,False
+leave_one_technology_out,Batteries,2025-12_H6,416,68885/2,False,False
+leave_one_technology_out,Batteries,2026-03_H3,347,137969/5,False,False
+technology_only,Conventional Hydroelectric,2023-12_H12,11,27/2,False,False
+technology_only,Conventional Hydroelectric,2023-12_H3,2,53/10,False,False
+technology_only,Conventional Hydroelectric,2023-12_H6,5,107/10,False,False
+technology_only,Conventional Hydroelectric,2024-03_H12,10,121/10,False,False
+technology_only,Conventional Hydroelectric,2024-03_H3,0,0,True,True
+technology_only,Conventional Hydroelectric,2024-03_H6,3,5,False,False
+technology_only,Conventional Hydroelectric,2024-06_H12,11,78/5,False,False
+technology_only,Conventional Hydroelectric,2024-06_H3,3,5,False,False
+technology_only,Conventional Hydroelectric,2024-06_H6,10,121/10,False,False
+technology_only,Conventional Hydroelectric,2024-09_H12,10,73/5,False,False
+technology_only,Conventional Hydroelectric,2024-09_H3,1,43/10,False,False
+technology_only,Conventional Hydroelectric,2024-09_H6,7,71/10,False,False
+technology_only,Conventional Hydroelectric,2024-12_H12,10,73/5,False,False
+technology_only,Conventional Hydroelectric,2024-12_H3,7,71/10,False,False
+technology_only,Conventional Hydroelectric,2024-12_H6,10,73/5,False,False
+technology_only,Conventional Hydroelectric,2025-03_H12,10,73/5,False,False
+technology_only,Conventional Hydroelectric,2025-03_H3,8,53/5,False,False
+technology_only,Conventional Hydroelectric,2025-03_H6,8,53/5,False,False
+technology_only,Conventional Hydroelectric,2025-06_H12,10,73/5,False,False
+technology_only,Conventional Hydroelectric,2025-06_H3,7,63/10,False,False
+technology_only,Conventional Hydroelectric,2025-06_H6,10,73/5,False,False
+technology_only,Conventional Hydroelectric,2025-09_H3,8,34/5,False,False
+technology_only,Conventional Hydroelectric,2025-09_H6,8,34/5,False,False
+technology_only,Conventional Hydroelectric,2025-12_H3,8,34/5,False,False
+technology_only,Conventional Hydroelectric,2025-12_H6,8,34/5,False,False
+technology_only,Conventional Hydroelectric,2026-03_H3,8,34/5,False,False
+leave_one_technology_out,Conventional Hydroelectric,2023-12_H12,802,630187/10,False,False
+leave_one_technology_out,Conventional Hydroelectric,2023-12_H3,317,97766/5,False,False
+leave_one_technology_out,Conventional Hydroelectric,2023-12_H6,527,373999/10,False,False
+leave_one_technology_out,Conventional Hydroelectric,2024-03_H12,812,598729/10,False,False
+leave_one_technology_out,Conventional Hydroelectric,2024-03_H3,353,123849/5,False,False
+leave_one_technology_out,Conventional Hydroelectric,2024-03_H6,519,172453/5,False,False
+leave_one_technology_out,Conventional Hydroelectric,2024-06_H12,868,632189/10,False,False
+leave_one_technology_out,Conventional Hydroelectric,2024-06_H3,337,211373/10,False,False
+leave_one_technology_out,Conventional Hydroelectric,2024-06_H6,674,42800,False,False
+leave_one_technology_out,Conventional Hydroelectric,2024-09_H12,857,123821/2,False,False
+leave_one_technology_out,Conventional Hydroelectric,2024-09_H3,537,330963/10,False,False
+leave_one_technology_out,Conventional Hydroelectric,2024-09_H6,658,416859/10,False,False
+leave_one_technology_out,Conventional Hydroelectric,2024-12_H12,860,636511/10,False,False
+leave_one_technology_out,Conventional Hydroelectric,2024-12_H3,345,202967/10,False,False
+leave_one_technology_out,Conventional Hydroelectric,2024-12_H6,534,179103/5,False,False
+leave_one_technology_out,Conventional Hydroelectric,2025-03_H12,841,658107/10,False,False
+leave_one_technology_out,Conventional Hydroelectric,2025-03_H3,345,24306,False,False
+leave_one_technology_out,Conventional Hydroelectric,2025-03_H6,512,356727/10,False,False
+leave_one_technology_out,Conventional Hydroelectric,2025-06_H12,845,144399/2,False,False
+leave_one_technology_out,Conventional Hydroelectric,2025-06_H3,336,22825,False,False
+leave_one_technology_out,Conventional Hydroelectric,2025-06_H6,570,42233,False,False
+leave_one_technology_out,Conventional Hydroelectric,2025-09_H3,384,156441/5,False,False
+leave_one_technology_out,Conventional Hydroelectric,2025-09_H6,533,438443/10,False,False
+leave_one_technology_out,Conventional Hydroelectric,2025-12_H3,349,277377/10,False,False
+leave_one_technology_out,Conventional Hydroelectric,2025-12_H6,582,246071/5,False,False
+leave_one_technology_out,Conventional Hydroelectric,2026-03_H3,464,379137/10,False,False
+technology_only,Geothermal,2023-12_H12,0,0,True,True
+technology_only,Geothermal,2023-12_H3,0,0,True,True
+technology_only,Geothermal,2023-12_H6,0,0,True,True
+technology_only,Geothermal,2024-03_H12,0,0,True,True
+technology_only,Geothermal,2024-03_H3,0,0,True,True
+technology_only,Geothermal,2024-03_H6,0,0,True,True
+technology_only,Geothermal,2024-06_H12,0,0,True,True
+technology_only,Geothermal,2024-06_H3,0,0,True,True
+technology_only,Geothermal,2024-06_H6,0,0,True,True
+technology_only,Geothermal,2024-09_H12,0,0,True,True
+technology_only,Geothermal,2024-09_H3,0,0,True,True
+technology_only,Geothermal,2024-09_H6,0,0,True,True
+technology_only,Geothermal,2024-12_H12,0,0,True,True
+technology_only,Geothermal,2024-12_H3,0,0,True,True
+technology_only,Geothermal,2024-12_H6,0,0,True,True
+technology_only,Geothermal,2025-03_H12,0,0,True,True
+technology_only,Geothermal,2025-03_H3,0,0,True,True
+technology_only,Geothermal,2025-03_H6,0,0,True,True
+technology_only,Geothermal,2025-06_H12,1,53,False,False
+technology_only,Geothermal,2025-06_H3,0,0,True,True
+technology_only,Geothermal,2025-06_H6,0,0,True,True
+technology_only,Geothermal,2025-09_H3,0,0,True,True
+technology_only,Geothermal,2025-09_H6,0,0,True,True
+technology_only,Geothermal,2025-12_H3,0,0,True,True
+technology_only,Geothermal,2025-12_H6,1,53,False,False
+technology_only,Geothermal,2026-03_H3,0,0,True,True
+leave_one_technology_out,Geothermal,2023-12_H12,813,315161/5,False,False
+leave_one_technology_out,Geothermal,2023-12_H3,319,39117/2,False,False
+leave_one_technology_out,Geothermal,2023-12_H6,532,187053/5,False,False
+leave_one_technology_out,Geothermal,2024-03_H12,822,59885,False,False
+leave_one_technology_out,Geothermal,2024-03_H3,353,123849/5,False,False
+leave_one_technology_out,Geothermal,2024-03_H6,522,172478/5,False,False
+leave_one_technology_out,Geothermal,2024-06_H12,879,126469/2,False,False
+leave_one_technology_out,Geothermal,2024-06_H3,340,211423/10,False,False
+leave_one_technology_out,Geothermal,2024-06_H6,684,428121/10,False,False
+leave_one_technology_out,Geothermal,2024-09_H12,867,619251/10,False,False
+leave_one_technology_out,Geothermal,2024-09_H3,538,165503/5,False,False
+leave_one_technology_out,Geothermal,2024-09_H6,665,41693,False,False
+leave_one_technology_out,Geothermal,2024-12_H12,870,636657/10,False,False
+leave_one_technology_out,Geothermal,2024-12_H3,352,101519/5,False,False
+leave_one_technology_out,Geothermal,2024-12_H6,544,179176/5,False,False
+leave_one_technology_out,Geothermal,2025-03_H12,851,658253/10,False,False
+leave_one_technology_out,Geothermal,2025-03_H3,353,121583/5,False,False
+leave_one_technology_out,Geothermal,2025-03_H6,520,356833/10,False,False
+leave_one_technology_out,Geothermal,2025-06_H12,854,721611/10,False,False
+leave_one_technology_out,Geothermal,2025-06_H3,343,228313/10,False,False
+leave_one_technology_out,Geothermal,2025-06_H6,580,211238/5,False,False
+leave_one_technology_out,Geothermal,2025-09_H3,392,31295,False,False
+leave_one_technology_out,Geothermal,2025-09_H6,541,438511/10,False,False
+leave_one_technology_out,Geothermal,2025-12_H3,357,55489/2,False,False
+leave_one_technology_out,Geothermal,2025-12_H6,589,49168,False,False
+leave_one_technology_out,Geothermal,2026-03_H3,472,75841/2,False,False
+technology_only,Landfill Gas,2023-12_H12,1,3,False,False
+technology_only,Landfill Gas,2023-12_H3,1,3,False,False
+technology_only,Landfill Gas,2023-12_H6,1,3,False,False
+technology_only,Landfill Gas,2024-03_H12,3,31/5,False,False
+technology_only,Landfill Gas,2024-03_H3,1,3,False,False
+technology_only,Landfill Gas,2024-03_H6,1,3,False,False
+technology_only,Landfill Gas,2024-06_H12,3,31/5,False,False
+technology_only,Landfill Gas,2024-06_H3,0,0,True,True
+technology_only,Landfill Gas,2024-06_H6,3,31/5,False,False
+technology_only,Landfill Gas,2024-09_H12,1,3,False,False
+technology_only,Landfill Gas,2024-09_H3,1,3,False,False
+technology_only,Landfill Gas,2024-09_H6,1,3,False,False
+technology_only,Landfill Gas,2024-12_H12,1,3,False,False
+technology_only,Landfill Gas,2024-12_H3,0,0,True,True
+technology_only,Landfill Gas,2024-12_H6,1,3,False,False
+technology_only,Landfill Gas,2025-03_H12,2,6,False,False
+technology_only,Landfill Gas,2025-03_H3,0,0,True,True
+technology_only,Landfill Gas,2025-03_H6,1,3,False,False
+technology_only,Landfill Gas,2025-06_H12,2,6,False,False
+technology_only,Landfill Gas,2025-06_H3,0,0,True,True
+technology_only,Landfill Gas,2025-06_H6,1,3,False,False
+technology_only,Landfill Gas,2025-09_H3,0,0,True,True
+technology_only,Landfill Gas,2025-09_H6,1,3,False,False
+technology_only,Landfill Gas,2025-12_H3,1,3,False,False
+technology_only,Landfill Gas,2025-12_H6,1,3,False,False
+technology_only,Landfill Gas,2026-03_H3,0,0,True,True
+leave_one_technology_out,Landfill Gas,2023-12_H12,812,315146/5,False,False
+leave_one_technology_out,Landfill Gas,2023-12_H3,318,39111/2,False,False
+leave_one_technology_out,Landfill Gas,2023-12_H6,531,187038/5,False,False
+leave_one_technology_out,Landfill Gas,2024-03_H12,819,299394/5,False,False
+leave_one_technology_out,Landfill Gas,2024-03_H3,352,123834/5,False,False
+leave_one_technology_out,Landfill Gas,2024-03_H6,521,172463/5,False,False
+leave_one_technology_out,Landfill Gas,2024-06_H12,876,632283/10,False,False
+leave_one_technology_out,Landfill Gas,2024-06_H3,340,211423/10,False,False
+leave_one_technology_out,Landfill Gas,2024-06_H6,681,428059/10,False,False
+leave_one_technology_out,Landfill Gas,2024-09_H12,866,619221/10,False,False
+leave_one_technology_out,Landfill Gas,2024-09_H3,537,165488/5,False,False
+leave_one_technology_out,Landfill Gas,2024-09_H6,664,41690,False,False
+leave_one_technology_out,Landfill Gas,2024-12_H12,869,636627/10,False,False
+leave_one_technology_out,Landfill Gas,2024-12_H3,352,101519/5,False,False
+leave_one_technology_out,Landfill Gas,2024-12_H6,543,179161/5,False,False
+leave_one_technology_out,Landfill Gas,2025-03_H12,849,658193/10,False,False
+leave_one_technology_out,Landfill Gas,2025-03_H3,353,121583/5,False,False
+leave_one_technology_out,Landfill Gas,2025-03_H6,519,356803/10,False,False
+leave_one_technology_out,Landfill Gas,2025-06_H12,853,722081/10,False,False
+leave_one_technology_out,Landfill Gas,2025-06_H3,343,228313/10,False,False
+leave_one_technology_out,Landfill Gas,2025-06_H6,579,211223/5,False,False
+leave_one_technology_out,Landfill Gas,2025-09_H3,392,31295,False,False
+leave_one_technology_out,Landfill Gas,2025-09_H6,540,438481/10,False,False
+leave_one_technology_out,Landfill Gas,2025-12_H3,356,55483/2,False,False
+leave_one_technology_out,Landfill Gas,2025-12_H6,589,49218,False,False
+leave_one_technology_out,Landfill Gas,2026-03_H3,472,75841/2,False,False
+technology_only,Natural Gas Fired Combined Cycle,2023-12_H12,2,489/5,False,False
+technology_only,Natural Gas Fired Combined Cycle,2023-12_H3,0,0,True,True
+technology_only,Natural Gas Fired Combined Cycle,2023-12_H6,1,489/10,False,False
+technology_only,Natural Gas Fired Combined Cycle,2024-03_H12,7,2007/2,False,False
+technology_only,Natural Gas Fired Combined Cycle,2024-03_H3,1,489/10,False,False
+technology_only,Natural Gas Fired Combined Cycle,2024-03_H6,2,489/5,False,False
+technology_only,Natural Gas Fired Combined Cycle,2024-06_H12,6,1837,False,False
+technology_only,Natural Gas Fired Combined Cycle,2024-06_H3,2,489/5,False,False
+technology_only,Natural Gas Fired Combined Cycle,2024-06_H6,2,489/5,False,False
+technology_only,Natural Gas Fired Combined Cycle,2024-09_H12,8,8549/5,False,False
+technology_only,Natural Gas Fired Combined Cycle,2024-09_H3,4,653/5,False,False
+technology_only,Natural Gas Fired Combined Cycle,2024-09_H6,4,653/5,False,False
+technology_only,Natural Gas Fired Combined Cycle,2024-12_H12,6,1612,False,False
+technology_only,Natural Gas Fired Combined Cycle,2024-12_H3,1,82/5,False,False
+technology_only,Natural Gas Fired Combined Cycle,2024-12_H6,2,7393/10,False,False
+technology_only,Natural Gas Fired Combined Cycle,2025-03_H12,8,13408/5,False,False
+technology_only,Natural Gas Fired Combined Cycle,2025-03_H3,1,7229/10,False,False
+technology_only,Natural Gas Fired Combined Cycle,2025-03_H6,3,15629/10,False,False
+technology_only,Natural Gas Fired Combined Cycle,2025-06_H12,11,19938/5,False,False
+technology_only,Natural Gas Fired Combined Cycle,2025-06_H3,1,420,False,False
+technology_only,Natural Gas Fired Combined Cycle,2025-06_H6,4,15793/10,False,False
+technology_only,Natural Gas Fired Combined Cycle,2025-09_H3,4,15793/10,False,False
+technology_only,Natural Gas Fired Combined Cycle,2025-09_H6,7,26653/10,False,False
+technology_only,Natural Gas Fired Combined Cycle,2025-12_H3,3,1086,False,False
+technology_only,Natural Gas Fired Combined Cycle,2025-12_H6,6,2392,False,False
+technology_only,Natural Gas Fired Combined Cycle,2026-03_H3,3,4887/5,False,False
+leave_one_technology_out,Natural Gas Fired Combined Cycle,2023-12_H12,811,314672/5,False,False
+leave_one_technology_out,Natural Gas Fired Combined Cycle,2023-12_H3,319,39117/2,False,False
+leave_one_technology_out,Natural Gas Fired Combined Cycle,2023-12_H6,531,373617/10,False,False
+leave_one_technology_out,Natural Gas Fired Combined Cycle,2024-03_H12,815,117763/2,False,False
+leave_one_technology_out,Natural Gas Fired Combined Cycle,2024-03_H3,352,247209/10,False,False
+leave_one_technology_out,Natural Gas Fired Combined Cycle,2024-03_H6,520,171989/5,False,False
+leave_one_technology_out,Natural Gas Fired Combined Cycle,2024-06_H12,873,122795/2,False,False
+leave_one_technology_out,Natural Gas Fired Combined Cycle,2024-06_H3,338,42089/2,False,False
+leave_one_technology_out,Natural Gas Fired Combined Cycle,2024-06_H6,682,427143/10,False,False
+leave_one_technology_out,Natural Gas Fired Combined Cycle,2024-09_H12,859,602153/10,False,False
+leave_one_technology_out,Natural Gas Fired Combined Cycle,2024-09_H3,534,32970,False,False
+leave_one_technology_out,Natural Gas Fired Combined Cycle,2024-09_H6,661,207812/5,False,False
+leave_one_technology_out,Natural Gas Fired Combined Cycle,2024-12_H12,864,620537/10,False,False
+leave_one_technology_out,Natural Gas Fired Combined Cycle,2024-12_H3,351,101437/5,False,False
+leave_one_technology_out,Natural Gas Fired Combined Cycle,2024-12_H6,542,350959/10,False,False
+leave_one_technology_out,Natural Gas Fired Combined Cycle,2025-03_H12,843,631437/10,False,False
+leave_one_technology_out,Natural Gas Fired Combined Cycle,2025-03_H3,352,235937/10,False,False
+leave_one_technology_out,Natural Gas Fired Combined Cycle,2025-03_H6,517,170602/5,False,False
+leave_one_technology_out,Natural Gas Fired Combined Cycle,2025-06_H12,844,136453/2,False,False
+leave_one_technology_out,Natural Gas Fired Combined Cycle,2025-06_H3,342,224113/10,False,False
+leave_one_technology_out,Natural Gas Fired Combined Cycle,2025-06_H6,576,406683/10,False,False
+leave_one_technology_out,Natural Gas Fired Combined Cycle,2025-09_H3,388,297157/10,False,False
+leave_one_technology_out,Natural Gas Fired Combined Cycle,2025-09_H6,534,205929/5,False,False
+leave_one_technology_out,Natural Gas Fired Combined Cycle,2025-12_H3,354,53317/2,False,False
+leave_one_technology_out,Natural Gas Fired Combined Cycle,2025-12_H6,584,46829,False,False
+leave_one_technology_out,Natural Gas Fired Combined Cycle,2026-03_H3,469,369431/10,False,False
+technology_only,Natural Gas Fired Combustion Turbine,2023-12_H12,20,11167/5,False,False
+technology_only,Natural Gas Fired Combustion Turbine,2023-12_H3,2,115,False,False
+technology_only,Natural Gas Fired Combustion Turbine,2023-12_H6,12,3409/5,False,False
+technology_only,Natural Gas Fired Combustion Turbine,2024-03_H12,20,22641/10,False,False
+technology_only,Natural Gas Fired Combustion Turbine,2024-03_H3,9,549,False,False
+technology_only,Natural Gas Fired Combustion Turbine,2024-03_H6,16,8503/5,False,False
+technology_only,Natural Gas Fired Combustion Turbine,2024-06_H12,21,15381/5,False,False
+technology_only,Natural Gas Fired Combustion Turbine,2024-06_H3,7,760,False,False
+technology_only,Natural Gas Fired Combustion Turbine,2024-06_H6,12,1826,False,False
+technology_only,Natural Gas Fired Combustion Turbine,2024-09_H12,22,27583/10,False,False
+technology_only,Natural Gas Fired Combustion Turbine,2024-09_H3,6,6254/5,False,False
+technology_only,Natural Gas Fired Combustion Turbine,2024-09_H6,7,6464/5,False,False
+technology_only,Natural Gas Fired Combustion Turbine,2024-12_H12,34,5219/2,False,False
+technology_only,Natural Gas Fired Combustion Turbine,2024-12_H3,3,570,False,False
+technology_only,Natural Gas Fired Combustion Turbine,2024-12_H6,17,1565,False,False
+technology_only,Natural Gas Fired Combustion Turbine,2025-03_H12,37,27137/10,False,False
+technology_only,Natural Gas Fired Combustion Turbine,2025-03_H3,14,15577/10,False,False
+technology_only,Natural Gas Fired Combustion Turbine,2025-03_H6,30,24771/10,False,False
+technology_only,Natural Gas Fired Combustion Turbine,2025-06_H12,34,14198/5,False,False
+technology_only,Natural Gas Fired Combustion Turbine,2025-06_H3,13,6723/10,False,False
+technology_only,Natural Gas Fired Combustion Turbine,2025-06_H6,20,5638/5,False,False
+technology_only,Natural Gas Fired Combustion Turbine,2025-09_H3,13,6341/10,False,False
+technology_only,Natural Gas Fired Combustion Turbine,2025-09_H6,15,7303/10,False,False
+technology_only,Natural Gas Fired Combustion Turbine,2025-12_H3,11,1019/2,False,False
+technology_only,Natural Gas Fired Combustion Turbine,2025-12_H6,20,20293/10,False,False
+technology_only,Natural Gas Fired Combustion Turbine,2026-03_H3,20,9604/5,False,False
+leave_one_technology_out,Natural Gas Fired Combustion Turbine,2023-12_H12,793,303994/5,False,False
+leave_one_technology_out,Natural Gas Fired Combustion Turbine,2023-12_H3,317,38887/2,False,False
+leave_one_technology_out,Natural Gas Fired Combustion Turbine,2023-12_H6,520,183644/5,False,False
+leave_one_technology_out,Natural Gas Fired Combustion Turbine,2024-03_H12,802,576209/10,False,False
+leave_one_technology_out,Natural Gas Fired Combustion Turbine,2024-03_H3,344,121104/5,False,False
+leave_one_technology_out,Natural Gas Fired Combustion Turbine,2024-03_H6,506,32795,False,False
+leave_one_technology_out,Natural Gas Fired Combustion Turbine,2024-06_H12,858,601583/10,False,False
+leave_one_technology_out,Natural Gas Fired Combustion Turbine,2024-06_H3,333,203823/10,False,False
+leave_one_technology_out,Natural Gas Fired Combustion Turbine,2024-06_H6,672,409861/10,False,False
+leave_one_technology_out,Natural Gas Fired Combustion Turbine,2024-09_H12,845,295834/5,False,False
+leave_one_technology_out,Natural Gas Fired Combustion Turbine,2024-09_H3,532,159249/5,False,False
+leave_one_technology_out,Natural Gas Fired Combustion Turbine,2024-09_H6,658,202001/5,False,False
+leave_one_technology_out,Natural Gas Fired Combustion Turbine,2024-12_H12,836,305281/5,False,False
+leave_one_technology_out,Natural Gas Fired Combustion Turbine,2024-12_H3,349,98669/5,False,False
+leave_one_technology_out,Natural Gas Fired Combustion Turbine,2024-12_H6,527,171351/5,False,False
+leave_one_technology_out,Natural Gas Fired Combustion Turbine,2025-03_H12,814,315558/5,False,False
+leave_one_technology_out,Natural Gas Fired Combustion Turbine,2025-03_H3,339,227589/10,False,False
+leave_one_technology_out,Natural Gas Fired Combustion Turbine,2025-03_H6,490,166031/5,False,False
+leave_one_technology_out,Natural Gas Fired Combustion Turbine,2025-06_H12,821,138749/2,False,False
+leave_one_technology_out,Natural Gas Fired Combustion Turbine,2025-06_H3,330,22159,False,False
+leave_one_technology_out,Natural Gas Fired Combustion Turbine,2025-06_H6,560,41120,False,False
+leave_one_technology_out,Natural Gas Fired Combustion Turbine,2025-09_H3,379,306609/10,False,False
+leave_one_technology_out,Natural Gas Fired Combustion Turbine,2025-09_H6,526,215604/5,False,False
+leave_one_technology_out,Natural Gas Fired Combustion Turbine,2025-12_H3,346,27235,False,False
+leave_one_technology_out,Natural Gas Fired Combustion Turbine,2025-12_H6,570,471917/10,False,False
+leave_one_technology_out,Natural Gas Fired Combustion Turbine,2026-03_H3,452,359997/10,False,False
+technology_only,Natural Gas Internal Combustion Engine,2023-12_H12,32,433,False,False
+technology_only,Natural Gas Internal Combustion Engine,2023-12_H3,10,1033/10,False,False
+technology_only,Natural Gas Internal Combustion Engine,2023-12_H6,14,221/2,False,False
+technology_only,Natural Gas Internal Combustion Engine,2024-03_H12,33,4027/10,False,False
+technology_only,Natural Gas Internal Combustion Engine,2024-03_H3,13,1121/10,False,False
+technology_only,Natural Gas Internal Combustion Engine,2024-03_H6,26,2807/10,False,False
+technology_only,Natural Gas Internal Combustion Engine,2024-06_H12,34,4717/10,False,False
+technology_only,Natural Gas Internal Combustion Engine,2024-06_H3,9,633/10,False,False
+technology_only,Natural Gas Internal Combustion Engine,2024-06_H6,26,3507/10,False,False
+technology_only,Natural Gas Internal Combustion Engine,2024-09_H12,42,7247/10,False,False
+technology_only,Natural Gas Internal Combustion Engine,2024-09_H3,16,3309/10,False,False
+technology_only,Natural Gas Internal Combustion Engine,2024-09_H6,23,4463/10,False,False
+technology_only,Natural Gas Internal Combustion Engine,2024-12_H12,44,3103/5,False,False
+technology_only,Natural Gas Internal Combustion Engine,2024-12_H3,20,3403/10,False,False
+technology_only,Natural Gas Internal Combustion Engine,2024-12_H6,21,3429/10,False,False
+technology_only,Natural Gas Internal Combustion Engine,2025-03_H12,39,2606/5,False,False
+technology_only,Natural Gas Internal Combustion Engine,2025-03_H3,9,120,False,False
+technology_only,Natural Gas Internal Combustion Engine,2025-03_H6,29,2318/5,False,False
+technology_only,Natural Gas Internal Combustion Engine,2025-06_H12,48,2521/5,False,False
+technology_only,Natural Gas Internal Combustion Engine,2025-06_H3,21,3481/10,False,False
+technology_only,Natural Gas Internal Combustion Engine,2025-06_H6,39,4823/10,False,False
+technology_only,Natural Gas Internal Combustion Engine,2025-09_H3,26,1482/5,False,False
+technology_only,Natural Gas Internal Combustion Engine,2025-09_H6,27,2989/10,False,False
+technology_only,Natural Gas Internal Combustion Engine,2025-12_H3,13,163/5,False,False
+technology_only,Natural Gas Internal Combustion Engine,2025-12_H6,28,719/10,False,False
+technology_only,Natural Gas Internal Combustion Engine,2026-03_H3,21,2149/10,False,False
+leave_one_technology_out,Natural Gas Internal Combustion Engine,2023-12_H12,781,312996/5,False,False
+leave_one_technology_out,Natural Gas Internal Combustion Engine,2023-12_H3,309,97276/5,False,False
+leave_one_technology_out,Natural Gas Internal Combustion Engine,2023-12_H6,518,373001/10,False,False
+leave_one_technology_out,Natural Gas Internal Combustion Engine,2024-03_H12,789,594823/10,False,False
+leave_one_technology_out,Natural Gas Internal Combustion Engine,2024-03_H3,340,246577/10,False,False
+leave_one_technology_out,Natural Gas Internal Combustion Engine,2024-03_H6,496,342149/10,False,False
+leave_one_technology_out,Natural Gas Internal Combustion Engine,2024-06_H12,845,313814/5,False,False
+leave_one_technology_out,Natural Gas Internal Combustion Engine,2024-06_H3,331,21079,False,False
+leave_one_technology_out,Natural Gas Internal Combustion Engine,2024-06_H6,658,212307/5,False,False
+leave_one_technology_out,Natural Gas Internal Combustion Engine,2024-09_H12,825,306002/5,False,False
+leave_one_technology_out,Natural Gas Internal Combustion Engine,2024-09_H3,522,327697/10,False,False
+leave_one_technology_out,Natural Gas Internal Combustion Engine,2024-09_H6,642,412467/10,False,False
+leave_one_technology_out,Natural Gas Internal Combustion Engine,2024-12_H12,826,630451/10,False,False
+leave_one_technology_out,Natural Gas Internal Combustion Engine,2024-12_H3,332,39927/2,False,False
+leave_one_technology_out,Natural Gas Internal Combustion Engine,2024-12_H6,523,354923/10,False,False
+leave_one_technology_out,Natural Gas Internal Combustion Engine,2025-03_H12,812,653041/10,False,False
+leave_one_technology_out,Natural Gas Internal Combustion Engine,2025-03_H3,344,120983/5,False,False
+leave_one_technology_out,Natural Gas Internal Combustion Engine,2025-03_H6,491,352197/10,False,False
+leave_one_technology_out,Natural Gas Internal Combustion Engine,2025-06_H12,807,717099/10,False,False
+leave_one_technology_out,Natural Gas Internal Combustion Engine,2025-06_H3,322,112416/5,False,False
+leave_one_technology_out,Natural Gas Internal Combustion Engine,2025-06_H6,541,417653/10,False,False
+leave_one_technology_out,Natural Gas Internal Combustion Engine,2025-09_H3,366,154993/5,False,False
+leave_one_technology_out,Natural Gas Internal Combustion Engine,2025-09_H6,514,217761/5,False,False
+leave_one_technology_out,Natural Gas Internal Combustion Engine,2025-12_H3,344,277119/10,False,False
+leave_one_technology_out,Natural Gas Internal Combustion Engine,2025-12_H6,562,491491/10,False,False
+leave_one_technology_out,Natural Gas Internal Combustion Engine,2026-03_H3,451,188528/5,False,False
+technology_only,Natural Gas Steam Turbine,2023-12_H12,2,137/10,False,False
+technology_only,Natural Gas Steam Turbine,2023-12_H3,0,0,True,True
+technology_only,Natural Gas Steam Turbine,2023-12_H6,2,137/10,False,False
+technology_only,Natural Gas Steam Turbine,2024-03_H12,2,137/10,False,False
+technology_only,Natural Gas Steam Turbine,2024-03_H3,2,137/10,False,False
+technology_only,Natural Gas Steam Turbine,2024-03_H6,2,137/10,False,False
+technology_only,Natural Gas Steam Turbine,2024-06_H12,2,137/10,False,False
+technology_only,Natural Gas Steam Turbine,2024-06_H3,2,137/10,False,False
+technology_only,Natural Gas Steam Turbine,2024-06_H6,2,137/10,False,False
+technology_only,Natural Gas Steam Turbine,2024-09_H12,1,9,False,False
+technology_only,Natural Gas Steam Turbine,2024-09_H3,1,9,False,False
+technology_only,Natural Gas Steam Turbine,2024-09_H6,1,9,False,False
+technology_only,Natural Gas Steam Turbine,2024-12_H12,0,0,True,True
+technology_only,Natural Gas Steam Turbine,2024-12_H3,0,0,True,True
+technology_only,Natural Gas Steam Turbine,2024-12_H6,0,0,True,True
+technology_only,Natural Gas Steam Turbine,2025-03_H12,1,9,False,False
+technology_only,Natural Gas Steam Turbine,2025-03_H3,0,0,True,True
+technology_only,Natural Gas Steam Turbine,2025-03_H6,0,0,True,True
+technology_only,Natural Gas Steam Turbine,2025-06_H12,1,9,False,False
+technology_only,Natural Gas Steam Turbine,2025-06_H3,0,0,True,True
+technology_only,Natural Gas Steam Turbine,2025-06_H6,1,9,False,False
+technology_only,Natural Gas Steam Turbine,2025-09_H3,1,9,False,False
+technology_only,Natural Gas Steam Turbine,2025-09_H6,1,9,False,False
+technology_only,Natural Gas Steam Turbine,2025-12_H3,0,0,True,True
+technology_only,Natural Gas Steam Turbine,2025-12_H6,1,9,False,False
+technology_only,Natural Gas Steam Turbine,2026-03_H3,0,0,True,True
+leave_one_technology_out,Natural Gas Steam Turbine,2023-12_H12,811,126037/2,False,False
+leave_one_technology_out,Natural Gas Steam Turbine,2023-12_H3,319,39117/2,False,False
+leave_one_technology_out,Natural Gas Steam Turbine,2023-12_H6,530,373969/10,False,False
+leave_one_technology_out,Natural Gas Steam Turbine,2024-03_H12,820,598713/10,False,False
+leave_one_technology_out,Natural Gas Steam Turbine,2024-03_H3,351,247561/10,False,False
+leave_one_technology_out,Natural Gas Steam Turbine,2024-03_H6,520,344819/10,False,False
+leave_one_technology_out,Natural Gas Steam Turbine,2024-06_H12,877,316104/5,False,False
+leave_one_technology_out,Natural Gas Steam Turbine,2024-06_H3,338,105643/5,False,False
+leave_one_technology_out,Natural Gas Steam Turbine,2024-06_H6,682,213992/5,False,False
+leave_one_technology_out,Natural Gas Steam Turbine,2024-09_H12,866,619161/10,False,False
+leave_one_technology_out,Natural Gas Steam Turbine,2024-09_H3,537,165458/5,False,False
+leave_one_technology_out,Natural Gas Steam Turbine,2024-09_H6,664,41684,False,False
+leave_one_technology_out,Natural Gas Steam Turbine,2024-12_H12,870,636657/10,False,False
+leave_one_technology_out,Natural Gas Steam Turbine,2024-12_H3,352,101519/5,False,False
+leave_one_technology_out,Natural Gas Steam Turbine,2024-12_H6,544,179176/5,False,False
+leave_one_technology_out,Natural Gas Steam Turbine,2025-03_H12,850,658163/10,False,False
+leave_one_technology_out,Natural Gas Steam Turbine,2025-03_H3,353,121583/5,False,False
+leave_one_technology_out,Natural Gas Steam Turbine,2025-03_H6,520,356833/10,False,False
+leave_one_technology_out,Natural Gas Steam Turbine,2025-06_H12,854,722051/10,False,False
+leave_one_technology_out,Natural Gas Steam Turbine,2025-06_H3,343,228313/10,False,False
+leave_one_technology_out,Natural Gas Steam Turbine,2025-06_H6,579,211193/5,False,False
+leave_one_technology_out,Natural Gas Steam Turbine,2025-09_H3,391,31286,False,False
+leave_one_technology_out,Natural Gas Steam Turbine,2025-09_H6,540,438421/10,False,False
+leave_one_technology_out,Natural Gas Steam Turbine,2025-12_H3,357,55489/2,False,False
+leave_one_technology_out,Natural Gas Steam Turbine,2025-12_H6,589,49212,False,False
+leave_one_technology_out,Natural Gas Steam Turbine,2026-03_H3,472,75841/2,False,False
+technology_only,Nuclear,2023-12_H12,1,1114,False,False
+technology_only,Nuclear,2023-12_H3,1,1114,False,False
+technology_only,Nuclear,2023-12_H6,1,1114,False,False
+technology_only,Nuclear,2024-03_H12,1,1114,False,False
+technology_only,Nuclear,2024-03_H3,1,1114,False,False
+technology_only,Nuclear,2024-03_H6,1,1114,False,False
+technology_only,Nuclear,2024-06_H12,0,0,True,True
+technology_only,Nuclear,2024-06_H3,0,0,True,True
+technology_only,Nuclear,2024-06_H6,0,0,True,True
+technology_only,Nuclear,2024-09_H12,0,0,True,True
+technology_only,Nuclear,2024-09_H3,0,0,True,True
+technology_only,Nuclear,2024-09_H6,0,0,True,True
+technology_only,Nuclear,2024-12_H12,0,0,True,True
+technology_only,Nuclear,2024-12_H3,0,0,True,True
+technology_only,Nuclear,2024-12_H6,0,0,True,True
+technology_only,Nuclear,2025-03_H12,0,0,True,True
+technology_only,Nuclear,2025-03_H3,0,0,True,True
+technology_only,Nuclear,2025-03_H6,0,0,True,True
+technology_only,Nuclear,2025-06_H12,0,0,True,True
+technology_only,Nuclear,2025-06_H3,0,0,True,True
+technology_only,Nuclear,2025-06_H6,0,0,True,True
+technology_only,Nuclear,2025-09_H3,0,0,True,True
+technology_only,Nuclear,2025-09_H6,0,0,True,True
+technology_only,Nuclear,2025-12_H3,0,0,True,True
+technology_only,Nuclear,2025-12_H6,0,0,True,True
+technology_only,Nuclear,2026-03_H3,0,0,True,True
+leave_one_technology_out,Nuclear,2023-12_H12,812,309591/5,False,False
+leave_one_technology_out,Nuclear,2023-12_H3,318,36889/2,False,False
+leave_one_technology_out,Nuclear,2023-12_H6,531,181483/5,False,False
+leave_one_technology_out,Nuclear,2024-03_H12,821,58771,False,False
+leave_one_technology_out,Nuclear,2024-03_H3,352,118279/5,False,False
+leave_one_technology_out,Nuclear,2024-03_H6,521,166908/5,False,False
+leave_one_technology_out,Nuclear,2024-06_H12,879,126469/2,False,False
+leave_one_technology_out,Nuclear,2024-06_H3,340,211423/10,False,False
+leave_one_technology_out,Nuclear,2024-06_H6,684,428121/10,False,False
+leave_one_technology_out,Nuclear,2024-09_H12,867,619251/10,False,False
+leave_one_technology_out,Nuclear,2024-09_H3,538,165503/5,False,False
+leave_one_technology_out,Nuclear,2024-09_H6,665,41693,False,False
+leave_one_technology_out,Nuclear,2024-12_H12,870,636657/10,False,False
+leave_one_technology_out,Nuclear,2024-12_H3,352,101519/5,False,False
+leave_one_technology_out,Nuclear,2024-12_H6,544,179176/5,False,False
+leave_one_technology_out,Nuclear,2025-03_H12,851,658253/10,False,False
+leave_one_technology_out,Nuclear,2025-03_H3,353,121583/5,False,False
+leave_one_technology_out,Nuclear,2025-03_H6,520,356833/10,False,False
+leave_one_technology_out,Nuclear,2025-06_H12,855,722141/10,False,False
+leave_one_technology_out,Nuclear,2025-06_H3,343,228313/10,False,False
+leave_one_technology_out,Nuclear,2025-06_H6,580,211238/5,False,False
+leave_one_technology_out,Nuclear,2025-09_H3,392,31295,False,False
+leave_one_technology_out,Nuclear,2025-09_H6,541,438511/10,False,False
+leave_one_technology_out,Nuclear,2025-12_H3,357,55489/2,False,False
+leave_one_technology_out,Nuclear,2025-12_H6,590,49221,False,False
+leave_one_technology_out,Nuclear,2026-03_H3,472,75841/2,False,False
+technology_only,Offshore Wind Turbine,2023-12_H12,3,2145,False,False
+technology_only,Offshore Wind Turbine,2023-12_H3,1,130,False,False
+technology_only,Offshore Wind Turbine,2023-12_H6,2,1345,False,False
+technology_only,Offshore Wind Turbine,2024-03_H12,2,930,False,False
+technology_only,Offshore Wind Turbine,2024-03_H3,1,130,False,False
+technology_only,Offshore Wind Turbine,2024-03_H6,1,130,False,False
+technology_only,Offshore Wind Turbine,2024-06_H12,2,930,False,False
+technology_only,Offshore Wind Turbine,2024-06_H3,1,130,False,False
+technology_only,Offshore Wind Turbine,2024-06_H6,2,930,False,False
+technology_only,Offshore Wind Turbine,2024-09_H12,2,1515,False,False
+technology_only,Offshore Wind Turbine,2024-09_H3,0,0,True,True
+technology_only,Offshore Wind Turbine,2024-09_H6,0,0,True,True
+technology_only,Offshore Wind Turbine,2024-12_H12,2,1515,False,False
+technology_only,Offshore Wind Turbine,2024-12_H3,0,0,True,True
+technology_only,Offshore Wind Turbine,2024-12_H6,1,800,False,False
+technology_only,Offshore Wind Turbine,2025-03_H12,1,800,False,False
+technology_only,Offshore Wind Turbine,2025-03_H3,0,0,True,True
+technology_only,Offshore Wind Turbine,2025-03_H6,0,0,True,True
+technology_only,Offshore Wind Turbine,2025-06_H12,1,800,False,False
+technology_only,Offshore Wind Turbine,2025-06_H3,0,0,True,True
+technology_only,Offshore Wind Turbine,2025-06_H6,1,800,False,False
+technology_only,Offshore Wind Turbine,2025-09_H3,1,800,False,False
+technology_only,Offshore Wind Turbine,2025-09_H6,1,800,False,False
+technology_only,Offshore Wind Turbine,2025-12_H3,1,800,False,False
+technology_only,Offshore Wind Turbine,2025-12_H6,1,800,False,False
+technology_only,Offshore Wind Turbine,2026-03_H3,1,800,False,False
+leave_one_technology_out,Offshore Wind Turbine,2023-12_H12,810,304436/5,False,False
+leave_one_technology_out,Offshore Wind Turbine,2023-12_H3,318,38857/2,False,False
+leave_one_technology_out,Offshore Wind Turbine,2023-12_H6,530,180328/5,False,False
+leave_one_technology_out,Offshore Wind Turbine,2024-03_H12,820,58955,False,False
+leave_one_technology_out,Offshore Wind Turbine,2024-03_H3,352,123199/5,False,False
+leave_one_technology_out,Offshore Wind Turbine,2024-03_H6,521,171828/5,False,False
+leave_one_technology_out,Offshore Wind Turbine,2024-06_H12,877,124609/2,False,False
+leave_one_technology_out,Offshore Wind Turbine,2024-06_H3,339,210123/10,False,False
+leave_one_technology_out,Offshore Wind Turbine,2024-06_H6,682,418821/10,False,False
+leave_one_technology_out,Offshore Wind Turbine,2024-09_H12,865,604101/10,False,False
+leave_one_technology_out,Offshore Wind Turbine,2024-09_H3,538,165503/5,False,False
+leave_one_technology_out,Offshore Wind Turbine,2024-09_H6,665,41693,False,False
+leave_one_technology_out,Offshore Wind Turbine,2024-12_H12,868,621507/10,False,False
+leave_one_technology_out,Offshore Wind Turbine,2024-12_H3,352,101519/5,False,False
+leave_one_technology_out,Offshore Wind Turbine,2024-12_H6,543,175176/5,False,False
+leave_one_technology_out,Offshore Wind Turbine,2025-03_H12,850,650253/10,False,False
+leave_one_technology_out,Offshore Wind Turbine,2025-03_H3,353,121583/5,False,False
+leave_one_technology_out,Offshore Wind Turbine,2025-03_H6,520,356833/10,False,False
+leave_one_technology_out,Offshore Wind Turbine,2025-06_H12,854,714141/10,False,False
+leave_one_technology_out,Offshore Wind Turbine,2025-06_H3,343,228313/10,False,False
+leave_one_technology_out,Offshore Wind Turbine,2025-06_H6,579,207238/5,False,False
+leave_one_technology_out,Offshore Wind Turbine,2025-09_H3,391,30495,False,False
+leave_one_technology_out,Offshore Wind Turbine,2025-09_H6,540,430511/10,False,False
+leave_one_technology_out,Offshore Wind Turbine,2025-12_H3,356,53889/2,False,False
+leave_one_technology_out,Offshore Wind Turbine,2025-12_H6,589,48421,False,False
+leave_one_technology_out,Offshore Wind Turbine,2026-03_H3,471,74241/2,False,False
+technology_only,Onshore Wind Turbine,2023-12_H12,31,60627/10,False,False
+technology_only,Onshore Wind Turbine,2023-12_H3,14,13171/5,False,False
+technology_only,Onshore Wind Turbine,2023-12_H6,23,8041/2,False,False
+technology_only,Onshore Wind Turbine,2024-03_H12,31,5194,False,False
+technology_only,Onshore Wind Turbine,2024-03_H3,17,13568/5,False,False
+technology_only,Onshore Wind Turbine,2024-03_H6,19,15134/5,False,False
+technology_only,Onshore Wind Turbine,2024-06_H12,28,24512/5,False,False
+technology_only,Onshore Wind Turbine,2024-06_H3,9,7154/5,False,False
+technology_only,Onshore Wind Turbine,2024-06_H6,20,18294/5,False,False
+technology_only,Onshore Wind Turbine,2024-09_H12,34,58763/10,False,False
+technology_only,Onshore Wind Turbine,2024-09_H3,16,29151/10,False,False
+technology_only,Onshore Wind Turbine,2024-09_H6,23,19887/5,False,False
+technology_only,Onshore Wind Turbine,2024-12_H12,40,32069/5,False,False
+technology_only,Onshore Wind Turbine,2024-12_H3,14,27297/10,False,False
+technology_only,Onshore Wind Turbine,2024-12_H6,21,34409/10,False,False
+technology_only,Onshore Wind Turbine,2025-03_H12,32,26929/5,False,False
+technology_only,Onshore Wind Turbine,2025-03_H3,13,3553/2,False,False
+technology_only,Onshore Wind Turbine,2025-03_H6,20,29639/10,False,False
+technology_only,Onshore Wind Turbine,2025-06_H12,33,9240,False,False
+technology_only,Onshore Wind Turbine,2025-06_H3,13,4661/2,False,False
+technology_only,Onshore Wind Turbine,2025-06_H6,23,4529,False,False
+technology_only,Onshore Wind Turbine,2025-09_H3,15,17758/5,False,False
+technology_only,Onshore Wind Turbine,2025-09_H6,21,21492/5,False,False
+technology_only,Onshore Wind Turbine,2025-12_H3,13,24939/10,False,False
+technology_only,Onshore Wind Turbine,2025-12_H6,16,62581/10,False,False
+technology_only,Onshore Wind Turbine,2026-03_H3,14,61383/10,False,False
+leave_one_technology_out,Onshore Wind Turbine,2023-12_H12,782,113939/2,False,False
+leave_one_technology_out,Onshore Wind Turbine,2023-12_H3,305,169243/10,False,False
+leave_one_technology_out,Onshore Wind Turbine,2023-12_H6,509,333901/10,False,False
+leave_one_technology_out,Onshore Wind Turbine,2024-03_H12,791,54691,False,False
+leave_one_technology_out,Onshore Wind Turbine,2024-03_H3,336,110281/5,False,False
+leave_one_technology_out,Onshore Wind Turbine,2024-03_H6,503,157344/5,False,False
+leave_one_technology_out,Onshore Wind Turbine,2024-06_H12,851,583321/10,False,False
+leave_one_technology_out,Onshore Wind Turbine,2024-06_H3,331,39423/2,False,False
+leave_one_technology_out,Onshore Wind Turbine,2024-06_H6,664,391533/10,False,False
+leave_one_technology_out,Onshore Wind Turbine,2024-09_H12,833,280244/5,False,False
+leave_one_technology_out,Onshore Wind Turbine,2024-09_H3,522,60371/2,False,False
+leave_one_technology_out,Onshore Wind Turbine,2024-09_H6,642,188578/5,False,False
+leave_one_technology_out,Onshore Wind Turbine,2024-12_H12,830,572519/10,False,False
+leave_one_technology_out,Onshore Wind Turbine,2024-12_H3,338,175741/10,False,False
+leave_one_technology_out,Onshore Wind Turbine,2024-12_H6,523,323943/10,False,False
+leave_one_technology_out,Onshore Wind Turbine,2025-03_H12,819,120879/2,False,False
+leave_one_technology_out,Onshore Wind Turbine,2025-03_H3,340,225401/10,False,False
+leave_one_technology_out,Onshore Wind Turbine,2025-03_H6,500,163597/5,False,False
+leave_one_technology_out,Onshore Wind Turbine,2025-06_H12,822,629741/10,False,False
+leave_one_technology_out,Onshore Wind Turbine,2025-06_H3,330,102504/5,False,False
+leave_one_technology_out,Onshore Wind Turbine,2025-06_H6,557,188593/5,False,False
+leave_one_technology_out,Onshore Wind Turbine,2025-09_H3,377,138717/5,False,False
+leave_one_technology_out,Onshore Wind Turbine,2025-09_H6,520,395527/10,False,False
+leave_one_technology_out,Onshore Wind Turbine,2025-12_H3,344,126253/5,False,False
+leave_one_technology_out,Onshore Wind Turbine,2025-12_H6,574,429629/10,False,False
+leave_one_technology_out,Onshore Wind Turbine,2026-03_H3,458,158911/5,False,False
+technology_only,Other Natural Gas,2023-12_H12,5,14,False,False
+technology_only,Other Natural Gas,2023-12_H3,5,14,False,False
+technology_only,Other Natural Gas,2023-12_H6,5,14,False,False
+technology_only,Other Natural Gas,2024-03_H12,0,0,True,True
+technology_only,Other Natural Gas,2024-03_H3,0,0,True,True
+technology_only,Other Natural Gas,2024-03_H6,0,0,True,True
+technology_only,Other Natural Gas,2024-06_H12,0,0,True,True
+technology_only,Other Natural Gas,2024-06_H3,0,0,True,True
+technology_only,Other Natural Gas,2024-06_H6,0,0,True,True
+technology_only,Other Natural Gas,2024-09_H12,0,0,True,True
+technology_only,Other Natural Gas,2024-09_H3,0,0,True,True
+technology_only,Other Natural Gas,2024-09_H6,0,0,True,True
+technology_only,Other Natural Gas,2024-12_H12,0,0,True,True
+technology_only,Other Natural Gas,2024-12_H3,0,0,True,True
+technology_only,Other Natural Gas,2024-12_H6,0,0,True,True
+technology_only,Other Natural Gas,2025-03_H12,0,0,True,True
+technology_only,Other Natural Gas,2025-03_H3,0,0,True,True
+technology_only,Other Natural Gas,2025-03_H6,0,0,True,True
+technology_only,Other Natural Gas,2025-06_H12,0,0,True,True
+technology_only,Other Natural Gas,2025-06_H3,0,0,True,True
+technology_only,Other Natural Gas,2025-06_H6,0,0,True,True
+technology_only,Other Natural Gas,2025-09_H3,0,0,True,True
+technology_only,Other Natural Gas,2025-09_H6,0,0,True,True
+technology_only,Other Natural Gas,2025-12_H3,0,0,True,True
+technology_only,Other Natural Gas,2025-12_H6,0,0,True,True
+technology_only,Other Natural Gas,2026-03_H3,0,0,True,True
+leave_one_technology_out,Other Natural Gas,2023-12_H12,808,315091/5,False,False
+leave_one_technology_out,Other Natural Gas,2023-12_H3,314,39089/2,False,False
+leave_one_technology_out,Other Natural Gas,2023-12_H6,527,186983/5,False,False
+leave_one_technology_out,Other Natural Gas,2024-03_H12,822,59885,False,False
+leave_one_technology_out,Other Natural Gas,2024-03_H3,353,123849/5,False,False
+leave_one_technology_out,Other Natural Gas,2024-03_H6,522,172478/5,False,False
+leave_one_technology_out,Other Natural Gas,2024-06_H12,879,126469/2,False,False
+leave_one_technology_out,Other Natural Gas,2024-06_H3,340,211423/10,False,False
+leave_one_technology_out,Other Natural Gas,2024-06_H6,684,428121/10,False,False
+leave_one_technology_out,Other Natural Gas,2024-09_H12,867,619251/10,False,False
+leave_one_technology_out,Other Natural Gas,2024-09_H3,538,165503/5,False,False
+leave_one_technology_out,Other Natural Gas,2024-09_H6,665,41693,False,False
+leave_one_technology_out,Other Natural Gas,2024-12_H12,870,636657/10,False,False
+leave_one_technology_out,Other Natural Gas,2024-12_H3,352,101519/5,False,False
+leave_one_technology_out,Other Natural Gas,2024-12_H6,544,179176/5,False,False
+leave_one_technology_out,Other Natural Gas,2025-03_H12,851,658253/10,False,False
+leave_one_technology_out,Other Natural Gas,2025-03_H3,353,121583/5,False,False
+leave_one_technology_out,Other Natural Gas,2025-03_H6,520,356833/10,False,False
+leave_one_technology_out,Other Natural Gas,2025-06_H12,855,722141/10,False,False
+leave_one_technology_out,Other Natural Gas,2025-06_H3,343,228313/10,False,False
+leave_one_technology_out,Other Natural Gas,2025-06_H6,580,211238/5,False,False
+leave_one_technology_out,Other Natural Gas,2025-09_H3,392,31295,False,False
+leave_one_technology_out,Other Natural Gas,2025-09_H6,541,438511/10,False,False
+leave_one_technology_out,Other Natural Gas,2025-12_H3,357,55489/2,False,False
+leave_one_technology_out,Other Natural Gas,2025-12_H6,590,49221,False,False
+leave_one_technology_out,Other Natural Gas,2026-03_H3,472,75841/2,False,False
+technology_only,Other Waste Biomass,2023-12_H12,5,128/5,False,False
+technology_only,Other Waste Biomass,2023-12_H3,1,2,False,False
+technology_only,Other Waste Biomass,2023-12_H6,5,128/5,False,False
+technology_only,Other Waste Biomass,2024-03_H12,8,149/5,False,False
+technology_only,Other Waste Biomass,2024-03_H3,8,149/5,False,False
+technology_only,Other Waste Biomass,2024-03_H6,8,149/5,False,False
+technology_only,Other Waste Biomass,2024-06_H12,8,48,False,False
+technology_only,Other Waste Biomass,2024-06_H3,7,12,False,False
+technology_only,Other Waste Biomass,2024-06_H6,7,12,False,False
+technology_only,Other Waste Biomass,2024-09_H12,7,224/5,False,False
+technology_only,Other Waste Biomass,2024-09_H3,4,31/5,False,False
+technology_only,Other Waste Biomass,2024-09_H6,6,44/5,False,False
+technology_only,Other Waste Biomass,2024-12_H12,5,207/5,False,False
+technology_only,Other Waste Biomass,2024-12_H3,4,27/5,False,False
+technology_only,Other Waste Biomass,2024-12_H6,4,27/5,False,False
+technology_only,Other Waste Biomass,2025-03_H12,5,207/5,False,False
+technology_only,Other Waste Biomass,2025-03_H3,4,27/5,False,False
+technology_only,Other Waste Biomass,2025-03_H6,4,27/5,False,False
+technology_only,Other Waste Biomass,2025-06_H12,6,37/5,False,False
+technology_only,Other Waste Biomass,2025-06_H3,6,37/5,False,False
+technology_only,Other Waste Biomass,2025-06_H6,6,37/5,False,False
+technology_only,Other Waste Biomass,2025-09_H3,6,37/5,False,False
+technology_only,Other Waste Biomass,2025-09_H6,6,37/5,False,False
+technology_only,Other Waste Biomass,2025-12_H3,4,24/5,False,False
+technology_only,Other Waste Biomass,2025-12_H6,6,37/5,False,False
+technology_only,Other Waste Biomass,2026-03_H3,2,13/5,False,False
+leave_one_technology_out,Other Waste Biomass,2023-12_H12,808,315033/5,False,False
+leave_one_technology_out,Other Waste Biomass,2023-12_H3,318,39113/2,False,False
+leave_one_technology_out,Other Waste Biomass,2023-12_H6,527,37385,False,False
+leave_one_technology_out,Other Waste Biomass,2024-03_H12,814,299276/5,False,False
+leave_one_technology_out,Other Waste Biomass,2024-03_H3,345,24740,False,False
+leave_one_technology_out,Other Waste Biomass,2024-03_H6,514,172329/5,False,False
+leave_one_technology_out,Other Waste Biomass,2024-06_H12,871,126373/2,False,False
+leave_one_technology_out,Other Waste Biomass,2024-06_H3,333,211303/10,False,False
+leave_one_technology_out,Other Waste Biomass,2024-06_H6,677,428001/10,False,False
+leave_one_technology_out,Other Waste Biomass,2024-09_H12,860,618803/10,False,False
+leave_one_technology_out,Other Waste Biomass,2024-09_H3,534,165472/5,False,False
+leave_one_technology_out,Other Waste Biomass,2024-09_H6,659,208421/5,False,False
+leave_one_technology_out,Other Waste Biomass,2024-12_H12,865,636243/10,False,False
+leave_one_technology_out,Other Waste Biomass,2024-12_H3,348,101492/5,False,False
+leave_one_technology_out,Other Waste Biomass,2024-12_H6,540,179149/5,False,False
+leave_one_technology_out,Other Waste Biomass,2025-03_H12,846,657839/10,False,False
+leave_one_technology_out,Other Waste Biomass,2025-03_H3,349,121556/5,False,False
+leave_one_technology_out,Other Waste Biomass,2025-03_H6,516,356779/10,False,False
+leave_one_technology_out,Other Waste Biomass,2025-06_H12,849,722067/10,False,False
+leave_one_technology_out,Other Waste Biomass,2025-06_H3,337,228239/10,False,False
+leave_one_technology_out,Other Waste Biomass,2025-06_H6,574,211201/5,False,False
+leave_one_technology_out,Other Waste Biomass,2025-09_H3,386,156438/5,False,False
+leave_one_technology_out,Other Waste Biomass,2025-09_H6,535,438437/10,False,False
+leave_one_technology_out,Other Waste Biomass,2025-12_H3,353,277397/10,False,False
+leave_one_technology_out,Other Waste Biomass,2025-12_H6,584,246068/5,False,False
+leave_one_technology_out,Other Waste Biomass,2026-03_H3,470,379179/10,False,False
+technology_only,Petroleum Liquids,2023-12_H12,8,43/2,False,False
+technology_only,Petroleum Liquids,2023-12_H3,2,11/2,False,False
+technology_only,Petroleum Liquids,2023-12_H6,6,153/10,False,False
+technology_only,Petroleum Liquids,2024-03_H12,10,247/10,False,False
+technology_only,Petroleum Liquids,2024-03_H3,4,109/10,False,False
+technology_only,Petroleum Liquids,2024-03_H6,9,109/5,False,False
+technology_only,Petroleum Liquids,2024-06_H12,8,193/10,False,False
+technology_only,Petroleum Liquids,2024-06_H3,5,51/5,False,False
+technology_only,Petroleum Liquids,2024-06_H6,8,193/10,False,False
+technology_only,Petroleum Liquids,2024-09_H12,11,497/10,False,False
+technology_only,Petroleum Liquids,2024-09_H3,7,26,False,False
+technology_only,Petroleum Liquids,2024-09_H6,9,229/5,False,False
+technology_only,Petroleum Liquids,2024-12_H12,10,93/2,False,False
+technology_only,Petroleum Liquids,2024-12_H3,4,84/5,False,False
+technology_only,Petroleum Liquids,2024-12_H6,6,114/5,False,False
+technology_only,Petroleum Liquids,2025-03_H12,7,411/10,False,False
+technology_only,Petroleum Liquids,2025-03_H3,3,77/5,False,False
+technology_only,Petroleum Liquids,2025-03_H6,5,213/10,False,False
+technology_only,Petroleum Liquids,2025-06_H12,7,391/10,False,False
+technology_only,Petroleum Liquids,2025-06_H3,4,163/10,False,False
+technology_only,Petroleum Liquids,2025-06_H6,5,193/10,False,False
+technology_only,Petroleum Liquids,2025-09_H3,4,149/10,False,False
+technology_only,Petroleum Liquids,2025-09_H6,4,149/10,False,False
+technology_only,Petroleum Liquids,2025-12_H3,3,139/10,False,False
+technology_only,Petroleum Liquids,2025-12_H6,4,169/10,False,False
+technology_only,Petroleum Liquids,2026-03_H3,9,139/5,False,False
+leave_one_technology_out,Petroleum Liquids,2023-12_H12,805,630107/10,False,False
+leave_one_technology_out,Petroleum Liquids,2023-12_H3,317,19553,False,False
+leave_one_technology_out,Petroleum Liquids,2023-12_H6,526,373953/10,False,False
+leave_one_technology_out,Petroleum Liquids,2024-03_H12,812,598603/10,False,False
+leave_one_technology_out,Petroleum Liquids,2024-03_H3,349,247589/10,False,False
+leave_one_technology_out,Petroleum Liquids,2024-03_H6,513,172369/5,False,False
+leave_one_technology_out,Petroleum Liquids,2024-06_H12,871,316076/5,False,False
+leave_one_technology_out,Petroleum Liquids,2024-06_H3,335,211321/10,False,False
+leave_one_technology_out,Petroleum Liquids,2024-06_H6,676,213964/5,False,False
+leave_one_technology_out,Petroleum Liquids,2024-09_H12,856,309377/5,False,False
+leave_one_technology_out,Petroleum Liquids,2024-09_H3,531,165373/5,False,False
+leave_one_technology_out,Petroleum Liquids,2024-09_H6,656,208236/5,False,False
+leave_one_technology_out,Petroleum Liquids,2024-12_H12,860,318096/5,False,False
+leave_one_technology_out,Petroleum Liquids,2024-12_H3,348,20287,False,False
+leave_one_technology_out,Petroleum Liquids,2024-12_H6,538,179062/5,False,False
+leave_one_technology_out,Petroleum Liquids,2025-03_H12,844,328921/5,False,False
+leave_one_technology_out,Petroleum Liquids,2025-03_H3,350,121506/5,False,False
+leave_one_technology_out,Petroleum Liquids,2025-03_H6,515,35662,False,False
+leave_one_technology_out,Petroleum Liquids,2025-06_H12,848,72175,False,False
+leave_one_technology_out,Petroleum Liquids,2025-06_H3,339,22815,False,False
+leave_one_technology_out,Petroleum Liquids,2025-06_H6,575,422283/10,False,False
+leave_one_technology_out,Petroleum Liquids,2025-09_H3,388,312801/10,False,False
+leave_one_technology_out,Petroleum Liquids,2025-09_H6,537,219181/5,False,False
+leave_one_technology_out,Petroleum Liquids,2025-12_H3,354,138653/5,False,False
+leave_one_technology_out,Petroleum Liquids,2025-12_H6,586,492041/10,False,False
+leave_one_technology_out,Petroleum Liquids,2026-03_H3,463,378927/10,False,False
+technology_only,Solar Photovoltaic,2023-12_H12,470,365111/10,False,False
+technology_only,Solar Photovoltaic,2023-12_H3,191,55472/5,False,False
+technology_only,Solar Photovoltaic,2023-12_H6,316,216607/10,False,False
+technology_only,Solar Photovoltaic,2024-03_H12,470,339703/10,False,False
+technology_only,Solar Photovoltaic,2024-03_H3,202,132603/10,False,False
+technology_only,Solar Photovoltaic,2024-03_H6,287,95266/5,False,False
+technology_only,Solar Photovoltaic,2024-06_H12,526,173878/5,False,False
+technology_only,Solar Photovoltaic,2024-06_H3,191,12660,False,False
+technology_only,Solar Photovoltaic,2024-06_H6,419,50037/2,False,False
+technology_only,Solar Photovoltaic,2024-09_H12,518,165382/5,False,False
+technology_only,Solar Photovoltaic,2024-09_H3,348,40613/2,False,False
+technology_only,Solar Photovoltaic,2024-09_H6,428,129314/5,False,False
+technology_only,Solar Photovoltaic,2024-12_H12,509,162511/5,False,False
+technology_only,Solar Photovoltaic,2024-12_H3,226,121853/10,False,False
+technology_only,Solar Photovoltaic,2024-12_H6,325,185087/10,False,False
+technology_only,Solar Photovoltaic,2025-03_H12,484,323777/10,False,False
+technology_only,Solar Photovoltaic,2025-03_H3,204,61026/5,False,False
+technology_only,Solar Photovoltaic,2025-03_H6,283,163007/10,False,False
+technology_only,Solar Photovoltaic,2025-06_H12,482,167983/5,False,False
+technology_only,Solar Photovoltaic,2025-06_H3,190,21699/2,False,False
+technology_only,Solar Photovoltaic,2025-06_H6,335,212511/10,False,False
+technology_only,Solar Photovoltaic,2025-09_H3,228,153373/10,False,False
+technology_only,Solar Photovoltaic,2025-09_H6,330,112799/5,False,False
+technology_only,Solar Photovoltaic,2025-12_H3,190,142623/10,False,False
+technology_only,Solar Photovoltaic,2025-12_H6,324,227951/10,False,False
+technology_only,Solar Photovoltaic,2026-03_H3,269,87526/5,False,False
+leave_one_technology_out,Solar Photovoltaic,2023-12_H12,343,265211/10,False,False
+leave_one_technology_out,Solar Photovoltaic,2023-12_H3,128,84641/10,False,False
+leave_one_technology_out,Solar Photovoltaic,2023-12_H6,216,157499/10,False,False
+leave_one_technology_out,Solar Photovoltaic,2024-03_H12,352,259147/10,False,False
+leave_one_technology_out,Solar Photovoltaic,2024-03_H3,151,23019/2,False,False
+leave_one_technology_out,Solar Photovoltaic,2024-03_H6,235,77212/5,False,False
+leave_one_technology_out,Solar Photovoltaic,2024-06_H12,353,284589/10,False,False
+leave_one_technology_out,Solar Photovoltaic,2024-06_H3,149,84823/10,False,False
+leave_one_technology_out,Solar Photovoltaic,2024-06_H6,265,88968/5,False,False
+leave_one_technology_out,Solar Photovoltaic,2024-09_H12,349,288487/10,False,False
+leave_one_technology_out,Solar Photovoltaic,2024-09_H3,190,127941/10,False,False
+leave_one_technology_out,Solar Photovoltaic,2024-09_H6,237,79151/5,False,False
+leave_one_technology_out,Solar Photovoltaic,2024-12_H12,361,62327/2,False,False
+leave_one_technology_out,Solar Photovoltaic,2024-12_H3,126,16237/2,False,False
+leave_one_technology_out,Solar Photovoltaic,2024-12_H6,219,34653/2,False,False
+leave_one_technology_out,Solar Photovoltaic,2025-03_H12,367,167238/5,False,False
+leave_one_technology_out,Solar Photovoltaic,2025-03_H3,149,60557/5,False,False
+leave_one_technology_out,Solar Photovoltaic,2025-03_H6,237,96913/5,False,False
+leave_one_technology_out,Solar Photovoltaic,2025-06_H12,373,77235/2,False,False
+leave_one_technology_out,Solar Photovoltaic,2025-06_H3,153,59909/5,False,False
+leave_one_technology_out,Solar Photovoltaic,2025-06_H6,245,41993/2,False,False
+leave_one_technology_out,Solar Photovoltaic,2025-09_H3,164,159577/10,False,False
+leave_one_technology_out,Solar Photovoltaic,2025-09_H6,211,212913/10,False,False
+leave_one_technology_out,Solar Photovoltaic,2025-12_H3,167,67411/5,False,False
+leave_one_technology_out,Solar Photovoltaic,2025-12_H6,266,264259/10,False,False
+leave_one_technology_out,Solar Photovoltaic,2026-03_H3,203,204153/10,False,False
+technology_only,Wood/Wood Waste Biomass,2023-12_H12,1,40,False,False
+technology_only,Wood/Wood Waste Biomass,2023-12_H3,0,0,True,True
+technology_only,Wood/Wood Waste Biomass,2023-12_H6,0,0,True,True
+technology_only,Wood/Wood Waste Biomass,2024-03_H12,2,44,False,False
+technology_only,Wood/Wood Waste Biomass,2024-03_H3,0,0,True,True
+technology_only,Wood/Wood Waste Biomass,2024-03_H6,1,4,False,False
+technology_only,Wood/Wood Waste Biomass,2024-06_H12,2,218/5,False,False
+technology_only,Wood/Wood Waste Biomass,2024-06_H3,0,0,True,True
+technology_only,Wood/Wood Waste Biomass,2024-06_H6,2,218/5,False,False
+technology_only,Wood/Wood Waste Biomass,2024-09_H12,2,218/5,False,False
+technology_only,Wood/Wood Waste Biomass,2024-09_H3,1,40,False,False
+technology_only,Wood/Wood Waste Biomass,2024-09_H6,2,218/5,False,False
+technology_only,Wood/Wood Waste Biomass,2024-12_H12,1,18/5,False,False
+technology_only,Wood/Wood Waste Biomass,2024-12_H3,1,18/5,False,False
+technology_only,Wood/Wood Waste Biomass,2024-12_H6,1,18/5,False,False
+technology_only,Wood/Wood Waste Biomass,2025-03_H12,1,18/5,False,False
+technology_only,Wood/Wood Waste Biomass,2025-03_H3,1,18/5,False,False
+technology_only,Wood/Wood Waste Biomass,2025-03_H6,1,18/5,False,False
+technology_only,Wood/Wood Waste Biomass,2025-06_H12,0,0,True,True
+technology_only,Wood/Wood Waste Biomass,2025-06_H3,0,0,True,True
+technology_only,Wood/Wood Waste Biomass,2025-06_H6,0,0,True,True
+technology_only,Wood/Wood Waste Biomass,2025-09_H3,0,0,True,True
+technology_only,Wood/Wood Waste Biomass,2025-09_H6,0,0,True,True
+technology_only,Wood/Wood Waste Biomass,2025-12_H3,0,0,True,True
+technology_only,Wood/Wood Waste Biomass,2025-12_H6,0,0,True,True
+technology_only,Wood/Wood Waste Biomass,2026-03_H3,0,0,True,True
+leave_one_technology_out,Wood/Wood Waste Biomass,2023-12_H12,812,314961/5,False,False
+leave_one_technology_out,Wood/Wood Waste Biomass,2023-12_H3,319,39117/2,False,False
+leave_one_technology_out,Wood/Wood Waste Biomass,2023-12_H6,532,187053/5,False,False
+leave_one_technology_out,Wood/Wood Waste Biomass,2024-03_H12,820,59841,False,False
+leave_one_technology_out,Wood/Wood Waste Biomass,2024-03_H3,353,123849/5,False,False
+leave_one_technology_out,Wood/Wood Waste Biomass,2024-03_H6,521,172458/5,False,False
+leave_one_technology_out,Wood/Wood Waste Biomass,2024-06_H12,877,631909/10,False,False
+leave_one_technology_out,Wood/Wood Waste Biomass,2024-06_H3,340,211423/10,False,False
+leave_one_technology_out,Wood/Wood Waste Biomass,2024-06_H6,682,85537/2,False,False
+leave_one_technology_out,Wood/Wood Waste Biomass,2024-09_H12,865,123763/2,False,False
+leave_one_technology_out,Wood/Wood Waste Biomass,2024-09_H3,537,165303/5,False,False
+leave_one_technology_out,Wood/Wood Waste Biomass,2024-09_H6,663,208247/5,False,False
+leave_one_technology_out,Wood/Wood Waste Biomass,2024-12_H12,869,636621/10,False,False
+leave_one_technology_out,Wood/Wood Waste Biomass,2024-12_H3,351,101501/5,False,False
+leave_one_technology_out,Wood/Wood Waste Biomass,2024-12_H6,543,179158/5,False,False
+leave_one_technology_out,Wood/Wood Waste Biomass,2025-03_H12,850,658217/10,False,False
+leave_one_technology_out,Wood/Wood Waste Biomass,2025-03_H3,352,24313,False,False
+leave_one_technology_out,Wood/Wood Waste Biomass,2025-03_H6,519,356797/10,False,False
+leave_one_technology_out,Wood/Wood Waste Biomass,2025-06_H12,855,722141/10,False,False
+leave_one_technology_out,Wood/Wood Waste Biomass,2025-06_H3,343,228313/10,False,False
+leave_one_technology_out,Wood/Wood Waste Biomass,2025-06_H6,580,211238/5,False,False
+leave_one_technology_out,Wood/Wood Waste Biomass,2025-09_H3,392,31295,False,False
+leave_one_technology_out,Wood/Wood Waste Biomass,2025-09_H6,541,438511/10,False,False
+leave_one_technology_out,Wood/Wood Waste Biomass,2025-12_H3,357,55489/2,False,False
+leave_one_technology_out,Wood/Wood Waste Biomass,2025-12_H6,590,49221,False,False
+leave_one_technology_out,Wood/Wood Waste Biomass,2026-03_H3,472,75841/2,False,False

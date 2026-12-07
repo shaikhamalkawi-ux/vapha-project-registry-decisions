@@ -1,0 +1,3 @@
+# Archived adapter evidence
+
+These HTML/card files and logs preserve the earlier 266-card reference-card interface and the pre-correction control. They are distinct from the public 156-card application at the repository root. The supplied `audit_boundaries.py` is the original automated Playwright/Chromium boundary test; inspect its local Chromium executable setting before an optional run. The expected logs were produced in the archived release and were not rerun as part of R51-SR1's default calculation suite. They support historical implementation checks, not human usability or decision effectiveness.

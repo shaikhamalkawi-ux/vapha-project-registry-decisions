@@ -1,0 +1,11 @@
+{
+  "raw_files": 22,
+  "source_rows": 826332,
+  "raw_cohort_cells": 78,
+  "total_cohort_cells": 78,
+  "row_checks": 44862,
+  "archived_ledger_rows": 44862,
+  "differences": 0,
+  "status": "PASS",
+  "scope": "independent extraction of available replayed R14 baseline/ascertainment workbooks, four sheets; exact key cohort, technology, baseline weight, lead, class"
+}

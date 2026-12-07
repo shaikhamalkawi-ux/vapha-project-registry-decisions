@@ -1,0 +1,50 @@
+{
+  "files": [
+    {
+      "path": "inputs/eia_ledger.csv.gz",
+      "uncompressed_sha256": "e1918a1c7b19d43966c50e30794e59d617120f5d732e1bacf8f55435d7790b9b",
+      "compressed_sha256": "6e22372298d169d4bbfcef29e028a89ce435d292b0705dc48457f57977d56d5c",
+      "uncompressed_bytes": 5691363
+    },
+    {
+      "path": "inputs/eia_intermediate_ledger.csv.gz",
+      "uncompressed_sha256": "1535b6bc4bf53f92c73679f6783e16d5a11143aac03ddc57d66ad59223030133",
+      "compressed_sha256": "1103022e5220247b0f0fd4ee467e3a8e1f827ed34f24e79d2a129e37d1a4a13a",
+      "uncompressed_bytes": 1905698
+    },
+    {
+      "path": "inputs/vintage_bounds.csv.gz",
+      "uncompressed_sha256": "eb961d5968bef7c027e9ae2d35f780cca65cd8fcfdc77487afa405c32fca47c0",
+      "compressed_sha256": "c2ff22708bf873740c959f05a12224592fa1ceeb94ee876388402b2a7b26ae3b",
+      "uncompressed_bytes": 22379
+    },
+    {
+      "path": "inputs/metric_threshold_geometry.csv.gz",
+      "uncompressed_sha256": "a73b87fdf7f5d879542a2755e95baac2a585e65969a7b9d5cc9a68c253c65d1f",
+      "compressed_sha256": "86ee05e61b71a14094aeeed934fb44e0b377989385f5dbcfbdc163d0b837f39d",
+      "uncompressed_bytes": 16100
+    },
+    {
+      "path": "inputs/model_loss_coverage.csv.gz",
+      "uncompressed_sha256": "af4672a317cf4771994f7708cb562173bcbcb84c2409683f9a9b42b5254374aa",
+      "compressed_sha256": "11e7388bf3f47af6350317f0730ec56afb00d5ab724a543b7c4eb5922b908851",
+      "uncompressed_bytes": 4563
+    },
+    {
+      "path": "inputs/cohort_reachability.csv.gz",
+      "uncompressed_sha256": "4909b374969e3f28cdd42b5ee945a4eccde34f89d5549eae742cb157d67baa64",
+      "compressed_sha256": "d5e2a3c2be673923be9489f7de302f4813918fedc0f991f57b0eb2eb0d2469f9",
+      "uncompressed_bytes": 1784
+    },
+    {
+      "path": "inputs/primary_cards.json.gz",
+      "uncompressed_sha256": "433c5bb42b90e66adc2ea5ba01a24a43a9e48cbe8022b9ac7b170fc7aa9b9c92",
+      "compressed_sha256": "c291e344749c8eac60a6bb4f09bae3eca08ab2322d1a4ef0fb0c745d4fdf81c8",
+      "uncompressed_bytes": 38406,
+      "transformation": "156 EIA cards only, used exact arithmetic fields; non-EIA cards and unused metadata excluded."
+    }
+  ],
+  "source_scope": "Frozen EIA labels and exact aggregate comparators, no raw workbook re-extraction.",
+  "original_protocol_sha256": "90ce0ca8948f405c404578ca6eebf84b4375f2094b21321ffa8a2fd721f49fc2",
+  "public_protocol_sha256": "a4ecbf0a03f78c2877ff45d032506887e49d4e5a59a6dc702226d209987dd6e1"
+}

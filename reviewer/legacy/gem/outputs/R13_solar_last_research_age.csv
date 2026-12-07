@@ -1,0 +1,5 @@
+group,prospective_unique_ids,valid_nonfuture_last_researched_month,last_researched_after_release_month,missing_or_nonconforming_date,median_month_age,older_than_12_months,older_than_12_months_pct,interpretation
+All,18651,18651,0,0,6,1925,10.3211624,"research-date age, not a project delay or measurement of change"
+announced,3092,3092,0,0,6.0,353,11.41655886,"research-date age, not a project delay or measurement of change"
+construction,2844,2844,0,0,3.0,237,8.33333333,"research-date age, not a project delay or measurement of change"
+pre-construction,12715,12715,0,0,8,1335,10.49941015,"research-date age, not a project delay or measurement of change"

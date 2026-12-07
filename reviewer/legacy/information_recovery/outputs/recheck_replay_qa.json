@@ -1,0 +1,51 @@
+{
+  "status": "PASS",
+  "exact_archived_outputs": [
+    {
+      "file": "lag_transition_ledger.csv",
+      "sha256": "620734cd035f0c67d0a33980f2196600bdcfd84e6b85e78d6da8125dc0a2040b",
+      "exact_archive_match": true
+    },
+    {
+      "file": "lag_transition_summary.csv",
+      "sha256": "6acb42bcad23a9786ab662e509eadc7e5f9aaeddae542382ee83bfa0eeb69219",
+      "exact_archive_match": true
+    },
+    {
+      "file": "lag_window_audit.csv",
+      "sha256": "774442f4052008dc3d64ab9b1d529a3f3ca62070353072eb75721db6f5605f09",
+      "exact_archive_match": true
+    },
+    {
+      "file": "later_recheck.csv",
+      "sha256": "90559f79acc3d053f6698a2c4de5032865e0ea3fa1dd18b888cef94b02238633",
+      "exact_archive_match": true
+    },
+    {
+      "file": "resolution_budget.csv",
+      "sha256": "c27e06da51757ecc7b6638c600e5fe2b828e72a76106570abffd14aae1fad69b",
+      "exact_archive_match": true
+    },
+    {
+      "file": "summary.json",
+      "sha256": "7100f9fdb0d64b3d91e24bd5df11f7f36994ee35738115588a3571a43ab82bfe",
+      "exact_archive_match": true
+    }
+  ],
+  "windows": 26,
+  "initial_unknown_record_window_instances": 290,
+  "selected_record_window_instances": 80,
+  "selected_later_known_instances": 3,
+  "equal_window_mean_pp": {
+    "ideal_pp": 1.0549139450624758,
+    "observed_pp": 0.03265118304448222,
+    "random_expected_pp": 0.021425937812087292
+  },
+  "exact_equal_window_mean_fractions": {
+    "ideal_pp": "19869711562426121312022394601507055297314447040284516133046664437409533557827206569154650653949285920553732966703/18835386199439580349682325165043218567719106532417954134342661960926445747359103327622663979295168893644884680264",
+    "observed_pp": "5471343153149800/167569522540605549",
+    "random_expected_pp": "5646864152853651577957740171707441141592441719386363376466715681/263552718316395595148003467089035909107218991991683524754943650071"
+  },
+  "selection_rule": "ceil(one quarter of initially unknown identities), descending fixed baseline MW then identifier",
+  "scope": "Later registry availability is observed; successful recovery of the earlier label is not established"
+}

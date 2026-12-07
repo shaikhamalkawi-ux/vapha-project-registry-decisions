@@ -1,0 +1,21 @@
+{
+  "actual_constituent_release_gap_months": 0,
+  "duplicate_id_values_february": 0,
+  "duplicate_id_values_integrated": 0,
+  "invalid_id_rows_february": 0,
+  "invalid_id_rows_integrated": 0,
+  "longitudinal_admission": "REJECT \u2014 same February 2026 solar constituent release",
+  "matched_unique_ids": 103940,
+  "nominal_workbook_month_gap": 6,
+  "only_february_unique_ids": 0,
+  "only_integrated_unique_ids": 0,
+  "same_prospective_status": 18651,
+  "same_prospective_status_both_start_years": 3292,
+  "solar_rows_february": 103940,
+  "solar_rows_in_integrated_august": 103940,
+  "start_year_difference_counts": {
+    "0": 3292
+  },
+  "valid_unique_ids_february": 103940,
+  "valid_unique_ids_integrated": 103940
+}

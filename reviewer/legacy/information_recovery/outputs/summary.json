@@ -1,0 +1,32 @@
+{
+  "eia_inherited_classifications": 44862,
+  "eia_aggregate_reconciled": 390,
+  "fixed_cohorts": 26,
+  "baseline_window_instances": 14954,
+  "unknown_at_deadline": 290,
+  "unknown_lag3": 329,
+  "newly_known": 20,
+  "newly_unresolved": 59,
+  "known_labels_changed": 103,
+  "newly_known_mw": 878.0,
+  "newly_unresolved_mw": 5339.4,
+  "lag3_count_width_directions": {
+    "wider": 16,
+    "same": 5,
+    "narrower": 5
+  },
+  "lag3_mw_width_directions": {
+    "wider": 18,
+    "narrower": 5,
+    "same": 3
+  },
+  "recheck_cases": 26,
+  "recheck_directions": {
+    "equal": 13,
+    "lower": 10,
+    "higher": 3
+  },
+  "recheck_selected_newly_known": 3,
+  "resolution_budget_cells": 1593,
+  "scope": "repeated generator-window instances, not independent projects or a pooled population rate; later labels may revise earlier labels"
+}

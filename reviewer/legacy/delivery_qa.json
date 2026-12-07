@@ -1,0 +1,111 @@
+{
+  "status": "PASS",
+  "branch": "R51-SR1",
+  "archives_recovered_and_matched_to_R49": [
+    {
+      "archive": "16b_VAPHA_R12_ReferenceDecisionAudit.zip",
+      "bytes": 400356,
+      "sha256": "ddf88656fc5b6b25e039f5cb458ca493e207368cac783caa5cf5175016ab3a27",
+      "matches_R49_inventory": true
+    },
+    {
+      "archive": "16b_VAPHA_R13_VintageAdmission.zip",
+      "bytes": 26249,
+      "sha256": "d8ccbb185d4ec307f14f298a5c88b0561e0d93aca4f9e6236eb9e254f38d6046",
+      "matches_R49_inventory": true
+    },
+    {
+      "archive": "16b_VAPHA_R15_IndependentReplay.zip",
+      "bytes": 1241956,
+      "sha256": "20f93006651a7508931fc50fc0b2616c6d9086b6f5e6632769050bd17dad7a6d",
+      "matches_R49_inventory": true
+    },
+    {
+      "archive": "16b_VAPHA_R16_CommitteeAudit.zip",
+      "bytes": 7999599,
+      "sha256": "2e555439055532752e15286a6b1d0e27263991c118d78bb46ae8af5dcd64336f",
+      "matches_R49_inventory": true
+    },
+    {
+      "archive": "16b_VAPHA_R18_JointIndicatorAudit.zip",
+      "bytes": 132486,
+      "sha256": "3b25323129f35a1225b2e3ed0dba7b99adf9b69bc000d916563f994e2f5c79e6",
+      "matches_R49_inventory": true
+    },
+    {
+      "archive": "16b_VAPHA_R19_InformationRecovery.zip",
+      "bytes": 1004222,
+      "sha256": "492c0e0bbd939d026ffe06e5ef8974c062fddc160a71a8c7e05cc9bd5cbf8c80",
+      "matches_R49_inventory": true
+    },
+    {
+      "archive": "16b_VAPHA_R20_ClinicalPilot.zip",
+      "bytes": 527824,
+      "sha256": "d3039b973b0c45addee72ae028d2b6334469d34850d18d9a8ed0872f5ce80cf2",
+      "matches_R49_inventory": true
+    },
+    {
+      "archive": "16b_VAPHA_R8_LongitudinalReference.zip",
+      "bytes": 360898,
+      "sha256": "41a6d50ec2dd8d5488aa0f24383aa7da65fe2b4811b952982a19c779c6411465",
+      "matches_R49_inventory": true
+    }
+  ],
+  "public_text_and_gzip_files_scanned": 120,
+  "privacy_findings": [],
+  "run_all_exit_code": 0,
+  "predictive": {
+    "outputs_byte_identical": 10,
+    "prediction_rows": 126000,
+    "score_cells": 1092,
+    "paired_cells": 5070,
+    "numeric_values_checked": 561863,
+    "original_fit_functions_verbatim": true,
+    "inherited_R15_prediction_checks": 81000
+  },
+  "restored_families": {
+    "status": "PASS",
+    "families": [
+      "R8",
+      "R12",
+      "R15",
+      "R18_UK_only",
+      "R31"
+    ]
+  },
+  "information_recovery": {
+    "outputs_byte_identical": 6,
+    "selected_instances": 80,
+    "later_known_selected": 3,
+    "means_pp": {
+      "ideal_pp": 1.0549139450624758,
+      "observed_pp": 0.03265118304448222,
+      "random_expected_pp": 0.021425937812087292
+    }
+  },
+  "gem": {
+    "outputs_byte_identical": 8,
+    "raw_rows_reread": 286532,
+    "raw_workbooks_redistributed": false,
+    "record_level_projection_redistributed": false,
+    "access": "requires original provider files; source locators/hashes/notices supplied"
+  },
+  "eia_optional_raw_replay": {
+    "original_parser_logic_preserved": true,
+    "cli_help_checked": true,
+    "source_manifest_private_links_removed": true,
+    "new_22_workbook_raw_replay_performed": false
+  },
+  "clinical_flags": {
+    "flagged_versions": 14,
+    "flagged_studies": 11,
+    "whitelisted_history_rows": 161,
+    "original_trial_and_history_hashes_checked": true,
+    "all_300_raw_histories_reread": false
+  },
+  "licenses": {
+    "new_license_assigned": false,
+    "R16_existing_software_license_asserted": false
+  },
+  "publication": "not published; parent will integrate"
+}

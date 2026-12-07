@@ -1,0 +1,13 @@
+cohort,technology,triplet,category,instances,baseline_MW_exact,baseline_MW_decimal,lag2_month
+2023-12_H12,,UNU,return_excursion,1,3/10,0.300000000000,2025-02
+2023-12_H6,Solar Photovoltaic,NUP,third_state,1,10,10.000000000000,2024-08
+2024-03_H12,,UNU,return_excursion,1,3/10,0.300000000000,2025-05
+2024-03_H3,Solar Photovoltaic,NUP,third_state,1,10,10.000000000000,2024-08
+2024-03_H6,Batteries,NUN,return_excursion,1,7/5,1.400000000000,2024-11
+2024-03_H6,Solar Photovoltaic,NUN,return_excursion,1,4,4.000000000000,2024-11
+2024-06_H3,Batteries,NUN,return_excursion,1,7/5,1.400000000000,2024-11
+2024-06_H3,Solar Photovoltaic,NUN,return_excursion,1,4,4.000000000000,2024-11
+2025-06_H12,Batteries,NUN,return_excursion,1,103,103.000000000000,2026-08
+2025-09_H6,Solar Photovoltaic,PUP,return_excursion,1,1,1.000000000000,2026-05
+2025-12_H6,Batteries,NUN,return_excursion,1,103,103.000000000000,2026-08
+2026-03_H3,Batteries,NUN,return_excursion,1,103,103.000000000000,2026-08

@@ -1,0 +1,16 @@
+--- archived/R15_raw_replay.py
++++ public/eia_raw_replay/code/raw_replay.py
+@@ -67,10 +67,10 @@
+         return 'yes' if o<=end else 'operating_late'
+     return {'Planned':'still_planned','Canceled or Postponed':'canceled_or_postponed'}.get(s,'other_unresolved')
+ def main():
+-    ap=argparse.ArgumentParser();ap.add_argument('--raw',type=Path,required=True);ap.add_argument('--r14',type=Path,required=True);ap.add_argument('--root',type=Path,default=Path(__file__).resolve().parents[1]);ap.add_argument('--workers',type=int,default=3);ap.add_argument('--cache',type=Path,required=True);ap.add_argument('--selected',nargs='*');a=ap.parse_args();root=a.root;o=root/'outputs';o.mkdir(exist_ok=True);assert digest(a.r14)==R14
++    ap=argparse.ArgumentParser();ap.add_argument('--raw',type=Path,required=True);ap.add_argument('--ledger',type=Path,default=Path(__file__).resolve().parents[1]/'inputs/frozen_readout.csv.gz');ap.add_argument('--root',type=Path,default=Path(__file__).resolve().parents[1]);ap.add_argument('--workers',type=int,default=3);ap.add_argument('--cache',type=Path,required=True);ap.add_argument('--selected',nargs='*');a=ap.parse_args();root=a.root;o=root/'outputs';o.mkdir(exist_ok=True);assert digest(a.ledger)=='90838e34082c1a951ed6843d4d845a89fc8c2d2daf225c7c92d2b7a9b1813a20'
+     reg=list(csv.DictReader((root/'inputs/R9_eia_sources.csv').open()));reg=[r for r in reg if r['snapshot']>='2023-12'];assert len(reg)==35
+-    with zipfile.ZipFile(a.r14) as z,gzip.GzipFile(fileobj=io.BytesIO(z.read('outputs/R14_readout_ledger.csv.gz'))) as f:
+-        p=list(csv.DictReader(io.TextIOWrapper(f,encoding='utf-8')))
++    with gzip.open(a.ledger,'rt',encoding='utf-8') as f:
++        p=list(csv.DictReader(f))
+     cells=collections.defaultdict(dict)
+     for r in p:
+         k=(month(r['start']),int(r['h']),int(r['lag']));assert r['key'] not in cells[k];cells[k][r['key']]=r

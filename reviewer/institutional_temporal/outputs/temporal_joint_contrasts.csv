@@ -1,0 +1,4 @@
+cohort,lag,vintage,shared_difference,lower_exact,upper_exact,lower_pp,upper_pp,sign
+2022-12_H6,0,2023-06,MW fraction minus count fraction,14124263/134494050,10570016/67247025,10.501775357,15.718191251,POSITIVE
+2022-12_H6,1,2023-07,MW fraction minus count fraction,2528632/22415675,6956361/44831350,11.280641783,15.516733268,POSITIVE
+2022-12_H6,3,2023-09,MW fraction minus count fraction,2528632/22415675,6956361/44831350,11.280641783,15.516733268,POSITIVE

@@ -1,0 +1,99 @@
+--- archived/R49_restored.py
++++ public/restored/code/replay.py
+@@ -1,24 +1,32 @@
+-"""Private derived-input verification of earlier evidence restored in S22.
+-Usage: python verify_restored.py --archives /path/to/preserved/zip/files --out OUTPUT.json
+-No raw clinical history is reread, and no identifiers are written to output.
++#!/usr/bin/env python3
++"""Offline replay of the five archived sensitivity families.
++Uses public selected fields and count summaries; expected outputs are
++separate. No private archive URL, acquisition credential or raw clinical
++contact field is required. All 5 families retain their historical scope.
+ """
+-import argparse,csv,io,zipfile,json,hashlib
++import argparse,csv,json,hashlib
+ from fractions import Fraction as F
+ from pathlib import Path
+ from collections import defaultdict
+-p=argparse.ArgumentParser();p.add_argument('--archives',type=Path,default=Path('/mnt/data'));p.add_argument('--out',type=Path,required=True);a=p.parse_args()
+-def load(n):
+- ps=list(a.archives.glob(f'16b_VAPHA_R{n}_*.zip')); assert len(ps)>=1,n
+- # deterministic name for scientific archive, not manuscript source
+- ps=[p for p in ps if not any(x in p.name for x in ['Overleaf','PDF_ONLY','Manuscript_and_Supplement'])]; assert len(ps)==1,(n,ps)
+- z=zipfile.ZipFile(ps[0]); assert z.testzip() is None; return z
+-
+-def member(z,s):
+- ns=[n for n in z.namelist() if n.endswith(s)];assert len(ns)==1,(s,ns);return z.read(ns[0])
+-def rows(z,s): return list(csv.DictReader(io.StringIO(member(z,s).decode('utf-8-sig'))))
+-def nested(z,s):return zipfile.ZipFile(io.BytesIO(member(z,s)))
+-def findnested(z,prefix):
+- n=[n for n in z.namelist() if prefix in n and n.endswith('PRIVATE.zip')];assert len(n)==1,(prefix,n);return zipfile.ZipFile(io.BytesIO(z.read(n[0])))
++p=argparse.ArgumentParser();p.add_argument('--root',type=Path,default=Path(__file__).resolve().parents[1]);p.add_argument('--out',type=Path);a=p.parse_args()
++if a.out is None:a.out=a.root/'outputs/restored_replay.json'
++a.out.parent.mkdir(parents=True,exist_ok=True)
++for r in json.loads((a.root/'input_manifest.json').read_text())['files']:
++ assert hashlib.sha256((a.root/r['path']).read_bytes()).hexdigest()==r['sha256'],r['path']
++def table(rel):
++ with (a.root/rel).open() as f:return list(csv.DictReader(f))
++def load(n):return n
++FILES={
++ (8,'government_normalized.csv'):'inputs/uk_path_records.csv',
++ (8,'government_path_dependence.csv'):'expected/uk_path_summary.csv',
++ (12,'R12_estimand_coverage_comparison.csv'):'inputs/eia_coverage_counts.csv',
++ (15,'R15_paired_error_summary.csv'):'expected/eia_paired_summary.csv',
++ (15,'R15_paired_error_bounds.csv'):'expected/eia_paired_bounds.csv',
++ (15,'R15_window_benchmarks.csv'):'inputs/eia_prediction_windows.csv',
++ (18,'uk_joint_rates.csv'):'expected/uk_joint_rates.csv',
++ (31,'results/enrollment_count_bounds.csv'):'expected/enrollment_count_bounds.csv',
++ (31,'results/exact_discordance_threshold_sets.csv'):'expected/exact_discordance_threshold_sets.csv'}
++def rows(n,name):return table(FILES[n,name])
+ def union(xs):
+  r=[]
+  for lo,hi in sorted(xs):
+@@ -40,9 +48,12 @@
+ # R12: independent reconstruction from count numerators and denominators
+ r12=rows(load(12),'R12_estimand_coverage_comparison.csv');assert len(r12)==220
+ cv1=[];cv2=[];reductions=[]
++r12key=lambda r:tuple(r[k] for k in ['group','threshold_months','from_vintage','to_vintage'])
++frozen12={r12key(r):r for r in table('expected/eia_coverage.csv')}
+ for r in r12:
+  n=int(r['baseline_n']);x=F(int(r['revision_n']),n);y=F(int(r['displacement_n']),n)
+- assert 0<=x<=y<=1;compare(x,r['revision_coverage_pct']);compare(y,r['displacement_coverage_pct']);compare(y-x,r['width_reduction_pp']);assert y>x
++ e=frozen12[r12key(r)]
++ assert 0<=x<=y<=1;compare(x,e['revision_coverage_pct']);compare(y,e['displacement_coverage_pct']);compare(y-x,e['width_reduction_pp']);assert y>x
+  cv1.append(x);cv2.append(y);reductions.append(y-x)
+ # R15: recompute fixed prediction paired loss extrema using frozen decimal inputs.
+ z15=load(15);r15=rows(z15,'R15_paired_error_summary.csv');bounds=rows(z15,'R15_paired_error_bounds.csv');win={(r['start'],r['horizon_months'],r['weight'],r['method']):r for r in rows(z15,'R15_window_benchmarks.csv')}
+@@ -61,11 +72,20 @@
+ r18=[r for r in rows(load(18),'uk_joint_rates.csv') if r['scope']=='available_ID_baseline' and r['group']=='ALL' and r['cost_threshold_pct']=='0' and r['schedule_threshold_days']=='0'];assert len(r18)==3
+ r18_out=[]
+ for r in r18:
+- m,h,pm,ph=map(lambda k:int(r[k]),['formal_cost_only_count_lo','formal_cost_hit_count_lo','formal_cost_only_count_hi','formal_cost_hit_count_hi'])
++ yr=r['period'][:4];pairs=[]
++ for q in table('inputs/uk_cost_schedule_records.csv'):
++  if q['from_year']!=yr:continue
++  c=None if q['old_cost_m']=='' or q['new_cost_m']=='' else int(F(q['new_cost_m'])>F(q['old_cost_m']))
++  d=None if q['revision_days']=='' else int(F(q['revision_days'])>0)
++  pairs.append((c,d))
++ m=sum(c==1 and d==0 for c,d in pairs);h=sum(c==1 and d==1 for c,d in pairs)
++ pm=sum(c!=0 and d!=1 for c,d in pairs);ph=sum(c!=0 and d!=0 for c,d in pairs)
++ assert (m,h,pm,ph)==tuple(int(r[k]) for k in ['formal_cost_only_count_lo','formal_cost_hit_count_lo','formal_cost_only_count_hi','formal_cost_hit_count_hi'])
+  lo=F(m,m+ph);hi=F(pm,pm+h);compare(lo,r['formal_cost_missed_lo_pct']);compare(hi,r['formal_cost_missed_hi_pct']);r18_out.append(dict(period=r['period'],lo_pct=float(100*lo),hi_pct=float(100*hi)))
+ # R31: reconstitute from separately stored frozen version-zero weights and posting-clock labels.
+-z36=load(36);z33=findnested(findnested(findnested(z36,'R35_'),'R34_'),'R33_');z31=findnested(z33,'R31_');weights={r['nct_id']:r['enrollment']['count'] for r in json.loads(z33.read('inputs/SELECTED_VERSION_FIELDS.json')) if r['version']==0 and r['enrollment'] and r['enrollment']['type']=='ESTIMATED' and isinstance(r['enrollment']['count'],int) and r['enrollment']['count']>0}
+-labels=rows(z36,'inputs/clinical_ledger_PRIVATE.csv');g=defaultdict(list)
++weights={r['nct_id']:int(r['planned_enrollment']) for r in table('inputs/clinical_planned_enrollment.csv')}
++z31=31
++labels=table('inputs/clinical_posting_labels.csv');g=defaultdict(list)
+ for r in labels:
+  if r['clock']=='post':g[(r['cohort'],int(r['day']))].append((r['nct_id'],r['filtered_label']))
+ assert len(g)==10 and sum(map(len,g.values()))==370
+@@ -93,5 +113,7 @@
+  for k,x in s.items():assert x==sets[(*key,k)];union_checks+=1
+  assert v['sharp_gap_L_pp']<0<v['sharp_gap_U_pp'] and v['possible_discordance_threshold_length_pct']>0 and v['guaranteed_discordance_threshold_length_pct']==0
+  cell.append(dict(cohort=key[0],day=key[1],**d,**{k:float(100*x) for k,x in v.items()}))
+-res={'status':'PASS','scope':'derived-input replay; not new original raw extraction or independent human validation','R8':a8,'R12':{'cells':len(r12),'mean_revision_coverage_pct':float(100*sum(cv1)/len(cv1)),'mean_displacement_coverage_pct':float(100*sum(cv2)/len(cv2)),'min_width_reduction_pp':float(100*min(reductions)),'max_width_reduction_pp':float(100*max(reductions)),'mean_width_reduction_pp':float(100*sum(reductions)/len(reductions))},'R15':{'paired_rows':len(bounds),'endpoint_checks':r15checks,'decimal_tolerance_pp':1e-7,'results':r15out},'R18':r18_out,'R31':{'cells':len(cell),'fixed_study_instances':370,'scalar_checks':checks,'exact_direction_union_checks':union_checks,'gap_sign_identified':0,'possible_discordance':10,'guaranteed_discordance':0,'cell_results':cell}}
++res={'status':'PASS','scope':'selected-field and aggregate-input replay of archived sensitivity families','R8':a8,'R12':{'cells':len(r12),'mean_revision_coverage_pct':float(100*sum(cv1)/len(cv1)),'mean_displacement_coverage_pct':float(100*sum(cv2)/len(cv2)),'min_width_reduction_pp':float(100*min(reductions)),'max_width_reduction_pp':float(100*max(reductions)),'mean_width_reduction_pp':float(100*sum(reductions)/len(reductions))},'R15':{'paired_rows':len(bounds),'endpoint_checks':r15checks,'decimal_tolerance_pp':1e-7,'results':r15out},'R18':r18_out,'R31':{'cells':len(cell),'fixed_study_instances':370,'scalar_checks':checks,'exact_direction_union_checks':union_checks,'gap_sign_identified':0,'possible_discordance':10,'guaranteed_discordance':0,'cell_results':cell}}
++frozen=json.loads((a.root/'expected/restored_replay.json').read_text())
++for family in ['R8','R12','R15','R18','R31']:assert res[family]==frozen[family],family
+ a.out.write_text(json.dumps(res,indent=2)+'\n');print(json.dumps({k:v if k!='R31' else {k:x for k,x in v.items() if k!='cell_results'} for k,v in res.items()},indent=2))

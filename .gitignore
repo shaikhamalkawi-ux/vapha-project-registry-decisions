@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+reviewer/run_logs/
+reviewer/REPLAY_QA.json
+reviewer/aggregate/results/
+reviewer/ledger/results/
+reviewer/clinical/results/
+reviewer/uk/results/
+reviewer/matched_abstention/results/
+reviewer/effect_robustness/results/
+reviewer/**/replayed_QA.json
+reviewer/effect_robustness/analysis_execution.json
+reviewer/effect_robustness/reference_replay_execution.txt
+reviewer/effect_robustness/fresh_run_qa.json

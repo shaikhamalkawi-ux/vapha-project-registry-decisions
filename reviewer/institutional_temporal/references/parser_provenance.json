@@ -1,0 +1,11 @@
+{
+  "original_parser_sha256": "cb2f64b855d00cc3fcc697eee21e1790e982a1b5529bd9e3d0b3c2bcccaad097",
+  "functions": {
+    "dateindex": "a846b2c1a7abc2eb09b5b44c5c022d83764fc24c5c44b78df365fb2eff8a2785",
+    "read_workbook": "0622b336483674cc46705507268fb6a5a45f5cd24342fda8acf3f25d0115d277",
+    "classify": "e73bf1da822ba673f48aca1583521d2eee4ce41698738e7cacf05768acedd1a9",
+    "decision": "34d834a81f38fd39a181e9902eda0824392ed50b0976976e2b147cfaaa13a455"
+  },
+  "removed": "Focal-only CLI, hard-coded original-case assertions and private Drive IDs; no extraction/classification function changed.",
+  "primary_technology_guard": "Exactly the R23 primary guard: missing baseline or unique endpoint technology -> U/technology_missing."
+}

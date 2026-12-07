@@ -1,0 +1,880 @@
+scope,cohort,technology,trajectory,n,total_baseline_MW_exact,baseline,baseline_year,horizon,lag2_month,lag3_month,time_block
+identity_purged_later,2024-12_H12,All Other,NNNN,2,143/5,2024-12,2024,12,2026-02,2026-03,later_lag3_from_2026-01
+identity_purged_later,2024-12_H12,Batteries,NNNN,21,12712/5,2024-12,2024,12,2026-02,2026-03,later_lag3_from_2026-01
+identity_purged_later,2024-12_H12,Batteries,PPPP,5,6307/10,2024-12,2024,12,2026-02,2026-03,later_lag3_from_2026-01
+identity_purged_later,2024-12_H12,Batteries,PPUU,1,60,2024-12,2024,12,2026-02,2026-03,later_lag3_from_2026-01
+identity_purged_later,2024-12_H12,Natural Gas Fired Combustion Turbine,PPPP,2,654/5,2024-12,2024,12,2026-02,2026-03,later_lag3_from_2026-01
+identity_purged_later,2024-12_H12,Natural Gas Internal Combustion Engine,NNNN,7,35/2,2024-12,2024,12,2026-02,2026-03,later_lag3_from_2026-01
+identity_purged_later,2024-12_H12,Onshore Wind Turbine,NNNN,7,3578/5,2024-12,2024,12,2026-02,2026-03,later_lag3_from_2026-01
+identity_purged_later,2024-12_H12,Onshore Wind Turbine,PPPP,2,420,2024-12,2024,12,2026-02,2026-03,later_lag3_from_2026-01
+identity_purged_later,2024-12_H12,Solar Photovoltaic,NNNN,59,43287/10,2024-12,2024,12,2026-02,2026-03,later_lag3_from_2026-01
+identity_purged_later,2024-12_H12,Solar Photovoltaic,PPPP,26,18581/5,2024-12,2024,12,2026-02,2026-03,later_lag3_from_2026-01
+identity_purged_later,2024-12_H12,Solar Photovoltaic,UUUU,2,9/5,2024-12,2024,12,2026-02,2026-03,later_lag3_from_2026-01
+identity_purged_later,2025-03_H12,Batteries,NNNN,32,39713/10,2025-03,2025,12,2026-05,2026-06,later_lag3_from_2026-01
+identity_purged_later,2025-03_H12,Batteries,PPPP,17,10616/5,2025-03,2025,12,2026-05,2026-06,later_lag3_from_2026-01
+identity_purged_later,2025-03_H12,Batteries,UUUU,2,80,2025-03,2025,12,2026-05,2026-06,later_lag3_from_2026-01
+identity_purged_later,2025-03_H12,Natural Gas Fired Combined Cycle,NNNN,3,1086,2025-03,2025,12,2026-05,2026-06,later_lag3_from_2026-01
+identity_purged_later,2025-03_H12,Natural Gas Fired Combustion Turbine,PPPP,5,235,2025-03,2025,12,2026-05,2026-06,later_lag3_from_2026-01
+identity_purged_later,2025-03_H12,Natural Gas Internal Combustion Engine,NNNN,1,5/2,2025-03,2025,12,2026-05,2026-06,later_lag3_from_2026-01
+identity_purged_later,2025-03_H12,Natural Gas Internal Combustion Engine,PPPP,7,35/2,2025-03,2025,12,2026-05,2026-06,later_lag3_from_2026-01
+identity_purged_later,2025-03_H12,Onshore Wind Turbine,NNNN,4,6541/10,2025-03,2025,12,2026-05,2026-06,later_lag3_from_2026-01
+identity_purged_later,2025-03_H12,Onshore Wind Turbine,NNNU,1,1403/10,2025-03,2025,12,2026-05,2026-06,later_lag3_from_2026-01
+identity_purged_later,2025-03_H12,Onshore Wind Turbine,PPPP,4,1635/2,2025-03,2025,12,2026-05,2026-06,later_lag3_from_2026-01
+identity_purged_later,2025-03_H12,Solar Photovoltaic,NNNN,83,33993/5,2025-03,2025,12,2026-05,2026-06,later_lag3_from_2026-01
+identity_purged_later,2025-03_H12,Solar Photovoltaic,PPPP,55,30476/5,2025-03,2025,12,2026-05,2026-06,later_lag3_from_2026-01
+identity_purged_later,2025-03_H12,Solar Photovoltaic,UUUU,3,1579/10,2025-03,2025,12,2026-05,2026-06,later_lag3_from_2026-01
+identity_purged_later,2025-06_H12,All Other,NNNN,1,50,2025-06,2025,12,2026-08,2026-09,later_lag3_from_2026-01
+identity_purged_later,2025-06_H12,Batteries,NNNN,51,57723/10,2025-06,2025,12,2026-08,2026-09,later_lag3_from_2026-01
+identity_purged_later,2025-06_H12,Batteries,NNUN,1,103,2025-06,2025,12,2026-08,2026-09,later_lag3_from_2026-01
+identity_purged_later,2025-06_H12,Batteries,NPPP,1,150,2025-06,2025,12,2026-08,2026-09,later_lag3_from_2026-01
+identity_purged_later,2025-06_H12,Batteries,PPPP,35,8569/2,2025-06,2025,12,2026-08,2026-09,later_lag3_from_2026-01
+identity_purged_later,2025-06_H12,Batteries,UUUU,3,161/2,2025-06,2025,12,2026-08,2026-09,later_lag3_from_2026-01
+identity_purged_later,2025-06_H12,Geothermal,NNNN,1,53,2025-06,2025,12,2026-08,2026-09,later_lag3_from_2026-01
+identity_purged_later,2025-06_H12,Natural Gas Fired Combined Cycle,NNNN,3,1306,2025-06,2025,12,2026-08,2026-09,later_lag3_from_2026-01
+identity_purged_later,2025-06_H12,Natural Gas Fired Combined Cycle,PPPP,3,1086,2025-06,2025,12,2026-08,2026-09,later_lag3_from_2026-01
+identity_purged_later,2025-06_H12,Natural Gas Fired Combustion Turbine,NNNN,6,3522/5,2025-06,2025,12,2026-08,2026-09,later_lag3_from_2026-01
+identity_purged_later,2025-06_H12,Natural Gas Fired Combustion Turbine,PPPP,10,10181/10,2025-06,2025,12,2026-08,2026-09,later_lag3_from_2026-01
+identity_purged_later,2025-06_H12,Natural Gas Internal Combustion Engine,NNNN,7,169/10,2025-06,2025,12,2026-08,2026-09,later_lag3_from_2026-01
+identity_purged_later,2025-06_H12,Natural Gas Internal Combustion Engine,PPPP,15,959/10,2025-06,2025,12,2026-08,2026-09,later_lag3_from_2026-01
+identity_purged_later,2025-06_H12,Onshore Wind Turbine,NNNN,6,1743/2,2025-06,2025,12,2026-08,2026-09,later_lag3_from_2026-01
+identity_purged_later,2025-06_H12,Onshore Wind Turbine,PPPP,10,25546/5,2025-06,2025,12,2026-08,2026-09,later_lag3_from_2026-01
+identity_purged_later,2025-06_H12,Onshore Wind Turbine,UPPP,1,1403/10,2025-06,2025,12,2026-08,2026-09,later_lag3_from_2026-01
+identity_purged_later,2025-06_H12,Solar Photovoltaic,NNNN,96,7585,2025-06,2025,12,2026-08,2026-09,later_lag3_from_2026-01
+identity_purged_later,2025-06_H12,Solar Photovoltaic,NPPP,1,6/5,2025-06,2025,12,2026-08,2026-09,later_lag3_from_2026-01
+identity_purged_later,2025-06_H12,Solar Photovoltaic,PPPP,103,21849/2,2025-06,2025,12,2026-08,2026-09,later_lag3_from_2026-01
+identity_purged_later,2025-06_H12,Solar Photovoltaic,UUUU,4,161,2025-06,2025,12,2026-08,2026-09,later_lag3_from_2026-01
+identity_purged_later,2025-06_H6,Batteries,NNNN,15,8079/5,2025-06,2025,6,2026-02,2026-03,later_lag3_from_2026-01
+identity_purged_later,2025-06_H6,Batteries,PPPP,9,5378/5,2025-06,2025,6,2026-02,2026-03,later_lag3_from_2026-01
+identity_purged_later,2025-06_H6,Batteries,PPUU,1,60,2025-06,2025,6,2026-02,2026-03,later_lag3_from_2026-01
+identity_purged_later,2025-06_H6,Batteries,UUUU,1,20,2025-06,2025,6,2026-02,2026-03,later_lag3_from_2026-01
+identity_purged_later,2025-06_H6,Natural Gas Fired Combustion Turbine,NNNN,2,2571/10,2025-06,2025,6,2026-02,2026-03,later_lag3_from_2026-01
+identity_purged_later,2025-06_H6,Natural Gas Fired Combustion Turbine,PPPP,2,654/5,2025-06,2025,6,2026-02,2026-03,later_lag3_from_2026-01
+identity_purged_later,2025-06_H6,Natural Gas Internal Combustion Engine,NNNN,7,35/2,2025-06,2025,6,2026-02,2026-03,later_lag3_from_2026-01
+identity_purged_later,2025-06_H6,Natural Gas Internal Combustion Engine,PPPP,8,392/5,2025-06,2025,6,2026-02,2026-03,later_lag3_from_2026-01
+identity_purged_later,2025-06_H6,Onshore Wind Turbine,NNNN,4,7757/10,2025-06,2025,6,2026-02,2026-03,later_lag3_from_2026-01
+identity_purged_later,2025-06_H6,Onshore Wind Turbine,PPPP,3,6343/10,2025-06,2025,6,2026-02,2026-03,later_lag3_from_2026-01
+identity_purged_later,2025-06_H6,Solar Photovoltaic,NNNN,44,2955,2025-06,2025,6,2026-02,2026-03,later_lag3_from_2026-01
+identity_purged_later,2025-06_H6,Solar Photovoltaic,PPPP,41,49529/10,2025-06,2025,6,2026-02,2026-03,later_lag3_from_2026-01
+identity_purged_later,2025-06_H6,Solar Photovoltaic,UUUU,2,4,2025-06,2025,6,2026-02,2026-03,later_lag3_from_2026-01
+identity_purged_later,2025-09_H3,Batteries,NNNN,17,10069/5,2025-09,2025,3,2026-02,2026-03,later_lag3_from_2026-01
+identity_purged_later,2025-09_H3,Batteries,PPPP,13,7402/5,2025-09,2025,3,2026-02,2026-03,later_lag3_from_2026-01
+identity_purged_later,2025-09_H3,Batteries,PPUU,1,60,2025-09,2025,3,2026-02,2026-03,later_lag3_from_2026-01
+identity_purged_later,2025-09_H3,Batteries,UUUU,1,20,2025-09,2025,3,2026-02,2026-03,later_lag3_from_2026-01
+identity_purged_later,2025-09_H3,Natural Gas Fired Combustion Turbine,NNNN,4,1988/5,2025-09,2025,3,2026-02,2026-03,later_lag3_from_2026-01
+identity_purged_later,2025-09_H3,Natural Gas Fired Combustion Turbine,PPPP,4,1104/5,2025-09,2025,3,2026-02,2026-03,later_lag3_from_2026-01
+identity_purged_later,2025-09_H3,Natural Gas Internal Combustion Engine,NNNN,7,35/2,2025-09,2025,3,2026-02,2026-03,later_lag3_from_2026-01
+identity_purged_later,2025-09_H3,Natural Gas Internal Combustion Engine,PPPP,8,392/5,2025-09,2025,3,2026-02,2026-03,later_lag3_from_2026-01
+identity_purged_later,2025-09_H3,Onshore Wind Turbine,NNNN,4,7757/10,2025-09,2025,3,2026-02,2026-03,later_lag3_from_2026-01
+identity_purged_later,2025-09_H3,Onshore Wind Turbine,PPPP,5,7164/5,2025-09,2025,3,2026-02,2026-03,later_lag3_from_2026-01
+identity_purged_later,2025-09_H3,Petroleum Liquids,NUUU,1,1,2025-09,2025,3,2026-02,2026-03,later_lag3_from_2026-01
+identity_purged_later,2025-09_H3,Solar Photovoltaic,NNNN,47,2128,2025-09,2025,3,2026-02,2026-03,later_lag3_from_2026-01
+identity_purged_later,2025-09_H3,Solar Photovoltaic,PPNN,1,4,2025-09,2025,3,2026-02,2026-03,later_lag3_from_2026-01
+identity_purged_later,2025-09_H3,Solar Photovoltaic,PPPP,51,47009/10,2025-09,2025,3,2026-02,2026-03,later_lag3_from_2026-01
+identity_purged_later,2025-09_H3,Solar Photovoltaic,PPPU,1,1,2025-09,2025,3,2026-02,2026-03,later_lag3_from_2026-01
+identity_purged_later,2025-09_H3,Solar Photovoltaic,UUUU,1,1,2025-09,2025,3,2026-02,2026-03,later_lag3_from_2026-01
+identity_purged_later,2025-09_H6,Batteries,NNNN,28,5633/2,2025-09,2025,6,2026-05,2026-06,later_lag3_from_2026-01
+identity_purged_later,2025-09_H6,Batteries,PPPP,23,14857/5,2025-09,2025,6,2026-05,2026-06,later_lag3_from_2026-01
+identity_purged_later,2025-09_H6,Batteries,UUUU,2,80,2025-09,2025,6,2026-05,2026-06,later_lag3_from_2026-01
+identity_purged_later,2025-09_H6,Natural Gas Fired Combined Cycle,NNNN,3,1086,2025-09,2025,6,2026-05,2026-06,later_lag3_from_2026-01
+identity_purged_later,2025-09_H6,Natural Gas Fired Combustion Turbine,NNNN,2,281/2,2025-09,2025,6,2026-05,2026-06,later_lag3_from_2026-01
+identity_purged_later,2025-09_H6,Natural Gas Fired Combustion Turbine,PPPP,8,5741/10,2025-09,2025,6,2026-05,2026-06,later_lag3_from_2026-01
+identity_purged_later,2025-09_H6,Natural Gas Internal Combustion Engine,NNNN,1,5/2,2025-09,2025,6,2026-05,2026-06,later_lag3_from_2026-01
+identity_purged_later,2025-09_H6,Natural Gas Internal Combustion Engine,PPPP,15,959/10,2025-09,2025,6,2026-05,2026-06,later_lag3_from_2026-01
+identity_purged_later,2025-09_H6,Onshore Wind Turbine,NNNN,7,9847/10,2025-09,2025,6,2026-05,2026-06,later_lag3_from_2026-01
+identity_purged_later,2025-09_H6,Onshore Wind Turbine,NNNU,1,1403/10,2025-09,2025,6,2026-05,2026-06,later_lag3_from_2026-01
+identity_purged_later,2025-09_H6,Onshore Wind Turbine,PPPP,7,18303/10,2025-09,2025,6,2026-05,2026-06,later_lag3_from_2026-01
+identity_purged_later,2025-09_H6,Petroleum Liquids,UUNN,1,1,2025-09,2025,6,2026-05,2026-06,later_lag3_from_2026-01
+identity_purged_later,2025-09_H6,Solar Photovoltaic,NNNN,75,5827,2025-09,2025,6,2026-05,2026-06,later_lag3_from_2026-01
+identity_purged_later,2025-09_H6,Solar Photovoltaic,NUNN,1,204,2025-09,2025,6,2026-05,2026-06,later_lag3_from_2026-01
+identity_purged_later,2025-09_H6,Solar Photovoltaic,PPPP,87,7114,2025-09,2025,6,2026-05,2026-06,later_lag3_from_2026-01
+identity_purged_later,2025-09_H6,Solar Photovoltaic,UPUP,1,1,2025-09,2025,6,2026-05,2026-06,later_lag3_from_2026-01
+identity_purged_later,2025-09_H6,Solar Photovoltaic,UUUU,2,153,2025-09,2025,6,2026-05,2026-06,later_lag3_from_2026-01
+identity_purged_later,2025-12_H3,Batteries,NNNN,47,30791/10,2025-12,2025,3,2026-05,2026-06,later_lag3_from_2026-01
+identity_purged_later,2025-12_H3,Batteries,NPPP,2,101/5,2025-12,2025,3,2026-05,2026-06,later_lag3_from_2026-01
+identity_purged_later,2025-12_H3,Batteries,PPPP,24,11948/5,2025-12,2025,3,2026-05,2026-06,later_lag3_from_2026-01
+identity_purged_later,2025-12_H3,Natural Gas Fired Combined Cycle,NNNN,3,1086,2025-12,2025,3,2026-05,2026-06,later_lag3_from_2026-01
+identity_purged_later,2025-12_H3,Natural Gas Fired Combustion Turbine,NNNN,2,281/2,2025-12,2025,3,2026-05,2026-06,later_lag3_from_2026-01
+identity_purged_later,2025-12_H3,Natural Gas Fired Combustion Turbine,PPPP,4,3533/10,2025-12,2025,3,2026-05,2026-06,later_lag3_from_2026-01
+identity_purged_later,2025-12_H3,Natural Gas Internal Combustion Engine,NNNN,1,5/2,2025-12,2025,3,2026-05,2026-06,later_lag3_from_2026-01
+identity_purged_later,2025-12_H3,Natural Gas Internal Combustion Engine,PPPP,11,55/2,2025-12,2025,3,2026-05,2026-06,later_lag3_from_2026-01
+identity_purged_later,2025-12_H3,Onshore Wind Turbine,NNNN,7,1194,2025-12,2025,3,2026-05,2026-06,later_lag3_from_2026-01
+identity_purged_later,2025-12_H3,Onshore Wind Turbine,NNNU,1,1403/10,2025-12,2025,3,2026-05,2026-06,later_lag3_from_2026-01
+identity_purged_later,2025-12_H3,Onshore Wind Turbine,PPPP,3,1195/2,2025-12,2025,3,2026-05,2026-06,later_lag3_from_2026-01
+identity_purged_later,2025-12_H3,Petroleum Liquids,NNNN,2,4,2025-12,2025,3,2026-05,2026-06,later_lag3_from_2026-01
+identity_purged_later,2025-12_H3,Solar Photovoltaic,NNNN,83,27786/5,2025-12,2025,3,2026-05,2026-06,later_lag3_from_2026-01
+identity_purged_later,2025-12_H3,Solar Photovoltaic,NUNN,1,204,2025-12,2025,3,2026-05,2026-06,later_lag3_from_2026-01
+identity_purged_later,2025-12_H3,Solar Photovoltaic,PPPP,38,13316/5,2025-12,2025,3,2026-05,2026-06,later_lag3_from_2026-01
+identity_purged_later,2025-12_H3,Solar Photovoltaic,UUUU,4,1061/5,2025-12,2025,3,2026-05,2026-06,later_lag3_from_2026-01
+identity_purged_later,2025-12_H6,Batteries,NNNN,53,47217/10,2025-12,2025,6,2026-08,2026-09,later_lag3_from_2026-01
+identity_purged_later,2025-12_H6,Batteries,NNUN,1,103,2025-12,2025,6,2026-08,2026-09,later_lag3_from_2026-01
+identity_purged_later,2025-12_H6,Batteries,NPPP,2,152,2025-12,2025,6,2026-08,2026-09,later_lag3_from_2026-01
+identity_purged_later,2025-12_H6,Batteries,PPPP,67,11529/2,2025-12,2025,6,2026-08,2026-09,later_lag3_from_2026-01
+identity_purged_later,2025-12_H6,Batteries,UUUU,2,151/2,2025-12,2025,6,2026-08,2026-09,later_lag3_from_2026-01
+identity_purged_later,2025-12_H6,Geothermal,NNNN,1,53,2025-12,2025,6,2026-08,2026-09,later_lag3_from_2026-01
+identity_purged_later,2025-12_H6,Natural Gas Fired Combined Cycle,NNNN,3,1306,2025-12,2025,6,2026-08,2026-09,later_lag3_from_2026-01
+identity_purged_later,2025-12_H6,Natural Gas Fired Combined Cycle,PPPP,3,1086,2025-12,2025,6,2026-08,2026-09,later_lag3_from_2026-01
+identity_purged_later,2025-12_H6,Natural Gas Fired Combustion Turbine,NNNN,6,7677/10,2025-12,2025,6,2026-08,2026-09,later_lag3_from_2026-01
+identity_purged_later,2025-12_H6,Natural Gas Fired Combustion Turbine,PPPP,7,1737/2,2025-12,2025,6,2026-08,2026-09,later_lag3_from_2026-01
+identity_purged_later,2025-12_H6,Natural Gas Internal Combustion Engine,NNNN,14,184/5,2025-12,2025,6,2026-08,2026-09,later_lag3_from_2026-01
+identity_purged_later,2025-12_H6,Natural Gas Internal Combustion Engine,PPPP,11,55/2,2025-12,2025,6,2026-08,2026-09,later_lag3_from_2026-01
+identity_purged_later,2025-12_H6,Onshore Wind Turbine,NNNN,5,2904/5,2025-12,2025,6,2026-08,2026-09,later_lag3_from_2026-01
+identity_purged_later,2025-12_H6,Onshore Wind Turbine,PPPP,8,49749/10,2025-12,2025,6,2026-08,2026-09,later_lag3_from_2026-01
+identity_purged_later,2025-12_H6,Onshore Wind Turbine,UPPP,1,1403/10,2025-12,2025,6,2026-08,2026-09,later_lag3_from_2026-01
+identity_purged_later,2025-12_H6,Petroleum Liquids,PPPP,2,4,2025-12,2025,6,2026-08,2026-09,later_lag3_from_2026-01
+identity_purged_later,2025-12_H6,Solar Photovoltaic,NNNN,106,36008/5,2025-12,2025,6,2026-08,2026-09,later_lag3_from_2026-01
+identity_purged_later,2025-12_H6,Solar Photovoltaic,NNNU,1,30,2025-12,2025,6,2026-08,2026-09,later_lag3_from_2026-01
+identity_purged_later,2025-12_H6,Solar Photovoltaic,NPPP,3,24/5,2025-12,2025,6,2026-08,2026-09,later_lag3_from_2026-01
+identity_purged_later,2025-12_H6,Solar Photovoltaic,PPPP,111,41604/5,2025-12,2025,6,2026-08,2026-09,later_lag3_from_2026-01
+identity_purged_later,2025-12_H6,Solar Photovoltaic,UUUU,6,667/2,2025-12,2025,6,2026-08,2026-09,later_lag3_from_2026-01
+identity_purged_later,2026-03_H3,Batteries,NNNN,50,42387/10,2026-03,2026,3,2026-08,2026-09,later_lag3_from_2026-01
+identity_purged_later,2026-03_H3,Batteries,NNUN,1,103,2026-03,2026,3,2026-08,2026-09,later_lag3_from_2026-01
+identity_purged_later,2026-03_H3,Batteries,NPPP,2,152,2026-03,2026,3,2026-08,2026-09,later_lag3_from_2026-01
+identity_purged_later,2026-03_H3,Batteries,PPPP,44,35247/10,2026-03,2026,3,2026-08,2026-09,later_lag3_from_2026-01
+identity_purged_later,2026-03_H3,Batteries,UUUU,1,75,2026-03,2026,3,2026-08,2026-09,later_lag3_from_2026-01
+identity_purged_later,2026-03_H3,Natural Gas Fired Combined Cycle,PPPP,3,4887/5,2026-03,2026,3,2026-08,2026-09,later_lag3_from_2026-01
+identity_purged_later,2026-03_H3,Natural Gas Fired Combustion Turbine,NNNN,4,1431/2,2026-03,2026,3,2026-08,2026-09,later_lag3_from_2026-01
+identity_purged_later,2026-03_H3,Natural Gas Fired Combustion Turbine,PPPP,9,4061/5,2026-03,2026,3,2026-08,2026-09,later_lag3_from_2026-01
+identity_purged_later,2026-03_H3,Natural Gas Internal Combustion Engine,NNNN,11,269/10,2026-03,2026,3,2026-08,2026-09,later_lag3_from_2026-01
+identity_purged_later,2026-03_H3,Natural Gas Internal Combustion Engine,PPPP,10,188,2026-03,2026,3,2026-08,2026-09,later_lag3_from_2026-01
+identity_purged_later,2026-03_H3,Onshore Wind Turbine,NNNN,7,5484/5,2026-03,2026,3,2026-08,2026-09,later_lag3_from_2026-01
+identity_purged_later,2026-03_H3,Onshore Wind Turbine,PPPP,6,24397/5,2026-03,2026,3,2026-08,2026-09,later_lag3_from_2026-01
+identity_purged_later,2026-03_H3,Petroleum Liquids,NNNN,5,27/2,2026-03,2026,3,2026-08,2026-09,later_lag3_from_2026-01
+identity_purged_later,2026-03_H3,Petroleum Liquids,PPPP,3,22/5,2026-03,2026,3,2026-08,2026-09,later_lag3_from_2026-01
+identity_purged_later,2026-03_H3,Solar Photovoltaic,NNNN,103,61617/10,2026-03,2026,3,2026-08,2026-09,later_lag3_from_2026-01
+identity_purged_later,2026-03_H3,Solar Photovoltaic,NPPP,5,121/10,2026-03,2026,3,2026-08,2026-09,later_lag3_from_2026-01
+identity_purged_later,2026-03_H3,Solar Photovoltaic,PPPP,98,56091/10,2026-03,2026,3,2026-08,2026-09,later_lag3_from_2026-01
+identity_purged_later,2026-03_H3,Solar Photovoltaic,UUUU,2,132,2026-03,2026,3,2026-08,2026-09,later_lag3_from_2026-01
+original,2023-12_H12,,UUNU,1,3/10,2023-12,2023,12,2025-02,2025-03,early_lag3_before_2026-01
+original,2023-12_H12,Batteries,NNNN,96,32856/5,2023-12,2023,12,2025-02,2025-03,early_lag3_before_2026-01
+original,2023-12_H12,Batteries,NNNP,1,40,2023-12,2023,12,2025-02,2025-03,early_lag3_before_2026-01
+original,2023-12_H12,Batteries,PPPP,120,38162/5,2023-12,2023,12,2025-02,2025-03,early_lag3_before_2026-01
+original,2023-12_H12,Batteries,UUUP,1,15,2023-12,2023,12,2025-02,2025-03,early_lag3_before_2026-01
+original,2023-12_H12,Batteries,UUUU,2,45,2023-12,2023,12,2025-02,2025-03,early_lag3_before_2026-01
+original,2023-12_H12,Conventional Hydroelectric,NNNN,10,25/2,2023-12,2023,12,2025-02,2025-03,early_lag3_before_2026-01
+original,2023-12_H12,Conventional Hydroelectric,PPPP,1,1,2023-12,2023,12,2025-02,2025-03,early_lag3_before_2026-01
+original,2023-12_H12,Landfill Gas,NNNN,1,3,2023-12,2023,12,2025-02,2025-03,early_lag3_before_2026-01
+original,2023-12_H12,Natural Gas Fired Combined Cycle,PPPP,2,489/5,2023-12,2023,12,2025-02,2025-03,early_lag3_before_2026-01
+original,2023-12_H12,Natural Gas Fired Combustion Turbine,NNNN,6,3062/5,2023-12,2023,12,2025-02,2025-03,early_lag3_before_2026-01
+original,2023-12_H12,Natural Gas Fired Combustion Turbine,PPPP,14,1621,2023-12,2023,12,2025-02,2025-03,early_lag3_before_2026-01
+original,2023-12_H12,Natural Gas Internal Combustion Engine,NNNN,15,2631/10,2023-12,2023,12,2025-02,2025-03,early_lag3_before_2026-01
+original,2023-12_H12,Natural Gas Internal Combustion Engine,PPPP,17,1699/10,2023-12,2023,12,2025-02,2025-03,early_lag3_before_2026-01
+original,2023-12_H12,Natural Gas Steam Turbine,PPPP,1,47/10,2023-12,2023,12,2025-02,2025-03,early_lag3_before_2026-01
+original,2023-12_H12,Natural Gas Steam Turbine,UNNN,1,9,2023-12,2023,12,2025-02,2025-03,early_lag3_before_2026-01
+original,2023-12_H12,Nuclear,PPPP,1,1114,2023-12,2023,12,2025-02,2025-03,early_lag3_before_2026-01
+original,2023-12_H12,Offshore Wind Turbine,NNNN,2,2015,2023-12,2023,12,2025-02,2025-03,early_lag3_before_2026-01
+original,2023-12_H12,Offshore Wind Turbine,PPPP,1,130,2023-12,2023,12,2025-02,2025-03,early_lag3_before_2026-01
+original,2023-12_H12,Onshore Wind Turbine,NNNN,12,2378,2023-12,2023,12,2025-02,2025-03,early_lag3_before_2026-01
+original,2023-12_H12,Onshore Wind Turbine,PPPP,19,36847/10,2023-12,2023,12,2025-02,2025-03,early_lag3_before_2026-01
+original,2023-12_H12,Other Natural Gas,PPPP,5,14,2023-12,2023,12,2025-02,2025-03,early_lag3_before_2026-01
+original,2023-12_H12,Other Waste Biomass,NNNN,4,118/5,2023-12,2023,12,2025-02,2025-03,early_lag3_before_2026-01
+original,2023-12_H12,Other Waste Biomass,UUUU,1,2,2023-12,2023,12,2025-02,2025-03,early_lag3_before_2026-01
+original,2023-12_H12,Petroleum Liquids,NNNN,3,69/10,2023-12,2023,12,2025-02,2025-03,early_lag3_before_2026-01
+original,2023-12_H12,Petroleum Liquids,PPPP,4,58/5,2023-12,2023,12,2025-02,2025-03,early_lag3_before_2026-01
+original,2023-12_H12,Petroleum Liquids,UUUU,1,3,2023-12,2023,12,2025-02,2025-03,early_lag3_before_2026-01
+original,2023-12_H12,Solar Photovoltaic,NNNN,174,67192/5,2023-12,2023,12,2025-02,2025-03,early_lag3_before_2026-01
+original,2023-12_H12,Solar Photovoltaic,NPPP,2,223,2023-12,2023,12,2025-02,2025-03,early_lag3_before_2026-01
+original,2023-12_H12,Solar Photovoltaic,NUUU,1,997/10,2023-12,2023,12,2025-02,2025-03,early_lag3_before_2026-01
+original,2023-12_H12,Solar Photovoltaic,PPNN,1,1,2023-12,2023,12,2025-02,2025-03,early_lag3_before_2026-01
+original,2023-12_H12,Solar Photovoltaic,PPPP,282,110228/5,2023-12,2023,12,2025-02,2025-03,early_lag3_before_2026-01
+original,2023-12_H12,Solar Photovoltaic,PPUU,1,300,2023-12,2023,12,2025-02,2025-03,early_lag3_before_2026-01
+original,2023-12_H12,Solar Photovoltaic,UUUU,9,2017/5,2023-12,2023,12,2025-02,2025-03,early_lag3_before_2026-01
+original,2023-12_H12,Wood/Wood Waste Biomass,PPPP,1,40,2023-12,2023,12,2025-02,2025-03,early_lag3_before_2026-01
+original,2023-12_H3,Batteries,NNNN,60,33067/10,2023-12,2023,3,2024-05,2024-06,early_lag3_before_2026-01
+original,2023-12_H3,Batteries,PPPP,28,10261/10,2023-12,2023,3,2024-05,2024-06,early_lag3_before_2026-01
+original,2023-12_H3,Batteries,UUUU,1,5,2023-12,2023,3,2024-05,2024-06,early_lag3_before_2026-01
+original,2023-12_H3,Conventional Hydroelectric,NNNN,2,53/10,2023-12,2023,3,2024-05,2024-06,early_lag3_before_2026-01
+original,2023-12_H3,Landfill Gas,NNNN,1,3,2023-12,2023,3,2024-05,2024-06,early_lag3_before_2026-01
+original,2023-12_H3,Natural Gas Fired Combustion Turbine,NNNN,2,115,2023-12,2023,3,2024-05,2024-06,early_lag3_before_2026-01
+original,2023-12_H3,Natural Gas Internal Combustion Engine,NNNN,9,1011/10,2023-12,2023,3,2024-05,2024-06,early_lag3_before_2026-01
+original,2023-12_H3,Natural Gas Internal Combustion Engine,PPPP,1,11/5,2023-12,2023,3,2024-05,2024-06,early_lag3_before_2026-01
+original,2023-12_H3,Nuclear,NNNN,1,1114,2023-12,2023,3,2024-05,2024-06,early_lag3_before_2026-01
+original,2023-12_H3,Offshore Wind Turbine,NNNN,1,130,2023-12,2023,3,2024-05,2024-06,early_lag3_before_2026-01
+original,2023-12_H3,Onshore Wind Turbine,NNNN,8,14123/10,2023-12,2023,3,2024-05,2024-06,early_lag3_before_2026-01
+original,2023-12_H3,Onshore Wind Turbine,PPPP,6,12219/10,2023-12,2023,3,2024-05,2024-06,early_lag3_before_2026-01
+original,2023-12_H3,Other Natural Gas,PPPP,5,14,2023-12,2023,3,2024-05,2024-06,early_lag3_before_2026-01
+original,2023-12_H3,Other Waste Biomass,NNNN,1,2,2023-12,2023,3,2024-05,2024-06,early_lag3_before_2026-01
+original,2023-12_H3,Petroleum Liquids,NNNN,1,5/2,2023-12,2023,3,2024-05,2024-06,early_lag3_before_2026-01
+original,2023-12_H3,Petroleum Liquids,UUUU,1,3,2023-12,2023,3,2024-05,2024-06,early_lag3_before_2026-01
+original,2023-12_H3,Solar Photovoltaic,NNNN,104,5174,2023-12,2023,3,2024-05,2024-06,early_lag3_before_2026-01
+original,2023-12_H3,Solar Photovoltaic,PPPP,82,28482/5,2023-12,2023,3,2024-05,2024-06,early_lag3_before_2026-01
+original,2023-12_H3,Solar Photovoltaic,PPPU,1,1,2023-12,2023,3,2024-05,2024-06,early_lag3_before_2026-01
+original,2023-12_H3,Solar Photovoltaic,UUUU,4,223,2023-12,2023,3,2024-05,2024-06,early_lag3_before_2026-01
+original,2023-12_H6,Batteries,NNNN,90,26473/5,2023-12,2023,6,2024-08,2024-09,early_lag3_before_2026-01
+original,2023-12_H6,Batteries,NPPP,1,15,2023-12,2023,6,2024-08,2024-09,early_lag3_before_2026-01
+original,2023-12_H6,Batteries,PPPP,47,30323/10,2023-12,2023,6,2024-08,2024-09,early_lag3_before_2026-01
+original,2023-12_H6,Batteries,UUUU,1,5,2023-12,2023,6,2024-08,2024-09,early_lag3_before_2026-01
+original,2023-12_H6,Conventional Hydroelectric,NNNN,5,107/10,2023-12,2023,6,2024-08,2024-09,early_lag3_before_2026-01
+original,2023-12_H6,Landfill Gas,NNNN,1,3,2023-12,2023,6,2024-08,2024-09,early_lag3_before_2026-01
+original,2023-12_H6,Natural Gas Fired Combined Cycle,NNNN,1,489/10,2023-12,2023,6,2024-08,2024-09,early_lag3_before_2026-01
+original,2023-12_H6,Natural Gas Fired Combustion Turbine,NNNN,5,1344/5,2023-12,2023,6,2024-08,2024-09,early_lag3_before_2026-01
+original,2023-12_H6,Natural Gas Fired Combustion Turbine,PPPP,7,413,2023-12,2023,6,2024-08,2024-09,early_lag3_before_2026-01
+original,2023-12_H6,Natural Gas Internal Combustion Engine,NNNN,6,563/10,2023-12,2023,6,2024-08,2024-09,early_lag3_before_2026-01
+original,2023-12_H6,Natural Gas Internal Combustion Engine,PPPP,8,271/5,2023-12,2023,6,2024-08,2024-09,early_lag3_before_2026-01
+original,2023-12_H6,Natural Gas Steam Turbine,NNNN,2,137/10,2023-12,2023,6,2024-08,2024-09,early_lag3_before_2026-01
+original,2023-12_H6,Nuclear,PPPP,1,1114,2023-12,2023,6,2024-08,2024-09,early_lag3_before_2026-01
+original,2023-12_H6,Offshore Wind Turbine,NNNN,2,1345,2023-12,2023,6,2024-08,2024-09,early_lag3_before_2026-01
+original,2023-12_H6,Onshore Wind Turbine,NNNN,11,9001/5,2023-12,2023,6,2024-08,2024-09,early_lag3_before_2026-01
+original,2023-12_H6,Onshore Wind Turbine,PPPP,12,22203/10,2023-12,2023,6,2024-08,2024-09,early_lag3_before_2026-01
+original,2023-12_H6,Other Natural Gas,PPPP,5,14,2023-12,2023,6,2024-08,2024-09,early_lag3_before_2026-01
+original,2023-12_H6,Other Waste Biomass,NNNN,5,128/5,2023-12,2023,6,2024-08,2024-09,early_lag3_before_2026-01
+original,2023-12_H6,Petroleum Liquids,NNNN,3,69/10,2023-12,2023,6,2024-08,2024-09,early_lag3_before_2026-01
+original,2023-12_H6,Petroleum Liquids,PPPP,2,27/5,2023-12,2023,6,2024-08,2024-09,early_lag3_before_2026-01
+original,2023-12_H6,Petroleum Liquids,UUUU,1,3,2023-12,2023,6,2024-08,2024-09,early_lag3_before_2026-01
+original,2023-12_H6,Solar Photovoltaic,NNNN,159,54954/5,2023-12,2023,6,2024-08,2024-09,early_lag3_before_2026-01
+original,2023-12_H6,Solar Photovoltaic,NNNU,1,7/5,2023-12,2023,6,2024-08,2024-09,early_lag3_before_2026-01
+original,2023-12_H6,Solar Photovoltaic,NNUP,1,10,2023-12,2023,6,2024-08,2024-09,early_lag3_before_2026-01
+original,2023-12_H6,Solar Photovoltaic,NPPP,2,210,2023-12,2023,6,2024-08,2024-09,early_lag3_before_2026-01
+original,2023-12_H6,Solar Photovoltaic,PPPP,145,20093/2,2023-12,2023,6,2024-08,2024-09,early_lag3_before_2026-01
+original,2023-12_H6,Solar Photovoltaic,UUUU,8,402,2023-12,2023,6,2024-08,2024-09,early_lag3_before_2026-01
+original,2024-03_H12,,UUNU,1,3/10,2024-03,2024,12,2025-05,2025-06,early_lag3_before_2026-01
+original,2024-03_H12,Batteries,NNNN,91,61907/10,2024-03,2024,12,2025-05,2025-06,early_lag3_before_2026-01
+original,2024-03_H12,Batteries,PPPP,127,84899/10,2024-03,2024,12,2025-05,2025-06,early_lag3_before_2026-01
+original,2024-03_H12,Batteries,UUUU,4,195,2024-03,2024,12,2025-05,2025-06,early_lag3_before_2026-01
+original,2024-03_H12,Conventional Hydroelectric,NNNN,9,111/10,2024-03,2024,12,2025-05,2025-06,early_lag3_before_2026-01
+original,2024-03_H12,Conventional Hydroelectric,PPPP,1,1,2024-03,2024,12,2025-05,2025-06,early_lag3_before_2026-01
+original,2024-03_H12,Landfill Gas,NNNN,3,31/5,2024-03,2024,12,2025-05,2025-06,early_lag3_before_2026-01
+original,2024-03_H12,Natural Gas Fired Combined Cycle,NNNN,4,900,2024-03,2024,12,2025-05,2025-06,early_lag3_before_2026-01
+original,2024-03_H12,Natural Gas Fired Combined Cycle,PPPP,2,489/5,2024-03,2024,12,2025-05,2025-06,early_lag3_before_2026-01
+original,2024-03_H12,Natural Gas Fired Combined Cycle,UUUU,1,57/10,2024-03,2024,12,2025-05,2025-06,early_lag3_before_2026-01
+original,2024-03_H12,Natural Gas Fired Combustion Turbine,NNNN,5,5551/10,2024-03,2024,12,2025-05,2025-06,early_lag3_before_2026-01
+original,2024-03_H12,Natural Gas Fired Combustion Turbine,PPPP,15,1709,2024-03,2024,12,2025-05,2025-06,early_lag3_before_2026-01
+original,2024-03_H12,Natural Gas Internal Combustion Engine,NNNN,11,335/2,2024-03,2024,12,2025-05,2025-06,early_lag3_before_2026-01
+original,2024-03_H12,Natural Gas Internal Combustion Engine,PPPP,22,1176/5,2024-03,2024,12,2025-05,2025-06,early_lag3_before_2026-01
+original,2024-03_H12,Natural Gas Steam Turbine,NNNN,1,9,2024-03,2024,12,2025-05,2025-06,early_lag3_before_2026-01
+original,2024-03_H12,Natural Gas Steam Turbine,PPPP,1,47/10,2024-03,2024,12,2025-05,2025-06,early_lag3_before_2026-01
+original,2024-03_H12,Nuclear,PPPP,1,1114,2024-03,2024,12,2025-05,2025-06,early_lag3_before_2026-01
+original,2024-03_H12,Offshore Wind Turbine,NNNN,1,800,2024-03,2024,12,2025-05,2025-06,early_lag3_before_2026-01
+original,2024-03_H12,Offshore Wind Turbine,PPPP,1,130,2024-03,2024,12,2025-05,2025-06,early_lag3_before_2026-01
+original,2024-03_H12,Onshore Wind Turbine,NNNN,10,8218/5,2024-03,2024,12,2025-05,2025-06,early_lag3_before_2026-01
+original,2024-03_H12,Onshore Wind Turbine,PPPP,21,17752/5,2024-03,2024,12,2025-05,2025-06,early_lag3_before_2026-01
+original,2024-03_H12,Other Waste Biomass,NNNN,6,132/5,2024-03,2024,12,2025-05,2025-06,early_lag3_before_2026-01
+original,2024-03_H12,Other Waste Biomass,UUUU,2,17/5,2024-03,2024,12,2025-05,2025-06,early_lag3_before_2026-01
+original,2024-03_H12,Petroleum Liquids,NNNN,3,42/5,2024-03,2024,12,2025-05,2025-06,early_lag3_before_2026-01
+original,2024-03_H12,Petroleum Liquids,PPPP,7,163/10,2024-03,2024,12,2025-05,2025-06,early_lag3_before_2026-01
+original,2024-03_H12,Solar Photovoltaic,NNNN,151,96011/10,2024-03,2024,12,2025-05,2025-06,early_lag3_before_2026-01
+original,2024-03_H12,Solar Photovoltaic,PPPP,315,47929/2,2024-03,2024,12,2025-05,2025-06,early_lag3_before_2026-01
+original,2024-03_H12,Solar Photovoltaic,UUPP,1,7/5,2024-03,2024,12,2025-05,2025-06,early_lag3_before_2026-01
+original,2024-03_H12,Solar Photovoltaic,UUUU,3,4033/10,2024-03,2024,12,2025-05,2025-06,early_lag3_before_2026-01
+original,2024-03_H12,Wood/Wood Waste Biomass,NNNN,1,4,2024-03,2024,12,2025-05,2025-06,early_lag3_before_2026-01
+original,2024-03_H12,Wood/Wood Waste Biomass,PPPP,1,40,2024-03,2024,12,2025-05,2025-06,early_lag3_before_2026-01
+original,2024-03_H3,Batteries,NNNN,63,19659/5,2024-03,2024,3,2024-08,2024-09,early_lag3_before_2026-01
+original,2024-03_H3,Batteries,NPPP,1,15,2024-03,2024,3,2024-08,2024-09,early_lag3_before_2026-01
+original,2024-03_H3,Batteries,PPPP,30,28377/10,2024-03,2024,3,2024-08,2024-09,early_lag3_before_2026-01
+original,2024-03_H3,Landfill Gas,NNNN,1,3,2024-03,2024,3,2024-08,2024-09,early_lag3_before_2026-01
+original,2024-03_H3,Natural Gas Fired Combined Cycle,NNNN,1,489/10,2024-03,2024,3,2024-08,2024-09,early_lag3_before_2026-01
+original,2024-03_H3,Natural Gas Fired Combustion Turbine,NNNN,3,186,2024-03,2024,3,2024-08,2024-09,early_lag3_before_2026-01
+original,2024-03_H3,Natural Gas Fired Combustion Turbine,PPPP,6,363,2024-03,2024,3,2024-08,2024-09,early_lag3_before_2026-01
+original,2024-03_H3,Natural Gas Internal Combustion Engine,NNNN,6,601/10,2024-03,2024,3,2024-08,2024-09,early_lag3_before_2026-01
+original,2024-03_H3,Natural Gas Internal Combustion Engine,PPPP,7,52,2024-03,2024,3,2024-08,2024-09,early_lag3_before_2026-01
+original,2024-03_H3,Natural Gas Steam Turbine,NNNN,2,137/10,2024-03,2024,3,2024-08,2024-09,early_lag3_before_2026-01
+original,2024-03_H3,Nuclear,PPPP,1,1114,2024-03,2024,3,2024-08,2024-09,early_lag3_before_2026-01
+original,2024-03_H3,Offshore Wind Turbine,NNNN,1,130,2024-03,2024,3,2024-08,2024-09,early_lag3_before_2026-01
+original,2024-03_H3,Onshore Wind Turbine,NNNN,9,7346/5,2024-03,2024,3,2024-08,2024-09,early_lag3_before_2026-01
+original,2024-03_H3,Onshore Wind Turbine,PPPP,8,6222/5,2024-03,2024,3,2024-08,2024-09,early_lag3_before_2026-01
+original,2024-03_H3,Other Waste Biomass,NNNN,8,149/5,2024-03,2024,3,2024-08,2024-09,early_lag3_before_2026-01
+original,2024-03_H3,Petroleum Liquids,NNNN,2,11/2,2024-03,2024,3,2024-08,2024-09,early_lag3_before_2026-01
+original,2024-03_H3,Petroleum Liquids,PPPP,2,27/5,2024-03,2024,3,2024-08,2024-09,early_lag3_before_2026-01
+original,2024-03_H3,Solar Photovoltaic,NNNN,126,41374/5,2024-03,2024,3,2024-08,2024-09,early_lag3_before_2026-01
+original,2024-03_H3,Solar Photovoltaic,NNNU,1,7/5,2024-03,2024,3,2024-08,2024-09,early_lag3_before_2026-01
+original,2024-03_H3,Solar Photovoltaic,NNUP,1,10,2024-03,2024,3,2024-08,2024-09,early_lag3_before_2026-01
+original,2024-03_H3,Solar Photovoltaic,NPPP,2,210,2024-03,2024,3,2024-08,2024-09,early_lag3_before_2026-01
+original,2024-03_H3,Solar Photovoltaic,PPPP,71,9521/2,2024-03,2024,3,2024-08,2024-09,early_lag3_before_2026-01
+original,2024-03_H3,Solar Photovoltaic,UUUU,1,18/5,2024-03,2024,3,2024-08,2024-09,early_lag3_before_2026-01
+original,2024-03_H6,Batteries,NNNN,76,37591/10,2024-03,2024,6,2024-11,2024-12,early_lag3_before_2026-01
+original,2024-03_H6,Batteries,NNUN,1,7/5,2024-03,2024,6,2024-11,2024-12,early_lag3_before_2026-01
+original,2024-03_H6,Batteries,NNUU,1,100,2024-03,2024,6,2024-11,2024-12,early_lag3_before_2026-01
+original,2024-03_H6,Batteries,PPPP,67,51397/10,2024-03,2024,6,2024-11,2024-12,early_lag3_before_2026-01
+original,2024-03_H6,Batteries,PPPU,1,15,2024-03,2024,6,2024-11,2024-12,early_lag3_before_2026-01
+original,2024-03_H6,Conventional Hydroelectric,NNNN,2,4,2024-03,2024,6,2024-11,2024-12,early_lag3_before_2026-01
+original,2024-03_H6,Conventional Hydroelectric,PPPP,1,1,2024-03,2024,6,2024-11,2024-12,early_lag3_before_2026-01
+original,2024-03_H6,Landfill Gas,NNNN,1,3,2024-03,2024,6,2024-11,2024-12,early_lag3_before_2026-01
+original,2024-03_H6,Natural Gas Fired Combined Cycle,NNNN,2,489/5,2024-03,2024,6,2024-11,2024-12,early_lag3_before_2026-01
+original,2024-03_H6,Natural Gas Fired Combustion Turbine,NNNN,5,3572/5,2024-03,2024,6,2024-11,2024-12,early_lag3_before_2026-01
+original,2024-03_H6,Natural Gas Fired Combustion Turbine,PPPP,11,4931/5,2024-03,2024,6,2024-11,2024-12,early_lag3_before_2026-01
+original,2024-03_H6,Natural Gas Internal Combustion Engine,NNNN,11,427/2,2024-03,2024,6,2024-11,2024-12,early_lag3_before_2026-01
+original,2024-03_H6,Natural Gas Internal Combustion Engine,PPPP,15,336/5,2024-03,2024,6,2024-11,2024-12,early_lag3_before_2026-01
+original,2024-03_H6,Natural Gas Steam Turbine,NNNU,1,9,2024-03,2024,6,2024-11,2024-12,early_lag3_before_2026-01
+original,2024-03_H6,Natural Gas Steam Turbine,PPPP,1,47/10,2024-03,2024,6,2024-11,2024-12,early_lag3_before_2026-01
+original,2024-03_H6,Nuclear,PPPP,1,1114,2024-03,2024,6,2024-11,2024-12,early_lag3_before_2026-01
+original,2024-03_H6,Offshore Wind Turbine,PPPP,1,130,2024-03,2024,6,2024-11,2024-12,early_lag3_before_2026-01
+original,2024-03_H6,Onshore Wind Turbine,NNNN,7,6037/5,2024-03,2024,6,2024-11,2024-12,early_lag3_before_2026-01
+original,2024-03_H6,Onshore Wind Turbine,PPPP,12,9097/5,2024-03,2024,6,2024-11,2024-12,early_lag3_before_2026-01
+original,2024-03_H6,Other Waste Biomass,NNNN,6,132/5,2024-03,2024,6,2024-11,2024-12,early_lag3_before_2026-01
+original,2024-03_H6,Other Waste Biomass,NNNU,2,17/5,2024-03,2024,6,2024-11,2024-12,early_lag3_before_2026-01
+original,2024-03_H6,Petroleum Liquids,NNNN,6,161/10,2024-03,2024,6,2024-11,2024-12,early_lag3_before_2026-01
+original,2024-03_H6,Petroleum Liquids,PPPP,3,57/10,2024-03,2024,6,2024-11,2024-12,early_lag3_before_2026-01
+original,2024-03_H6,Solar Photovoltaic,NNNN,158,103943/10,2024-03,2024,6,2024-11,2024-12,early_lag3_before_2026-01
+original,2024-03_H6,Solar Photovoltaic,NNUN,1,4,2024-03,2024,6,2024-11,2024-12,early_lag3_before_2026-01
+original,2024-03_H6,Solar Photovoltaic,PPPP,124,8505,2024-03,2024,6,2024-11,2024-12,early_lag3_before_2026-01
+original,2024-03_H6,Solar Photovoltaic,UUUU,4,1499/10,2024-03,2024,6,2024-11,2024-12,early_lag3_before_2026-01
+original,2024-03_H6,Wood/Wood Waste Biomass,NNNN,1,4,2024-03,2024,6,2024-11,2024-12,early_lag3_before_2026-01
+original,2024-06_H12,Batteries,NNNN,92,72407/10,2024-06,2024,12,2025-08,2025-09,early_lag3_before_2026-01
+original,2024-06_H12,Batteries,PPPP,132,19319/2,2024-06,2024,12,2025-08,2025-09,early_lag3_before_2026-01
+original,2024-06_H12,Batteries,UUUU,4,195,2024-06,2024,12,2025-08,2025-09,early_lag3_before_2026-01
+original,2024-06_H12,Conventional Hydroelectric,NNNN,10,73/5,2024-06,2024,12,2025-08,2025-09,early_lag3_before_2026-01
+original,2024-06_H12,Conventional Hydroelectric,PPPP,1,1,2024-06,2024,12,2025-08,2025-09,early_lag3_before_2026-01
+original,2024-06_H12,Landfill Gas,NNNN,3,31/5,2024-06,2024,12,2025-08,2025-09,early_lag3_before_2026-01
+original,2024-06_H12,Natural Gas Fired Combined Cycle,NNNN,4,8696/5,2024-06,2024,12,2025-08,2025-09,early_lag3_before_2026-01
+original,2024-06_H12,Natural Gas Fired Combined Cycle,PPPP,2,489/5,2024-06,2024,12,2025-08,2025-09,early_lag3_before_2026-01
+original,2024-06_H12,Natural Gas Fired Combustion Turbine,NNNN,6,633,2024-06,2024,12,2025-08,2025-09,early_lag3_before_2026-01
+original,2024-06_H12,Natural Gas Fired Combustion Turbine,PPPP,15,12216/5,2024-06,2024,12,2025-08,2025-09,early_lag3_before_2026-01
+original,2024-06_H12,Natural Gas Internal Combustion Engine,NNNN,12,1737/10,2024-06,2024,12,2025-08,2025-09,early_lag3_before_2026-01
+original,2024-06_H12,Natural Gas Internal Combustion Engine,PPPP,22,298,2024-06,2024,12,2025-08,2025-09,early_lag3_before_2026-01
+original,2024-06_H12,Natural Gas Steam Turbine,NNNN,1,9,2024-06,2024,12,2025-08,2025-09,early_lag3_before_2026-01
+original,2024-06_H12,Natural Gas Steam Turbine,PPPP,1,47/10,2024-06,2024,12,2025-08,2025-09,early_lag3_before_2026-01
+original,2024-06_H12,Offshore Wind Turbine,NNNN,1,800,2024-06,2024,12,2025-08,2025-09,early_lag3_before_2026-01
+original,2024-06_H12,Offshore Wind Turbine,PPPP,1,130,2024-06,2024,12,2025-08,2025-09,early_lag3_before_2026-01
+original,2024-06_H12,Onshore Wind Turbine,NNNN,7,11321/10,2024-06,2024,12,2025-08,2025-09,early_lag3_before_2026-01
+original,2024-06_H12,Onshore Wind Turbine,PPPP,21,37703/10,2024-06,2024,12,2025-08,2025-09,early_lag3_before_2026-01
+original,2024-06_H12,Other Waste Biomass,NNNN,5,207/5,2024-06,2024,12,2025-08,2025-09,early_lag3_before_2026-01
+original,2024-06_H12,Other Waste Biomass,PPPP,1,16/5,2024-06,2024,12,2025-08,2025-09,early_lag3_before_2026-01
+original,2024-06_H12,Other Waste Biomass,UUUU,2,17/5,2024-06,2024,12,2025-08,2025-09,early_lag3_before_2026-01
+original,2024-06_H12,Petroleum Liquids,NNNN,2,27/5,2024-06,2024,12,2025-08,2025-09,early_lag3_before_2026-01
+original,2024-06_H12,Petroleum Liquids,PPPP,6,139/10,2024-06,2024,12,2025-08,2025-09,early_lag3_before_2026-01
+original,2024-06_H12,Solar Photovoltaic,NNNN,151,10389,2024-06,2024,12,2025-08,2025-09,early_lag3_before_2026-01
+original,2024-06_H12,Solar Photovoltaic,NPPP,2,7,2024-06,2024,12,2025-08,2025-09,early_lag3_before_2026-01
+original,2024-06_H12,Solar Photovoltaic,PPPP,366,235163/10,2024-06,2024,12,2025-08,2025-09,early_lag3_before_2026-01
+original,2024-06_H12,Solar Photovoltaic,PUUU,1,998/5,2024-06,2024,12,2025-08,2025-09,early_lag3_before_2026-01
+original,2024-06_H12,Solar Photovoltaic,UUUU,6,6637/10,2024-06,2024,12,2025-08,2025-09,early_lag3_before_2026-01
+original,2024-06_H12,Wood/Wood Waste Biomass,PPPP,2,218/5,2024-06,2024,12,2025-08,2025-09,early_lag3_before_2026-01
+original,2024-06_H3,Batteries,NNNN,65,35661/10,2024-06,2024,3,2024-11,2024-12,early_lag3_before_2026-01
+original,2024-06_H3,Batteries,NNUN,1,7/5,2024-06,2024,3,2024-11,2024-12,early_lag3_before_2026-01
+original,2024-06_H3,Batteries,NNUU,1,100,2024-06,2024,3,2024-11,2024-12,early_lag3_before_2026-01
+original,2024-06_H3,Batteries,PPPP,36,2277,2024-06,2024,3,2024-11,2024-12,early_lag3_before_2026-01
+original,2024-06_H3,Batteries,PPPU,1,15,2024-06,2024,3,2024-11,2024-12,early_lag3_before_2026-01
+original,2024-06_H3,Conventional Hydroelectric,NNNN,2,4,2024-06,2024,3,2024-11,2024-12,early_lag3_before_2026-01
+original,2024-06_H3,Conventional Hydroelectric,PPPP,1,1,2024-06,2024,3,2024-11,2024-12,early_lag3_before_2026-01
+original,2024-06_H3,Natural Gas Fired Combined Cycle,NNNN,2,489/5,2024-06,2024,3,2024-11,2024-12,early_lag3_before_2026-01
+original,2024-06_H3,Natural Gas Fired Combustion Turbine,NNNN,3,932/5,2024-06,2024,3,2024-11,2024-12,early_lag3_before_2026-01
+original,2024-06_H3,Natural Gas Fired Combustion Turbine,PPPP,4,2868/5,2024-06,2024,3,2024-11,2024-12,early_lag3_before_2026-01
+original,2024-06_H3,Natural Gas Internal Combustion Engine,NNNN,2,253/5,2024-06,2024,3,2024-11,2024-12,early_lag3_before_2026-01
+original,2024-06_H3,Natural Gas Internal Combustion Engine,PPPP,7,127/10,2024-06,2024,3,2024-11,2024-12,early_lag3_before_2026-01
+original,2024-06_H3,Natural Gas Steam Turbine,NNNU,1,9,2024-06,2024,3,2024-11,2024-12,early_lag3_before_2026-01
+original,2024-06_H3,Natural Gas Steam Turbine,PPPP,1,47/10,2024-06,2024,3,2024-11,2024-12,early_lag3_before_2026-01
+original,2024-06_H3,Offshore Wind Turbine,PPPP,1,130,2024-06,2024,3,2024-11,2024-12,early_lag3_before_2026-01
+original,2024-06_H3,Onshore Wind Turbine,NNNN,5,4279/5,2024-06,2024,3,2024-11,2024-12,early_lag3_before_2026-01
+original,2024-06_H3,Onshore Wind Turbine,PPPP,4,575,2024-06,2024,3,2024-11,2024-12,early_lag3_before_2026-01
+original,2024-06_H3,Other Waste Biomass,NNNN,4,27/5,2024-06,2024,3,2024-11,2024-12,early_lag3_before_2026-01
+original,2024-06_H3,Other Waste Biomass,NNNU,2,17/5,2024-06,2024,3,2024-11,2024-12,early_lag3_before_2026-01
+original,2024-06_H3,Other Waste Biomass,PPPP,1,16/5,2024-06,2024,3,2024-11,2024-12,early_lag3_before_2026-01
+original,2024-06_H3,Petroleum Liquids,NNNN,4,99/10,2024-06,2024,3,2024-11,2024-12,early_lag3_before_2026-01
+original,2024-06_H3,Petroleum Liquids,PPPP,1,3/10,2024-06,2024,3,2024-11,2024-12,early_lag3_before_2026-01
+original,2024-06_H3,Solar Photovoltaic,NNNN,123,44368/5,2024-06,2024,3,2024-11,2024-12,early_lag3_before_2026-01
+original,2024-06_H3,Solar Photovoltaic,NNUN,1,4,2024-06,2024,3,2024-11,2024-12,early_lag3_before_2026-01
+original,2024-06_H3,Solar Photovoltaic,PPPP,63,36261/10,2024-06,2024,3,2024-11,2024-12,early_lag3_before_2026-01
+original,2024-06_H3,Solar Photovoltaic,UUUU,4,1563/10,2024-06,2024,3,2024-11,2024-12,early_lag3_before_2026-01
+original,2024-06_H6,Batteries,NNNN,80,53933/10,2024-06,2024,6,2025-02,2025-03,early_lag3_before_2026-01
+original,2024-06_H6,Batteries,NNNP,1,40,2024-06,2024,6,2025-02,2025-03,early_lag3_before_2026-01
+original,2024-06_H6,Batteries,PPPP,88,52751/10,2024-06,2024,6,2025-02,2025-03,early_lag3_before_2026-01
+original,2024-06_H6,Batteries,UUUU,2,115,2024-06,2024,6,2025-02,2025-03,early_lag3_before_2026-01
+original,2024-06_H6,Conventional Hydroelectric,NNNN,9,111/10,2024-06,2024,6,2025-02,2025-03,early_lag3_before_2026-01
+original,2024-06_H6,Conventional Hydroelectric,PPPP,1,1,2024-06,2024,6,2025-02,2025-03,early_lag3_before_2026-01
+original,2024-06_H6,Landfill Gas,NNNN,3,31/5,2024-06,2024,6,2025-02,2025-03,early_lag3_before_2026-01
+original,2024-06_H6,Natural Gas Fired Combined Cycle,PPPP,2,489/5,2024-06,2024,6,2025-02,2025-03,early_lag3_before_2026-01
+original,2024-06_H6,Natural Gas Fired Combustion Turbine,NNNN,4,2648/5,2024-06,2024,6,2025-02,2025-03,early_lag3_before_2026-01
+original,2024-06_H6,Natural Gas Fired Combustion Turbine,PPPP,8,6482/5,2024-06,2024,6,2025-02,2025-03,early_lag3_before_2026-01
+original,2024-06_H6,Natural Gas Internal Combustion Engine,NNNN,14,455/2,2024-06,2024,6,2025-02,2025-03,early_lag3_before_2026-01
+original,2024-06_H6,Natural Gas Internal Combustion Engine,PPPP,12,616/5,2024-06,2024,6,2025-02,2025-03,early_lag3_before_2026-01
+original,2024-06_H6,Natural Gas Steam Turbine,PPPP,1,47/10,2024-06,2024,6,2025-02,2025-03,early_lag3_before_2026-01
+original,2024-06_H6,Natural Gas Steam Turbine,UNNN,1,9,2024-06,2024,6,2025-02,2025-03,early_lag3_before_2026-01
+original,2024-06_H6,Offshore Wind Turbine,NNNN,1,800,2024-06,2024,6,2025-02,2025-03,early_lag3_before_2026-01
+original,2024-06_H6,Offshore Wind Turbine,PPPP,1,130,2024-06,2024,6,2025-02,2025-03,early_lag3_before_2026-01
+original,2024-06_H6,Onshore Wind Turbine,NNNN,8,8886/5,2024-06,2024,6,2025-02,2025-03,early_lag3_before_2026-01
+original,2024-06_H6,Onshore Wind Turbine,PPPP,12,9408/5,2024-06,2024,6,2025-02,2025-03,early_lag3_before_2026-01
+original,2024-06_H6,Other Waste Biomass,NNNN,4,27/5,2024-06,2024,6,2025-02,2025-03,early_lag3_before_2026-01
+original,2024-06_H6,Other Waste Biomass,PPPP,1,16/5,2024-06,2024,6,2025-02,2025-03,early_lag3_before_2026-01
+original,2024-06_H6,Other Waste Biomass,UUUU,2,17/5,2024-06,2024,6,2025-02,2025-03,early_lag3_before_2026-01
+original,2024-06_H6,Petroleum Liquids,NNNN,5,64/5,2024-06,2024,6,2025-02,2025-03,early_lag3_before_2026-01
+original,2024-06_H6,Petroleum Liquids,PPPP,3,13/2,2024-06,2024,6,2025-02,2025-03,early_lag3_before_2026-01
+original,2024-06_H6,Solar Photovoltaic,NNNN,176,47203/5,2024-06,2024,6,2025-02,2025-03,early_lag3_before_2026-01
+original,2024-06_H6,Solar Photovoltaic,NPPP,3,595/2,2024-06,2024,6,2025-02,2025-03,early_lag3_before_2026-01
+original,2024-06_H6,Solar Photovoltaic,NUUU,1,997/10,2024-06,2024,6,2025-02,2025-03,early_lag3_before_2026-01
+original,2024-06_H6,Solar Photovoltaic,PPNN,1,1,2024-06,2024,6,2025-02,2025-03,early_lag3_before_2026-01
+original,2024-06_H6,Solar Photovoltaic,PPPP,232,72367/5,2024-06,2024,6,2025-02,2025-03,early_lag3_before_2026-01
+original,2024-06_H6,Solar Photovoltaic,PPUU,1,300,2024-06,2024,6,2025-02,2025-03,early_lag3_before_2026-01
+original,2024-06_H6,Solar Photovoltaic,UNNN,1,70,2024-06,2024,6,2025-02,2025-03,early_lag3_before_2026-01
+original,2024-06_H6,Solar Photovoltaic,UPPP,1,749/10,2024-06,2024,6,2025-02,2025-03,early_lag3_before_2026-01
+original,2024-06_H6,Solar Photovoltaic,UUUU,3,1307/5,2024-06,2024,6,2025-02,2025-03,early_lag3_before_2026-01
+original,2024-06_H6,Wood/Wood Waste Biomass,NNNN,1,18/5,2024-06,2024,6,2025-02,2025-03,early_lag3_before_2026-01
+original,2024-06_H6,Wood/Wood Waste Biomass,PPPP,1,40,2024-06,2024,6,2025-02,2025-03,early_lag3_before_2026-01
+original,2024-09_H12,All Other,UUUU,1,201/10,2024-09,2024,12,2025-11,2025-12,early_lag3_before_2026-01
+original,2024-09_H12,Batteries,NNNN,62,22889/5,2024-09,2024,12,2025-11,2025-12,early_lag3_before_2026-01
+original,2024-09_H12,Batteries,NNPP,1,6/5,2024-09,2024,12,2025-11,2025-12,early_lag3_before_2026-01
+original,2024-09_H12,Batteries,NPPP,1,300,2024-09,2024,12,2025-11,2025-12,early_lag3_before_2026-01
+original,2024-09_H12,Batteries,PPPP,139,54494/5,2024-09,2024,12,2025-11,2025-12,early_lag3_before_2026-01
+original,2024-09_H12,Batteries,UUUU,5,302,2024-09,2024,12,2025-11,2025-12,early_lag3_before_2026-01
+original,2024-09_H12,Conventional Hydroelectric,NNNN,9,111/10,2024-09,2024,12,2025-11,2025-12,early_lag3_before_2026-01
+original,2024-09_H12,Conventional Hydroelectric,PPPP,1,7/2,2024-09,2024,12,2025-11,2025-12,early_lag3_before_2026-01
+original,2024-09_H12,Landfill Gas,NNNN,1,3,2024-09,2024,12,2025-11,2025-12,early_lag3_before_2026-01
+original,2024-09_H12,Natural Gas Fired Combined Cycle,NNNN,5,7978/5,2024-09,2024,12,2025-11,2025-12,early_lag3_before_2026-01
+original,2024-09_H12,Natural Gas Fired Combined Cycle,PPPP,3,571/5,2024-09,2024,12,2025-11,2025-12,early_lag3_before_2026-01
+original,2024-09_H12,Natural Gas Fired Combustion Turbine,NNNN,7,3931/10,2024-09,2024,12,2025-11,2025-12,early_lag3_before_2026-01
+original,2024-09_H12,Natural Gas Fired Combustion Turbine,PPPP,15,11826/5,2024-09,2024,12,2025-11,2025-12,early_lag3_before_2026-01
+original,2024-09_H12,Natural Gas Internal Combustion Engine,NNNN,16,2163/10,2024-09,2024,12,2025-11,2025-12,early_lag3_before_2026-01
+original,2024-09_H12,Natural Gas Internal Combustion Engine,PPPP,26,2542/5,2024-09,2024,12,2025-11,2025-12,early_lag3_before_2026-01
+original,2024-09_H12,Natural Gas Steam Turbine,NNNN,1,9,2024-09,2024,12,2025-11,2025-12,early_lag3_before_2026-01
+original,2024-09_H12,Offshore Wind Turbine,NNNN,2,1515,2024-09,2024,12,2025-11,2025-12,early_lag3_before_2026-01
+original,2024-09_H12,Onshore Wind Turbine,NNNN,6,16311/10,2024-09,2024,12,2025-11,2025-12,early_lag3_before_2026-01
+original,2024-09_H12,Onshore Wind Turbine,NNPP,1,190,2024-09,2024,12,2025-11,2025-12,early_lag3_before_2026-01
+original,2024-09_H12,Onshore Wind Turbine,PPPP,27,20276/5,2024-09,2024,12,2025-11,2025-12,early_lag3_before_2026-01
+original,2024-09_H12,Other Waste Biomass,NNNN,5,207/5,2024-09,2024,12,2025-11,2025-12,early_lag3_before_2026-01
+original,2024-09_H12,Other Waste Biomass,UUUU,2,17/5,2024-09,2024,12,2025-11,2025-12,early_lag3_before_2026-01
+original,2024-09_H12,Petroleum Liquids,NNNN,4,307/10,2024-09,2024,12,2025-11,2025-12,early_lag3_before_2026-01
+original,2024-09_H12,Petroleum Liquids,NPPP,1,5/2,2024-09,2024,12,2025-11,2025-12,early_lag3_before_2026-01
+original,2024-09_H12,Petroleum Liquids,PPPP,6,33/2,2024-09,2024,12,2025-11,2025-12,early_lag3_before_2026-01
+original,2024-09_H12,Solar Photovoltaic,NNNN,121,41856/5,2024-09,2024,12,2025-11,2025-12,early_lag3_before_2026-01
+original,2024-09_H12,Solar Photovoltaic,NNPP,2,6,2024-09,2024,12,2025-11,2025-12,early_lag3_before_2026-01
+original,2024-09_H12,Solar Photovoltaic,NPPP,1,310,2024-09,2024,12,2025-11,2025-12,early_lag3_before_2026-01
+original,2024-09_H12,Solar Photovoltaic,PPPP,382,117083/5,2024-09,2024,12,2025-11,2025-12,early_lag3_before_2026-01
+original,2024-09_H12,Solar Photovoltaic,UPPP,1,23/10,2024-09,2024,12,2025-11,2025-12,early_lag3_before_2026-01
+original,2024-09_H12,Solar Photovoltaic,UUUU,11,9703/10,2024-09,2024,12,2025-11,2025-12,early_lag3_before_2026-01
+original,2024-09_H12,Wood/Wood Waste Biomass,PPPP,2,218/5,2024-09,2024,12,2025-11,2025-12,early_lag3_before_2026-01
+original,2024-09_H3,Batteries,NNNN,74,44929/10,2024-09,2024,3,2025-02,2025-03,early_lag3_before_2026-01
+original,2024-09_H3,Batteries,NNNU,1,40,2024-09,2024,3,2025-02,2025-03,early_lag3_before_2026-01
+original,2024-09_H3,Batteries,PPPP,56,33633/10,2024-09,2024,3,2025-02,2025-03,early_lag3_before_2026-01
+original,2024-09_H3,Batteries,UUUU,2,182,2024-09,2024,3,2025-02,2025-03,early_lag3_before_2026-01
+original,2024-09_H3,Conventional Hydroelectric,NNNN,1,43/10,2024-09,2024,3,2025-02,2025-03,early_lag3_before_2026-01
+original,2024-09_H3,Landfill Gas,NNNN,1,3,2024-09,2024,3,2025-02,2025-03,early_lag3_before_2026-01
+original,2024-09_H3,Natural Gas Fired Combined Cycle,NNNN,2,164/5,2024-09,2024,3,2025-02,2025-03,early_lag3_before_2026-01
+original,2024-09_H3,Natural Gas Fired Combined Cycle,PPPP,2,489/5,2024-09,2024,3,2025-02,2025-03,early_lag3_before_2026-01
+original,2024-09_H3,Natural Gas Fired Combustion Turbine,NNNN,2,528,2024-09,2024,3,2025-02,2025-03,early_lag3_before_2026-01
+original,2024-09_H3,Natural Gas Fired Combustion Turbine,PPPP,4,3614/5,2024-09,2024,3,2025-02,2025-03,early_lag3_before_2026-01
+original,2024-09_H3,Natural Gas Internal Combustion Engine,NNNN,12,2229/10,2024-09,2024,3,2025-02,2025-03,early_lag3_before_2026-01
+original,2024-09_H3,Natural Gas Internal Combustion Engine,PPPP,4,108,2024-09,2024,3,2025-02,2025-03,early_lag3_before_2026-01
+original,2024-09_H3,Natural Gas Steam Turbine,UNNN,1,9,2024-09,2024,3,2025-02,2025-03,early_lag3_before_2026-01
+original,2024-09_H3,Onshore Wind Turbine,NNNN,7,7181/5,2024-09,2024,3,2025-02,2025-03,early_lag3_before_2026-01
+original,2024-09_H3,Onshore Wind Turbine,PPPP,9,14789/10,2024-09,2024,3,2025-02,2025-03,early_lag3_before_2026-01
+original,2024-09_H3,Other Waste Biomass,NNNN,2,14/5,2024-09,2024,3,2025-02,2025-03,early_lag3_before_2026-01
+original,2024-09_H3,Other Waste Biomass,UUUU,2,17/5,2024-09,2024,3,2025-02,2025-03,early_lag3_before_2026-01
+original,2024-09_H3,Petroleum Liquids,NNNN,5,99/5,2024-09,2024,3,2025-02,2025-03,early_lag3_before_2026-01
+original,2024-09_H3,Petroleum Liquids,PPPP,2,31/5,2024-09,2024,3,2025-02,2025-03,early_lag3_before_2026-01
+original,2024-09_H3,Solar Photovoltaic,NNNN,152,39069/5,2024-09,2024,3,2025-02,2025-03,early_lag3_before_2026-01
+original,2024-09_H3,Solar Photovoltaic,NNNU,1,200,2024-09,2024,3,2025-02,2025-03,early_lag3_before_2026-01
+original,2024-09_H3,Solar Photovoltaic,NPPP,8,1567/5,2024-09,2024,3,2025-02,2025-03,early_lag3_before_2026-01
+original,2024-09_H3,Solar Photovoltaic,NUUU,1,997/10,2024-09,2024,3,2025-02,2025-03,early_lag3_before_2026-01
+original,2024-09_H3,Solar Photovoltaic,PPPP,181,56063/5,2024-09,2024,3,2025-02,2025-03,early_lag3_before_2026-01
+original,2024-09_H3,Solar Photovoltaic,PPUU,2,410,2024-09,2024,3,2025-02,2025-03,early_lag3_before_2026-01
+original,2024-09_H3,Solar Photovoltaic,UUUU,3,257,2024-09,2024,3,2025-02,2025-03,early_lag3_before_2026-01
+original,2024-09_H3,Wood/Wood Waste Biomass,PPPP,1,40,2024-09,2024,3,2025-02,2025-03,early_lag3_before_2026-01
+original,2024-09_H6,Batteries,NNNN,71,25874/5,2024-09,2024,6,2025-05,2025-06,early_lag3_before_2026-01
+original,2024-09_H6,Batteries,PPPP,78,4389,2024-09,2024,6,2025-05,2025-06,early_lag3_before_2026-01
+original,2024-09_H6,Batteries,UUUU,5,302,2024-09,2024,6,2025-05,2025-06,early_lag3_before_2026-01
+original,2024-09_H6,Conventional Hydroelectric,NNNN,7,71/10,2024-09,2024,6,2025-05,2025-06,early_lag3_before_2026-01
+original,2024-09_H6,Landfill Gas,NNNN,1,3,2024-09,2024,6,2025-05,2025-06,early_lag3_before_2026-01
+original,2024-09_H6,Natural Gas Fired Combined Cycle,NNNN,1,82/5,2024-09,2024,6,2025-05,2025-06,early_lag3_before_2026-01
+original,2024-09_H6,Natural Gas Fired Combined Cycle,PPPP,3,571/5,2024-09,2024,6,2025-05,2025-06,early_lag3_before_2026-01
+original,2024-09_H6,Natural Gas Fired Combustion Turbine,NNNN,3,570,2024-09,2024,6,2025-05,2025-06,early_lag3_before_2026-01
+original,2024-09_H6,Natural Gas Fired Combustion Turbine,PPPP,4,3614/5,2024-09,2024,6,2025-05,2025-06,early_lag3_before_2026-01
+original,2024-09_H6,Natural Gas Internal Combustion Engine,NNNN,16,2783/10,2024-09,2024,6,2025-05,2025-06,early_lag3_before_2026-01
+original,2024-09_H6,Natural Gas Internal Combustion Engine,PPPP,7,168,2024-09,2024,6,2025-05,2025-06,early_lag3_before_2026-01
+original,2024-09_H6,Natural Gas Steam Turbine,NNNN,1,9,2024-09,2024,6,2025-05,2025-06,early_lag3_before_2026-01
+original,2024-09_H6,Onshore Wind Turbine,NNNN,8,1216,2024-09,2024,6,2025-05,2025-06,early_lag3_before_2026-01
+original,2024-09_H6,Onshore Wind Turbine,PPPP,15,13807/5,2024-09,2024,6,2025-05,2025-06,early_lag3_before_2026-01
+original,2024-09_H6,Other Waste Biomass,NNNN,4,27/5,2024-09,2024,6,2025-05,2025-06,early_lag3_before_2026-01
+original,2024-09_H6,Other Waste Biomass,UUUU,2,17/5,2024-09,2024,6,2025-05,2025-06,early_lag3_before_2026-01
+original,2024-09_H6,Petroleum Liquids,NNNN,5,176/5,2024-09,2024,6,2025-05,2025-06,early_lag3_before_2026-01
+original,2024-09_H6,Petroleum Liquids,PPPP,4,53/5,2024-09,2024,6,2025-05,2025-06,early_lag3_before_2026-01
+original,2024-09_H6,Solar Photovoltaic,NNNN,155,82847/10,2024-09,2024,6,2025-05,2025-06,early_lag3_before_2026-01
+original,2024-09_H6,Solar Photovoltaic,PPPP,266,83057/5,2024-09,2024,6,2025-05,2025-06,early_lag3_before_2026-01
+original,2024-09_H6,Solar Photovoltaic,UPPP,1,200,2024-09,2024,6,2025-05,2025-06,early_lag3_before_2026-01
+original,2024-09_H6,Solar Photovoltaic,UUUU,6,7667/10,2024-09,2024,6,2025-05,2025-06,early_lag3_before_2026-01
+original,2024-09_H6,Wood/Wood Waste Biomass,NNNN,1,18/5,2024-09,2024,6,2025-05,2025-06,early_lag3_before_2026-01
+original,2024-09_H6,Wood/Wood Waste Biomass,PPPP,1,40,2024-09,2024,6,2025-05,2025-06,early_lag3_before_2026-01
+original,2024-12_H12,All Other,NNNN,2,143/5,2024-12,2024,12,2026-02,2026-03,later_lag3_from_2026-01
+original,2024-12_H12,All Other,UUUU,1,201/10,2024-12,2024,12,2026-02,2026-03,later_lag3_from_2026-01
+original,2024-12_H12,Batteries,NNNN,80,32414/5,2024-12,2024,12,2026-02,2026-03,later_lag3_from_2026-01
+original,2024-12_H12,Batteries,NNUU,1,65,2024-12,2024,12,2026-02,2026-03,later_lag3_from_2026-01
+original,2024-12_H12,Batteries,PPNN,1,9/10,2024-12,2024,12,2026-02,2026-03,later_lag3_from_2026-01
+original,2024-12_H12,Batteries,PPPN,1,50,2024-12,2024,12,2026-02,2026-03,later_lag3_from_2026-01
+original,2024-12_H12,Batteries,PPPP,118,110161/10,2024-12,2024,12,2026-02,2026-03,later_lag3_from_2026-01
+original,2024-12_H12,Batteries,PPUU,1,60,2024-12,2024,12,2026-02,2026-03,later_lag3_from_2026-01
+original,2024-12_H12,Batteries,PUUP,1,500,2024-12,2024,12,2026-02,2026-03,later_lag3_from_2026-01
+original,2024-12_H12,Batteries,UUUU,2,60,2024-12,2024,12,2026-02,2026-03,later_lag3_from_2026-01
+original,2024-12_H12,Conventional Hydroelectric,NNNN,9,111/10,2024-12,2024,12,2026-02,2026-03,later_lag3_from_2026-01
+original,2024-12_H12,Conventional Hydroelectric,PPPP,1,7/2,2024-12,2024,12,2026-02,2026-03,later_lag3_from_2026-01
+original,2024-12_H12,Landfill Gas,NNNN,1,3,2024-12,2024,12,2026-02,2026-03,later_lag3_from_2026-01
+original,2024-12_H12,Natural Gas Fired Combined Cycle,NNNN,1,163/10,2024-12,2024,12,2026-02,2026-03,later_lag3_from_2026-01
+original,2024-12_H12,Natural Gas Fired Combined Cycle,PPPP,5,15957/10,2024-12,2024,12,2026-02,2026-03,later_lag3_from_2026-01
+original,2024-12_H12,Natural Gas Fired Combustion Turbine,NNNN,5,157/10,2024-12,2024,12,2026-02,2026-03,later_lag3_from_2026-01
+original,2024-12_H12,Natural Gas Fired Combustion Turbine,PPPP,29,12969/5,2024-12,2024,12,2026-02,2026-03,later_lag3_from_2026-01
+original,2024-12_H12,Natural Gas Internal Combustion Engine,NNNN,9,45/2,2024-12,2024,12,2026-02,2026-03,later_lag3_from_2026-01
+original,2024-12_H12,Natural Gas Internal Combustion Engine,NNNU,1,13/5,2024-12,2024,12,2026-02,2026-03,later_lag3_from_2026-01
+original,2024-12_H12,Natural Gas Internal Combustion Engine,PPPP,34,1191/2,2024-12,2024,12,2026-02,2026-03,later_lag3_from_2026-01
+original,2024-12_H12,Offshore Wind Turbine,NNNN,2,1515,2024-12,2024,12,2026-02,2026-03,later_lag3_from_2026-01
+original,2024-12_H12,Onshore Wind Turbine,NNNN,13,3605/2,2024-12,2024,12,2026-02,2026-03,later_lag3_from_2026-01
+original,2024-12_H12,Onshore Wind Turbine,NPPP,1,400,2024-12,2024,12,2026-02,2026-03,later_lag3_from_2026-01
+original,2024-12_H12,Onshore Wind Turbine,PPPP,26,42113/10,2024-12,2024,12,2026-02,2026-03,later_lag3_from_2026-01
+original,2024-12_H12,Other Waste Biomass,NNNN,5,207/5,2024-12,2024,12,2026-02,2026-03,later_lag3_from_2026-01
+original,2024-12_H12,Petroleum Liquids,NNNN,4,327/10,2024-12,2024,12,2026-02,2026-03,later_lag3_from_2026-01
+original,2024-12_H12,Petroleum Liquids,PPPP,6,69/5,2024-12,2024,12,2026-02,2026-03,later_lag3_from_2026-01
+original,2024-12_H12,Solar Photovoltaic,NNNN,179,24275/2,2024-12,2024,12,2026-02,2026-03,later_lag3_from_2026-01
+original,2024-12_H12,Solar Photovoltaic,NPPP,1,80,2024-12,2024,12,2026-02,2026-03,later_lag3_from_2026-01
+original,2024-12_H12,Solar Photovoltaic,PPNN,1,7/10,2024-12,2024,12,2026-02,2026-03,later_lag3_from_2026-01
+original,2024-12_H12,Solar Photovoltaic,PPPP,311,199551/10,2024-12,2024,12,2026-02,2026-03,later_lag3_from_2026-01
+original,2024-12_H12,Solar Photovoltaic,PPPU,3,29/10,2024-12,2024,12,2026-02,2026-03,later_lag3_from_2026-01
+original,2024-12_H12,Solar Photovoltaic,PPUU,1,11/10,2024-12,2024,12,2026-02,2026-03,later_lag3_from_2026-01
+original,2024-12_H12,Solar Photovoltaic,UUUU,13,3249/10,2024-12,2024,12,2026-02,2026-03,later_lag3_from_2026-01
+original,2024-12_H12,Wood/Wood Waste Biomass,PPPP,1,18/5,2024-12,2024,12,2026-02,2026-03,later_lag3_from_2026-01
+original,2024-12_H3,Batteries,NNNN,46,6193/2,2024-12,2024,3,2025-05,2025-06,early_lag3_before_2026-01
+original,2024-12_H3,Batteries,PPPP,25,12927/10,2024-12,2024,3,2025-05,2025-06,early_lag3_before_2026-01
+original,2024-12_H3,Batteries,UUUU,1,40,2024-12,2024,3,2025-05,2025-06,early_lag3_before_2026-01
+original,2024-12_H3,Conventional Hydroelectric,NNNN,7,71/10,2024-12,2024,3,2025-05,2025-06,early_lag3_before_2026-01
+original,2024-12_H3,Natural Gas Fired Combined Cycle,PPPP,1,82/5,2024-12,2024,3,2025-05,2025-06,early_lag3_before_2026-01
+original,2024-12_H3,Natural Gas Fired Combustion Turbine,NNNN,3,570,2024-12,2024,3,2025-05,2025-06,early_lag3_before_2026-01
+original,2024-12_H3,Natural Gas Internal Combustion Engine,NNNN,17,2803/10,2024-12,2024,3,2025-05,2025-06,early_lag3_before_2026-01
+original,2024-12_H3,Natural Gas Internal Combustion Engine,PPPP,3,60,2024-12,2024,3,2025-05,2025-06,early_lag3_before_2026-01
+original,2024-12_H3,Onshore Wind Turbine,NNNN,7,5736/5,2024-12,2024,3,2025-05,2025-06,early_lag3_before_2026-01
+original,2024-12_H3,Onshore Wind Turbine,PPPP,7,3165/2,2024-12,2024,3,2025-05,2025-06,early_lag3_before_2026-01
+original,2024-12_H3,Other Waste Biomass,NNNN,4,27/5,2024-12,2024,3,2025-05,2025-06,early_lag3_before_2026-01
+original,2024-12_H3,Petroleum Liquids,NNNN,2,62/5,2024-12,2024,3,2025-05,2025-06,early_lag3_before_2026-01
+original,2024-12_H3,Petroleum Liquids,PPPP,2,22/5,2024-12,2024,3,2025-05,2025-06,early_lag3_before_2026-01
+original,2024-12_H3,Solar Photovoltaic,NNNN,131,34652/5,2024-12,2024,3,2025-05,2025-06,early_lag3_before_2026-01
+original,2024-12_H3,Solar Photovoltaic,PPPP,87,52289/10,2024-12,2024,3,2025-05,2025-06,early_lag3_before_2026-01
+original,2024-12_H3,Solar Photovoltaic,UUUU,8,26,2024-12,2024,3,2025-05,2025-06,early_lag3_before_2026-01
+original,2024-12_H3,Wood/Wood Waste Biomass,NNNN,1,18/5,2024-12,2024,3,2025-05,2025-06,early_lag3_before_2026-01
+original,2024-12_H6,Batteries,NNNN,67,47661/10,2024-12,2024,6,2025-08,2025-09,early_lag3_before_2026-01
+original,2024-12_H6,Batteries,NPPP,1,2,2024-12,2024,6,2025-08,2025-09,early_lag3_before_2026-01
+original,2024-12_H6,Batteries,PPPP,65,55609/10,2024-12,2024,6,2025-08,2025-09,early_lag3_before_2026-01
+original,2024-12_H6,Batteries,UUUU,2,60,2024-12,2024,6,2025-08,2025-09,early_lag3_before_2026-01
+original,2024-12_H6,Conventional Hydroelectric,NNNN,10,73/5,2024-12,2024,6,2025-08,2025-09,early_lag3_before_2026-01
+original,2024-12_H6,Landfill Gas,NNNN,1,3,2024-12,2024,6,2025-08,2025-09,early_lag3_before_2026-01
+original,2024-12_H6,Natural Gas Fired Combined Cycle,NNNN,1,7229/10,2024-12,2024,6,2025-08,2025-09,early_lag3_before_2026-01
+original,2024-12_H6,Natural Gas Fired Combined Cycle,PPPP,1,82/5,2024-12,2024,6,2025-08,2025-09,early_lag3_before_2026-01
+original,2024-12_H6,Natural Gas Fired Combustion Turbine,NNNN,7,3369/10,2024-12,2024,6,2025-08,2025-09,early_lag3_before_2026-01
+original,2024-12_H6,Natural Gas Fired Combustion Turbine,NNPP,3,813/10,2024-12,2024,6,2025-08,2025-09,early_lag3_before_2026-01
+original,2024-12_H6,Natural Gas Fired Combustion Turbine,PPPP,7,5734/5,2024-12,2024,6,2025-08,2025-09,early_lag3_before_2026-01
+original,2024-12_H6,Natural Gas Internal Combustion Engine,NNNN,11,1681/10,2024-12,2024,6,2025-08,2025-09,early_lag3_before_2026-01
+original,2024-12_H6,Natural Gas Internal Combustion Engine,PPPP,10,874/5,2024-12,2024,6,2025-08,2025-09,early_lag3_before_2026-01
+original,2024-12_H6,Offshore Wind Turbine,NNNN,1,800,2024-12,2024,6,2025-08,2025-09,early_lag3_before_2026-01
+original,2024-12_H6,Onshore Wind Turbine,NNNN,7,1721/2,2024-12,2024,6,2025-08,2025-09,early_lag3_before_2026-01
+original,2024-12_H6,Onshore Wind Turbine,PPPP,14,12902/5,2024-12,2024,6,2025-08,2025-09,early_lag3_before_2026-01
+original,2024-12_H6,Other Waste Biomass,NNNN,4,27/5,2024-12,2024,6,2025-08,2025-09,early_lag3_before_2026-01
+original,2024-12_H6,Petroleum Liquids,NNNN,3,77/5,2024-12,2024,6,2025-08,2025-09,early_lag3_before_2026-01
+original,2024-12_H6,Petroleum Liquids,PPPP,3,37/5,2024-12,2024,6,2025-08,2025-09,early_lag3_before_2026-01
+original,2024-12_H6,Solar Photovoltaic,NNNN,152,84941/10,2024-12,2024,6,2025-08,2025-09,early_lag3_before_2026-01
+original,2024-12_H6,Solar Photovoltaic,NNPP,1,7/5,2024-12,2024,6,2025-08,2025-09,early_lag3_before_2026-01
+original,2024-12_H6,Solar Photovoltaic,NPPP,2,7,2024-12,2024,6,2025-08,2025-09,early_lag3_before_2026-01
+original,2024-12_H6,Solar Photovoltaic,PPPP,159,96831/10,2024-12,2024,6,2025-08,2025-09,early_lag3_before_2026-01
+original,2024-12_H6,Solar Photovoltaic,PUUU,1,998/5,2024-12,2024,6,2025-08,2025-09,early_lag3_before_2026-01
+original,2024-12_H6,Solar Photovoltaic,UUUU,10,247/2,2024-12,2024,6,2025-08,2025-09,early_lag3_before_2026-01
+original,2024-12_H6,Wood/Wood Waste Biomass,PPPP,1,18/5,2024-12,2024,6,2025-08,2025-09,early_lag3_before_2026-01
+original,2025-03_H12,All Other,UUUU,1,201/10,2025-03,2025,12,2026-05,2026-06,later_lag3_from_2026-01
+original,2025-03_H12,Batteries,NNNN,93,40664/5,2025-03,2025,12,2026-05,2026-06,later_lag3_from_2026-01
+original,2025-03_H12,Batteries,PPPP,127,129317/10,2025-03,2025,12,2026-05,2026-06,later_lag3_from_2026-01
+original,2025-03_H12,Batteries,UPPP,1,65,2025-03,2025,12,2026-05,2026-06,later_lag3_from_2026-01
+original,2025-03_H12,Batteries,UUUU,2,80,2025-03,2025,12,2026-05,2026-06,later_lag3_from_2026-01
+original,2025-03_H12,Conventional Hydroelectric,NNNN,9,111/10,2025-03,2025,12,2026-05,2026-06,later_lag3_from_2026-01
+original,2025-03_H12,Conventional Hydroelectric,PPPP,1,7/2,2025-03,2025,12,2026-05,2026-06,later_lag3_from_2026-01
+original,2025-03_H12,Landfill Gas,NNNN,2,6,2025-03,2025,12,2026-05,2026-06,later_lag3_from_2026-01
+original,2025-03_H12,Natural Gas Fired Combined Cycle,NNNN,4,11023/10,2025-03,2025,12,2026-05,2026-06,later_lag3_from_2026-01
+original,2025-03_H12,Natural Gas Fired Combined Cycle,PPPP,4,15793/10,2025-03,2025,12,2026-05,2026-06,later_lag3_from_2026-01
+original,2025-03_H12,Natural Gas Fired Combustion Turbine,NNNN,5,157/10,2025-03,2025,12,2026-05,2026-06,later_lag3_from_2026-01
+original,2025-03_H12,Natural Gas Fired Combustion Turbine,PPPP,32,2698,2025-03,2025,12,2026-05,2026-06,later_lag3_from_2026-01
+original,2025-03_H12,Natural Gas Internal Combustion Engine,NNNN,2,16/5,2025-03,2025,12,2026-05,2026-06,later_lag3_from_2026-01
+original,2025-03_H12,Natural Gas Internal Combustion Engine,PPPP,36,2577/5,2025-03,2025,12,2026-05,2026-06,later_lag3_from_2026-01
+original,2025-03_H12,Natural Gas Internal Combustion Engine,UNNN,1,13/5,2025-03,2025,12,2026-05,2026-06,later_lag3_from_2026-01
+original,2025-03_H12,Natural Gas Steam Turbine,NNNN,1,9,2025-03,2025,12,2026-05,2026-06,later_lag3_from_2026-01
+original,2025-03_H12,Offshore Wind Turbine,NNNN,1,800,2025-03,2025,12,2026-05,2026-06,later_lag3_from_2026-01
+original,2025-03_H12,Onshore Wind Turbine,NNNN,6,5381/5,2025-03,2025,12,2026-05,2026-06,later_lag3_from_2026-01
+original,2025-03_H12,Onshore Wind Turbine,NNNU,1,1403/10,2025-03,2025,12,2026-05,2026-06,later_lag3_from_2026-01
+original,2025-03_H12,Onshore Wind Turbine,PPPP,20,33933/10,2025-03,2025,12,2026-05,2026-06,later_lag3_from_2026-01
+original,2025-03_H12,Onshore Wind Turbine,PPPU,3,186,2025-03,2025,12,2026-05,2026-06,later_lag3_from_2026-01
+original,2025-03_H12,Onshore Wind Turbine,UUUU,2,590,2025-03,2025,12,2026-05,2026-06,later_lag3_from_2026-01
+original,2025-03_H12,Other Waste Biomass,NNNN,3,193/5,2025-03,2025,12,2026-05,2026-06,later_lag3_from_2026-01
+original,2025-03_H12,Other Waste Biomass,PPPP,2,14/5,2025-03,2025,12,2026-05,2026-06,later_lag3_from_2026-01
+original,2025-03_H12,Petroleum Liquids,NNNN,3,114/5,2025-03,2025,12,2026-05,2026-06,later_lag3_from_2026-01
+original,2025-03_H12,Petroleum Liquids,NNNU,1,99/10,2025-03,2025,12,2026-05,2026-06,later_lag3_from_2026-01
+original,2025-03_H12,Petroleum Liquids,PPPP,3,42/5,2025-03,2025,12,2026-05,2026-06,later_lag3_from_2026-01
+original,2025-03_H12,Solar Photovoltaic,NNNN,178,65216/5,2025-03,2025,12,2026-05,2026-06,later_lag3_from_2026-01
+original,2025-03_H12,Solar Photovoltaic,NPPP,1,1658/5,2025-03,2025,12,2026-05,2026-06,later_lag3_from_2026-01
+original,2025-03_H12,Solar Photovoltaic,PPPP,300,18841,2025-03,2025,12,2026-05,2026-06,later_lag3_from_2026-01
+original,2025-03_H12,Solar Photovoltaic,UUUU,5,1619/10,2025-03,2025,12,2026-05,2026-06,later_lag3_from_2026-01
+original,2025-03_H12,Wood/Wood Waste Biomass,PPPP,1,18/5,2025-03,2025,12,2026-05,2026-06,later_lag3_from_2026-01
+original,2025-03_H3,Batteries,NNNN,51,38881/10,2025-03,2025,3,2025-08,2025-09,early_lag3_before_2026-01
+original,2025-03_H3,Batteries,NPPP,1,2,2025-03,2025,3,2025-08,2025-09,early_lag3_before_2026-01
+original,2025-03_H3,Batteries,PPPP,44,20046/5,2025-03,2025,3,2025-08,2025-09,early_lag3_before_2026-01
+original,2025-03_H3,Conventional Hydroelectric,NNNN,8,53/5,2025-03,2025,3,2025-08,2025-09,early_lag3_before_2026-01
+original,2025-03_H3,Natural Gas Fired Combined Cycle,NNNN,1,7229/10,2025-03,2025,3,2025-08,2025-09,early_lag3_before_2026-01
+original,2025-03_H3,Natural Gas Fired Combustion Turbine,NNNN,4,1648/5,2025-03,2025,3,2025-08,2025-09,early_lag3_before_2026-01
+original,2025-03_H3,Natural Gas Fired Combustion Turbine,NNPP,3,813/10,2025-03,2025,3,2025-08,2025-09,early_lag3_before_2026-01
+original,2025-03_H3,Natural Gas Fired Combustion Turbine,PPPP,7,5734/5,2025-03,2025,3,2025-08,2025-09,early_lag3_before_2026-01
+original,2025-03_H3,Natural Gas Internal Combustion Engine,NNNN,2,26/5,2025-03,2025,3,2025-08,2025-09,early_lag3_before_2026-01
+original,2025-03_H3,Natural Gas Internal Combustion Engine,PPPP,7,574/5,2025-03,2025,3,2025-08,2025-09,early_lag3_before_2026-01
+original,2025-03_H3,Onshore Wind Turbine,NNNN,7,5108/5,2025-03,2025,3,2025-08,2025-09,early_lag3_before_2026-01
+original,2025-03_H3,Onshore Wind Turbine,PPPP,6,7549/10,2025-03,2025,3,2025-08,2025-09,early_lag3_before_2026-01
+original,2025-03_H3,Other Waste Biomass,NNNN,4,27/5,2025-03,2025,3,2025-08,2025-09,early_lag3_before_2026-01
+original,2025-03_H3,Petroleum Liquids,NNNN,2,62/5,2025-03,2025,3,2025-08,2025-09,early_lag3_before_2026-01
+original,2025-03_H3,Petroleum Liquids,PPPP,1,3,2025-03,2025,3,2025-08,2025-09,early_lag3_before_2026-01
+original,2025-03_H3,Solar Photovoltaic,NNNN,116,73449/10,2025-03,2025,3,2025-08,2025-09,early_lag3_before_2026-01
+original,2025-03_H3,Solar Photovoltaic,NNNP,1,2,2025-03,2025,3,2025-08,2025-09,early_lag3_before_2026-01
+original,2025-03_H3,Solar Photovoltaic,NNPP,1,7/5,2025-03,2025,3,2025-08,2025-09,early_lag3_before_2026-01
+original,2025-03_H3,Solar Photovoltaic,NPPP,2,7,2025-03,2025,3,2025-08,2025-09,early_lag3_before_2026-01
+original,2025-03_H3,Solar Photovoltaic,PPPP,83,48469/10,2025-03,2025,3,2025-08,2025-09,early_lag3_before_2026-01
+original,2025-03_H3,Solar Photovoltaic,UUUU,1,3,2025-03,2025,3,2025-08,2025-09,early_lag3_before_2026-01
+original,2025-03_H3,Wood/Wood Waste Biomass,PPPP,1,18/5,2025-03,2025,3,2025-08,2025-09,early_lag3_before_2026-01
+original,2025-03_H6,All Other,UUUU,1,201/10,2025-03,2025,6,2025-11,2025-12,early_lag3_before_2026-01
+original,2025-03_H6,Batteries,NNNN,59,46929/10,2025-03,2025,6,2025-11,2025-12,early_lag3_before_2026-01
+original,2025-03_H6,Batteries,NNPP,1,6/5,2025-03,2025,6,2025-11,2025-12,early_lag3_before_2026-01
+original,2025-03_H6,Batteries,NPPP,1,300,2025-03,2025,6,2025-11,2025-12,early_lag3_before_2026-01
+original,2025-03_H6,Batteries,PPPP,74,6857,2025-03,2025,6,2025-11,2025-12,early_lag3_before_2026-01
+original,2025-03_H6,Conventional Hydroelectric,NNNN,7,71/10,2025-03,2025,6,2025-11,2025-12,early_lag3_before_2026-01
+original,2025-03_H6,Conventional Hydroelectric,PPPP,1,7/2,2025-03,2025,6,2025-11,2025-12,early_lag3_before_2026-01
+original,2025-03_H6,Landfill Gas,NNNN,1,3,2025-03,2025,6,2025-11,2025-12,early_lag3_before_2026-01
+original,2025-03_H6,Natural Gas Fired Combined Cycle,NNNN,3,15629/10,2025-03,2025,6,2025-11,2025-12,early_lag3_before_2026-01
+original,2025-03_H6,Natural Gas Fired Combustion Turbine,NNNN,5,157/10,2025-03,2025,6,2025-11,2025-12,early_lag3_before_2026-01
+original,2025-03_H6,Natural Gas Fired Combustion Turbine,PPPP,25,12307/5,2025-03,2025,6,2025-11,2025-12,early_lag3_before_2026-01
+original,2025-03_H6,Natural Gas Internal Combustion Engine,NNNN,11,831/5,2025-03,2025,6,2025-11,2025-12,early_lag3_before_2026-01
+original,2025-03_H6,Natural Gas Internal Combustion Engine,PPPP,18,1487/5,2025-03,2025,6,2025-11,2025-12,early_lag3_before_2026-01
+original,2025-03_H6,Onshore Wind Turbine,NNNN,3,6031/10,2025-03,2025,6,2025-11,2025-12,early_lag3_before_2026-01
+original,2025-03_H6,Onshore Wind Turbine,NNNU,1,400,2025-03,2025,6,2025-11,2025-12,early_lag3_before_2026-01
+original,2025-03_H6,Onshore Wind Turbine,NNPP,1,190,2025-03,2025,6,2025-11,2025-12,early_lag3_before_2026-01
+original,2025-03_H6,Onshore Wind Turbine,NPPU,1,190,2025-03,2025,6,2025-11,2025-12,early_lag3_before_2026-01
+original,2025-03_H6,Onshore Wind Turbine,PPPP,14,7904/5,2025-03,2025,6,2025-11,2025-12,early_lag3_before_2026-01
+original,2025-03_H6,Other Waste Biomass,NNNN,4,27/5,2025-03,2025,6,2025-11,2025-12,early_lag3_before_2026-01
+original,2025-03_H6,Petroleum Liquids,NNNN,2,129/10,2025-03,2025,6,2025-11,2025-12,early_lag3_before_2026-01
+original,2025-03_H6,Petroleum Liquids,NPPP,1,5/2,2025-03,2025,6,2025-11,2025-12,early_lag3_before_2026-01
+original,2025-03_H6,Petroleum Liquids,PPPP,2,59/10,2025-03,2025,6,2025-11,2025-12,early_lag3_before_2026-01
+original,2025-03_H6,Solar Photovoltaic,NNNN,124,14507/2,2025-03,2025,6,2025-11,2025-12,early_lag3_before_2026-01
+original,2025-03_H6,Solar Photovoltaic,NNPP,2,6,2025-03,2025,6,2025-11,2025-12,early_lag3_before_2026-01
+original,2025-03_H6,Solar Photovoltaic,NPPP,2,5471/10,2025-03,2025,6,2025-11,2025-12,early_lag3_before_2026-01
+original,2025-03_H6,Solar Photovoltaic,PPPP,153,42444/5,2025-03,2025,6,2025-11,2025-12,early_lag3_before_2026-01
+original,2025-03_H6,Solar Photovoltaic,UPPP,1,23/10,2025-03,2025,6,2025-11,2025-12,early_lag3_before_2026-01
+original,2025-03_H6,Solar Photovoltaic,UUUU,1,3,2025-03,2025,6,2025-11,2025-12,early_lag3_before_2026-01
+original,2025-03_H6,Wood/Wood Waste Biomass,PPPP,1,18/5,2025-03,2025,6,2025-11,2025-12,early_lag3_before_2026-01
+original,2025-06_H12,All Other,NNNN,1,50,2025-06,2025,12,2026-08,2026-09,later_lag3_from_2026-01
+original,2025-06_H12,All Other,UUUU,1,201/10,2025-06,2025,12,2026-08,2026-09,later_lag3_from_2026-01
+original,2025-06_H12,Batteries,NNNN,92,38679/5,2025-06,2025,12,2026-08,2026-09,later_lag3_from_2026-01
+original,2025-06_H12,Batteries,NNUN,1,103,2025-06,2025,12,2026-08,2026-09,later_lag3_from_2026-01
+original,2025-06_H12,Batteries,NPPP,2,300,2025-06,2025,12,2026-08,2026-09,later_lag3_from_2026-01
+original,2025-06_H12,Batteries,PPPP,114,24741/2,2025-06,2025,12,2026-08,2026-09,later_lag3_from_2026-01
+original,2025-06_H12,Batteries,UUUU,8,2688/5,2025-06,2025,12,2026-08,2026-09,later_lag3_from_2026-01
+original,2025-06_H12,Conventional Hydroelectric,NNNN,7,71/10,2025-06,2025,12,2026-08,2026-09,later_lag3_from_2026-01
+original,2025-06_H12,Conventional Hydroelectric,PPPP,3,15/2,2025-06,2025,12,2026-08,2026-09,later_lag3_from_2026-01
+original,2025-06_H12,Geothermal,NNNN,1,53,2025-06,2025,12,2026-08,2026-09,later_lag3_from_2026-01
+original,2025-06_H12,Landfill Gas,NNNN,2,6,2025-06,2025,12,2026-08,2026-09,later_lag3_from_2026-01
+original,2025-06_H12,Natural Gas Fired Combined Cycle,NNNN,4,13223/10,2025-06,2025,12,2026-08,2026-09,later_lag3_from_2026-01
+original,2025-06_H12,Natural Gas Fired Combined Cycle,PPPP,7,26653/10,2025-06,2025,12,2026-08,2026-09,later_lag3_from_2026-01
+original,2025-06_H12,Natural Gas Fired Combustion Turbine,NNNN,7,7101/10,2025-06,2025,12,2026-08,2026-09,later_lag3_from_2026-01
+original,2025-06_H12,Natural Gas Fired Combustion Turbine,PPPP,24,10241/5,2025-06,2025,12,2026-08,2026-09,later_lag3_from_2026-01
+original,2025-06_H12,Natural Gas Fired Combustion Turbine,UUUU,3,813/10,2025-06,2025,12,2026-08,2026-09,later_lag3_from_2026-01
+original,2025-06_H12,Natural Gas Internal Combustion Engine,NNNN,11,126/5,2025-06,2025,12,2026-08,2026-09,later_lag3_from_2026-01
+original,2025-06_H12,Natural Gas Internal Combustion Engine,PPPP,37,479,2025-06,2025,12,2026-08,2026-09,later_lag3_from_2026-01
+original,2025-06_H12,Natural Gas Steam Turbine,NNNN,1,9,2025-06,2025,12,2026-08,2026-09,later_lag3_from_2026-01
+original,2025-06_H12,Offshore Wind Turbine,PPPP,1,800,2025-06,2025,12,2026-08,2026-09,later_lag3_from_2026-01
+original,2025-06_H12,Onshore Wind Turbine,NNNN,8,8183/5,2025-06,2025,12,2026-08,2026-09,later_lag3_from_2026-01
+original,2025-06_H12,Onshore Wind Turbine,PPPP,19,66871/10,2025-06,2025,12,2026-08,2026-09,later_lag3_from_2026-01
+original,2025-06_H12,Onshore Wind Turbine,UPPP,1,1403/10,2025-06,2025,12,2026-08,2026-09,later_lag3_from_2026-01
+original,2025-06_H12,Onshore Wind Turbine,UUUU,5,776,2025-06,2025,12,2026-08,2026-09,later_lag3_from_2026-01
+original,2025-06_H12,Other Waste Biomass,NNNN,2,13/5,2025-06,2025,12,2026-08,2026-09,later_lag3_from_2026-01
+original,2025-06_H12,Other Waste Biomass,PPPP,4,24/5,2025-06,2025,12,2026-08,2026-09,later_lag3_from_2026-01
+original,2025-06_H12,Petroleum Liquids,NNNN,2,129/10,2025-06,2025,12,2026-08,2026-09,later_lag3_from_2026-01
+original,2025-06_H12,Petroleum Liquids,PPPP,4,163/10,2025-06,2025,12,2026-08,2026-09,later_lag3_from_2026-01
+original,2025-06_H12,Petroleum Liquids,UUUU,1,99/10,2025-06,2025,12,2026-08,2026-09,later_lag3_from_2026-01
+original,2025-06_H12,Solar Photovoltaic,NNNN,180,133359/10,2025-06,2025,12,2026-08,2026-09,later_lag3_from_2026-01
+original,2025-06_H12,Solar Photovoltaic,NPPP,1,6/5,2025-06,2025,12,2026-08,2026-09,later_lag3_from_2026-01
+original,2025-06_H12,Solar Photovoltaic,PPPP,284,39999/2,2025-06,2025,12,2026-08,2026-09,later_lag3_from_2026-01
+original,2025-06_H12,Solar Photovoltaic,PPUU,1,129/10,2025-06,2025,12,2026-08,2026-09,later_lag3_from_2026-01
+original,2025-06_H12,Solar Photovoltaic,PUUU,1,60,2025-06,2025,12,2026-08,2026-09,later_lag3_from_2026-01
+original,2025-06_H12,Solar Photovoltaic,UUUU,15,1871/10,2025-06,2025,12,2026-08,2026-09,later_lag3_from_2026-01
+original,2025-06_H3,All Other,UUUU,1,201/10,2025-06,2025,3,2025-11,2025-12,early_lag3_before_2026-01
+original,2025-06_H3,Batteries,NNNN,43,4362,2025-06,2025,3,2025-11,2025-12,early_lag3_before_2026-01
+original,2025-06_H3,Batteries,NNPP,1,6/5,2025-06,2025,3,2025-11,2025-12,early_lag3_before_2026-01
+original,2025-06_H3,Batteries,NUUU,1,300,2025-06,2025,3,2025-11,2025-12,early_lag3_before_2026-01
+original,2025-06_H3,Batteries,PPPP,39,6881/2,2025-06,2025,3,2025-11,2025-12,early_lag3_before_2026-01
+original,2025-06_H3,Batteries,UUUU,3,571/10,2025-06,2025,3,2025-11,2025-12,early_lag3_before_2026-01
+original,2025-06_H3,Conventional Hydroelectric,NNNN,6,14/5,2025-06,2025,3,2025-11,2025-12,early_lag3_before_2026-01
+original,2025-06_H3,Conventional Hydroelectric,PPPP,1,7/2,2025-06,2025,3,2025-11,2025-12,early_lag3_before_2026-01
+original,2025-06_H3,Natural Gas Fired Combined Cycle,NNNN,1,420,2025-06,2025,3,2025-11,2025-12,early_lag3_before_2026-01
+original,2025-06_H3,Natural Gas Fired Combustion Turbine,NNNN,5,157/10,2025-06,2025,3,2025-11,2025-12,early_lag3_before_2026-01
+original,2025-06_H3,Natural Gas Fired Combustion Turbine,PPPP,5,5753/10,2025-06,2025,3,2025-11,2025-12,early_lag3_before_2026-01
+original,2025-06_H3,Natural Gas Fired Combustion Turbine,UUUU,3,813/10,2025-06,2025,3,2025-11,2025-12,early_lag3_before_2026-01
+original,2025-06_H3,Natural Gas Internal Combustion Engine,NNNN,10,331/2,2025-06,2025,3,2025-11,2025-12,early_lag3_before_2026-01
+original,2025-06_H3,Natural Gas Internal Combustion Engine,PPPP,11,913/5,2025-06,2025,3,2025-11,2025-12,early_lag3_before_2026-01
+original,2025-06_H3,Onshore Wind Turbine,NNNN,3,4838/5,2025-06,2025,3,2025-11,2025-12,early_lag3_before_2026-01
+original,2025-06_H3,Onshore Wind Turbine,NNNU,1,400,2025-06,2025,3,2025-11,2025-12,early_lag3_before_2026-01
+original,2025-06_H3,Onshore Wind Turbine,NNPP,1,190,2025-06,2025,3,2025-11,2025-12,early_lag3_before_2026-01
+original,2025-06_H3,Onshore Wind Turbine,NPPU,1,190,2025-06,2025,3,2025-11,2025-12,early_lag3_before_2026-01
+original,2025-06_H3,Onshore Wind Turbine,PPPP,7,5829/10,2025-06,2025,3,2025-11,2025-12,early_lag3_before_2026-01
+original,2025-06_H3,Other Waste Biomass,NNNN,6,37/5,2025-06,2025,3,2025-11,2025-12,early_lag3_before_2026-01
+original,2025-06_H3,Petroleum Liquids,NNNN,2,109/10,2025-06,2025,3,2025-11,2025-12,early_lag3_before_2026-01
+original,2025-06_H3,Petroleum Liquids,NPPP,1,5/2,2025-06,2025,3,2025-11,2025-12,early_lag3_before_2026-01
+original,2025-06_H3,Petroleum Liquids,PPPP,1,29/10,2025-06,2025,3,2025-11,2025-12,early_lag3_before_2026-01
+original,2025-06_H3,Solar Photovoltaic,NNNN,100,6416,2025-06,2025,3,2025-11,2025-12,early_lag3_before_2026-01
+original,2025-06_H3,Solar Photovoltaic,NNPP,2,6,2025-06,2025,3,2025-11,2025-12,early_lag3_before_2026-01
+original,2025-06_H3,Solar Photovoltaic,NPPP,3,2741/5,2025-06,2025,3,2025-11,2025-12,early_lag3_before_2026-01
+original,2025-06_H3,Solar Photovoltaic,PPPP,76,3858,2025-06,2025,3,2025-11,2025-12,early_lag3_before_2026-01
+original,2025-06_H3,Solar Photovoltaic,UPPP,1,23/10,2025-06,2025,3,2025-11,2025-12,early_lag3_before_2026-01
+original,2025-06_H3,Solar Photovoltaic,UUUU,8,19,2025-06,2025,3,2025-11,2025-12,early_lag3_before_2026-01
+original,2025-06_H6,All Other,UUUU,1,201/10,2025-06,2025,6,2026-02,2026-03,later_lag3_from_2026-01
+original,2025-06_H6,Batteries,NNNN,54,21098/5,2025-06,2025,6,2026-02,2026-03,later_lag3_from_2026-01
+original,2025-06_H6,Batteries,NNNP,1,200,2025-06,2025,6,2026-02,2026-03,later_lag3_from_2026-01
+original,2025-06_H6,Batteries,NNUU,1,65,2025-06,2025,6,2026-02,2026-03,later_lag3_from_2026-01
+original,2025-06_H6,Batteries,NPPP,1,150,2025-06,2025,6,2026-02,2026-03,later_lag3_from_2026-01
+original,2025-06_H6,Batteries,PPNN,1,9/10,2025-06,2025,6,2026-02,2026-03,later_lag3_from_2026-01
+original,2025-06_H6,Batteries,PPPN,1,50,2025-06,2025,6,2026-02,2026-03,later_lag3_from_2026-01
+original,2025-06_H6,Batteries,PPPP,67,66823/10,2025-06,2025,6,2026-02,2026-03,later_lag3_from_2026-01
+original,2025-06_H6,Batteries,PPUU,2,160,2025-06,2025,6,2026-02,2026-03,later_lag3_from_2026-01
+original,2025-06_H6,Batteries,PUUP,1,500,2025-06,2025,6,2026-02,2026-03,later_lag3_from_2026-01
+original,2025-06_H6,Batteries,UUUU,5,3771/10,2025-06,2025,6,2026-02,2026-03,later_lag3_from_2026-01
+original,2025-06_H6,Conventional Hydroelectric,NNNN,9,111/10,2025-06,2025,6,2026-02,2026-03,later_lag3_from_2026-01
+original,2025-06_H6,Conventional Hydroelectric,PPPP,1,7/2,2025-06,2025,6,2026-02,2026-03,later_lag3_from_2026-01
+original,2025-06_H6,Landfill Gas,NNNN,1,3,2025-06,2025,6,2026-02,2026-03,later_lag3_from_2026-01
+original,2025-06_H6,Natural Gas Fired Combined Cycle,PPPP,4,15793/10,2025-06,2025,6,2026-02,2026-03,later_lag3_from_2026-01
+original,2025-06_H6,Natural Gas Fired Combustion Turbine,NNNN,7,1364/5,2025-06,2025,6,2026-02,2026-03,later_lag3_from_2026-01
+original,2025-06_H6,Natural Gas Fired Combustion Turbine,PPPP,10,1547/2,2025-06,2025,6,2026-02,2026-03,later_lag3_from_2026-01
+original,2025-06_H6,Natural Gas Fired Combustion Turbine,UUUU,3,813/10,2025-06,2025,6,2026-02,2026-03,later_lag3_from_2026-01
+original,2025-06_H6,Natural Gas Internal Combustion Engine,NNNN,8,91/5,2025-06,2025,6,2026-02,2026-03,later_lag3_from_2026-01
+original,2025-06_H6,Natural Gas Internal Combustion Engine,NNNU,1,13/5,2025-06,2025,6,2026-02,2026-03,later_lag3_from_2026-01
+original,2025-06_H6,Natural Gas Internal Combustion Engine,PPPP,30,923/2,2025-06,2025,6,2026-02,2026-03,later_lag3_from_2026-01
+original,2025-06_H6,Natural Gas Steam Turbine,NNNN,1,9,2025-06,2025,6,2026-02,2026-03,later_lag3_from_2026-01
+original,2025-06_H6,Offshore Wind Turbine,NNNN,1,800,2025-06,2025,6,2026-02,2026-03,later_lag3_from_2026-01
+original,2025-06_H6,Onshore Wind Turbine,NNNN,6,7704/5,2025-06,2025,6,2026-02,2026-03,later_lag3_from_2026-01
+original,2025-06_H6,Onshore Wind Turbine,NPPP,1,400,2025-06,2025,6,2026-02,2026-03,later_lag3_from_2026-01
+original,2025-06_H6,Onshore Wind Turbine,PPPP,14,9991/5,2025-06,2025,6,2026-02,2026-03,later_lag3_from_2026-01
+original,2025-06_H6,Onshore Wind Turbine,UUUU,2,590,2025-06,2025,6,2026-02,2026-03,later_lag3_from_2026-01
+original,2025-06_H6,Other Waste Biomass,NNNN,6,37/5,2025-06,2025,6,2026-02,2026-03,later_lag3_from_2026-01
+original,2025-06_H6,Petroleum Liquids,NNNN,2,129/10,2025-06,2025,6,2026-02,2026-03,later_lag3_from_2026-01
+original,2025-06_H6,Petroleum Liquids,PPPP,3,32/5,2025-06,2025,6,2026-02,2026-03,later_lag3_from_2026-01
+original,2025-06_H6,Solar Photovoltaic,NNNN,131,91457/10,2025-06,2025,6,2026-02,2026-03,later_lag3_from_2026-01
+original,2025-06_H6,Solar Photovoltaic,NPPP,1,80,2025-06,2025,6,2026-02,2026-03,later_lag3_from_2026-01
+original,2025-06_H6,Solar Photovoltaic,PPNN,1,7/10,2025-06,2025,6,2026-02,2026-03,later_lag3_from_2026-01
+original,2025-06_H6,Solar Photovoltaic,PPPP,189,59973/5,2025-06,2025,6,2026-02,2026-03,later_lag3_from_2026-01
+original,2025-06_H6,Solar Photovoltaic,PPUU,2,21/10,2025-06,2025,6,2026-02,2026-03,later_lag3_from_2026-01
+original,2025-06_H6,Solar Photovoltaic,UUUU,11,28,2025-06,2025,6,2026-02,2026-03,later_lag3_from_2026-01
+original,2025-09_H3,Batteries,NNNN,45,40657/10,2025-09,2025,3,2026-02,2026-03,later_lag3_from_2026-01
+original,2025-09_H3,Batteries,NNNP,1,200,2025-09,2025,3,2026-02,2026-03,later_lag3_from_2026-01
+original,2025-09_H3,Batteries,NNUU,1,65,2025-09,2025,3,2026-02,2026-03,later_lag3_from_2026-01
+original,2025-09_H3,Batteries,NPPP,1,150,2025-09,2025,3,2026-02,2026-03,later_lag3_from_2026-01
+original,2025-09_H3,Batteries,PPPP,32,35963/10,2025-09,2025,3,2026-02,2026-03,later_lag3_from_2026-01
+original,2025-09_H3,Batteries,PPUU,2,160,2025-09,2025,3,2026-02,2026-03,later_lag3_from_2026-01
+original,2025-09_H3,Batteries,PUUP,1,500,2025-09,2025,3,2026-02,2026-03,later_lag3_from_2026-01
+original,2025-09_H3,Batteries,UUUU,3,1606/5,2025-09,2025,3,2026-02,2026-03,later_lag3_from_2026-01
+original,2025-09_H3,Conventional Hydroelectric,NNNN,8,34/5,2025-09,2025,3,2026-02,2026-03,later_lag3_from_2026-01
+original,2025-09_H3,Natural Gas Fired Combined Cycle,PPPP,4,15793/10,2025-09,2025,3,2026-02,2026-03,later_lag3_from_2026-01
+original,2025-09_H3,Natural Gas Fired Combustion Turbine,NNNN,9,4133/10,2025-09,2025,3,2026-02,2026-03,later_lag3_from_2026-01
+original,2025-09_H3,Natural Gas Fired Combustion Turbine,PPPP,4,1104/5,2025-09,2025,3,2026-02,2026-03,later_lag3_from_2026-01
+original,2025-09_H3,Natural Gas Internal Combustion Engine,NNNN,7,35/2,2025-09,2025,3,2026-02,2026-03,later_lag3_from_2026-01
+original,2025-09_H3,Natural Gas Internal Combustion Engine,PPPP,19,2789/10,2025-09,2025,3,2026-02,2026-03,later_lag3_from_2026-01
+original,2025-09_H3,Natural Gas Steam Turbine,NNNN,1,9,2025-09,2025,3,2026-02,2026-03,later_lag3_from_2026-01
+original,2025-09_H3,Offshore Wind Turbine,NNNN,1,800,2025-09,2025,3,2026-02,2026-03,later_lag3_from_2026-01
+original,2025-09_H3,Onshore Wind Turbine,NNNN,5,4689/5,2025-09,2025,3,2026-02,2026-03,later_lag3_from_2026-01
+original,2025-09_H3,Onshore Wind Turbine,NPPP,1,400,2025-09,2025,3,2026-02,2026-03,later_lag3_from_2026-01
+original,2025-09_H3,Onshore Wind Turbine,PPPP,8,10119/5,2025-09,2025,3,2026-02,2026-03,later_lag3_from_2026-01
+original,2025-09_H3,Onshore Wind Turbine,UUUU,1,190,2025-09,2025,3,2026-02,2026-03,later_lag3_from_2026-01
+original,2025-09_H3,Other Waste Biomass,NNNN,6,37/5,2025-09,2025,3,2026-02,2026-03,later_lag3_from_2026-01
+original,2025-09_H3,Petroleum Liquids,NNNN,2,129/10,2025-09,2025,3,2026-02,2026-03,later_lag3_from_2026-01
+original,2025-09_H3,Petroleum Liquids,NUUU,1,1,2025-09,2025,3,2026-02,2026-03,later_lag3_from_2026-01
+original,2025-09_H3,Petroleum Liquids,PPPP,1,1,2025-09,2025,3,2026-02,2026-03,later_lag3_from_2026-01
+original,2025-09_H3,Solar Photovoltaic,NNNN,101,79133/10,2025-09,2025,3,2026-02,2026-03,later_lag3_from_2026-01
+original,2025-09_H3,Solar Photovoltaic,NPPP,1,80,2025-09,2025,3,2026-02,2026-03,later_lag3_from_2026-01
+original,2025-09_H3,Solar Photovoltaic,PPNN,1,4,2025-09,2025,3,2026-02,2026-03,later_lag3_from_2026-01
+original,2025-09_H3,Solar Photovoltaic,PPPP,120,73309/10,2025-09,2025,3,2026-02,2026-03,later_lag3_from_2026-01
+original,2025-09_H3,Solar Photovoltaic,PPPU,1,1,2025-09,2025,3,2026-02,2026-03,later_lag3_from_2026-01
+original,2025-09_H3,Solar Photovoltaic,UUUU,4,81/10,2025-09,2025,3,2026-02,2026-03,later_lag3_from_2026-01
+original,2025-09_H6,Batteries,NNNN,61,27142/5,2025-09,2025,6,2026-05,2026-06,later_lag3_from_2026-01
+original,2025-09_H6,Batteries,PPPP,53,64827/10,2025-09,2025,6,2026-05,2026-06,later_lag3_from_2026-01
+original,2025-09_H6,Batteries,UPPP,1,65,2025-09,2025,6,2026-05,2026-06,later_lag3_from_2026-01
+original,2025-09_H6,Batteries,UUUU,5,2406/5,2025-09,2025,6,2026-05,2026-06,later_lag3_from_2026-01
+original,2025-09_H6,Conventional Hydroelectric,NNNN,8,34/5,2025-09,2025,6,2026-05,2026-06,later_lag3_from_2026-01
+original,2025-09_H6,Landfill Gas,NNNN,1,3,2025-09,2025,6,2026-05,2026-06,later_lag3_from_2026-01
+original,2025-09_H6,Natural Gas Fired Combined Cycle,NNNN,3,1086,2025-09,2025,6,2026-05,2026-06,later_lag3_from_2026-01
+original,2025-09_H6,Natural Gas Fired Combined Cycle,PPPP,4,15793/10,2025-09,2025,6,2026-05,2026-06,later_lag3_from_2026-01
+original,2025-09_H6,Natural Gas Fired Combustion Turbine,NNNN,7,781/5,2025-09,2025,6,2026-05,2026-06,later_lag3_from_2026-01
+original,2025-09_H6,Natural Gas Fired Combustion Turbine,PPPP,8,5741/10,2025-09,2025,6,2026-05,2026-06,later_lag3_from_2026-01
+original,2025-09_H6,Natural Gas Internal Combustion Engine,NNNN,1,5/2,2025-09,2025,6,2026-05,2026-06,later_lag3_from_2026-01
+original,2025-09_H6,Natural Gas Internal Combustion Engine,PPPP,26,1482/5,2025-09,2025,6,2026-05,2026-06,later_lag3_from_2026-01
+original,2025-09_H6,Natural Gas Steam Turbine,NNNN,1,9,2025-09,2025,6,2026-05,2026-06,later_lag3_from_2026-01
+original,2025-09_H6,Offshore Wind Turbine,NNNN,1,800,2025-09,2025,6,2026-05,2026-06,later_lag3_from_2026-01
+original,2025-09_H6,Onshore Wind Turbine,NNNN,8,5734/5,2025-09,2025,6,2026-05,2026-06,later_lag3_from_2026-01
+original,2025-09_H6,Onshore Wind Turbine,NNNU,1,1403/10,2025-09,2025,6,2026-05,2026-06,later_lag3_from_2026-01
+original,2025-09_H6,Onshore Wind Turbine,PPPP,11,28213/10,2025-09,2025,6,2026-05,2026-06,later_lag3_from_2026-01
+original,2025-09_H6,Onshore Wind Turbine,UUUU,1,190,2025-09,2025,6,2026-05,2026-06,later_lag3_from_2026-01
+original,2025-09_H6,Other Waste Biomass,NNNN,2,13/5,2025-09,2025,6,2026-05,2026-06,later_lag3_from_2026-01
+original,2025-09_H6,Other Waste Biomass,PPPP,4,24/5,2025-09,2025,6,2026-05,2026-06,later_lag3_from_2026-01
+original,2025-09_H6,Petroleum Liquids,NNNN,2,129/10,2025-09,2025,6,2026-05,2026-06,later_lag3_from_2026-01
+original,2025-09_H6,Petroleum Liquids,PPPP,1,1,2025-09,2025,6,2026-05,2026-06,later_lag3_from_2026-01
+original,2025-09_H6,Petroleum Liquids,UUNN,1,1,2025-09,2025,6,2026-05,2026-06,later_lag3_from_2026-01
+original,2025-09_H6,Solar Photovoltaic,NNNN,144,109589/10,2025-09,2025,6,2026-05,2026-06,later_lag3_from_2026-01
+original,2025-09_H6,Solar Photovoltaic,NPPP,1,1658/5,2025-09,2025,6,2026-05,2026-06,later_lag3_from_2026-01
+original,2025-09_H6,Solar Photovoltaic,NUNN,1,204,2025-09,2025,6,2026-05,2026-06,later_lag3_from_2026-01
+original,2025-09_H6,Solar Photovoltaic,PPPP,178,54521/5,2025-09,2025,6,2026-05,2026-06,later_lag3_from_2026-01
+original,2025-09_H6,Solar Photovoltaic,UPUP,1,1,2025-09,2025,6,2026-05,2026-06,later_lag3_from_2026-01
+original,2025-09_H6,Solar Photovoltaic,UUUU,5,1601/10,2025-09,2025,6,2026-05,2026-06,later_lag3_from_2026-01
+original,2025-12_H3,Batteries,NNNN,73,10023/2,2025-12,2025,3,2026-05,2026-06,later_lag3_from_2026-01
+original,2025-12_H3,Batteries,NPPP,2,101/5,2025-12,2025,3,2026-05,2026-06,later_lag3_from_2026-01
+original,2025-12_H3,Batteries,PPPP,32,2935,2025-12,2025,3,2026-05,2026-06,later_lag3_from_2026-01
+original,2025-12_H3,Batteries,UPPP,1,65,2025-12,2025,3,2026-05,2026-06,later_lag3_from_2026-01
+original,2025-12_H3,Batteries,UUUU,2,500,2025-12,2025,3,2026-05,2026-06,later_lag3_from_2026-01
+original,2025-12_H3,Conventional Hydroelectric,NNNN,8,34/5,2025-12,2025,3,2026-05,2026-06,later_lag3_from_2026-01
+original,2025-12_H3,Landfill Gas,NNNN,1,3,2025-12,2025,3,2026-05,2026-06,later_lag3_from_2026-01
+original,2025-12_H3,Natural Gas Fired Combined Cycle,NNNN,3,1086,2025-12,2025,3,2026-05,2026-06,later_lag3_from_2026-01
+original,2025-12_H3,Natural Gas Fired Combustion Turbine,NNNN,7,781/5,2025-12,2025,3,2026-05,2026-06,later_lag3_from_2026-01
+original,2025-12_H3,Natural Gas Fired Combustion Turbine,PPPP,4,3533/10,2025-12,2025,3,2026-05,2026-06,later_lag3_from_2026-01
+original,2025-12_H3,Natural Gas Internal Combustion Engine,NNNN,1,5/2,2025-12,2025,3,2026-05,2026-06,later_lag3_from_2026-01
+original,2025-12_H3,Natural Gas Internal Combustion Engine,PPPP,11,55/2,2025-12,2025,3,2026-05,2026-06,later_lag3_from_2026-01
+original,2025-12_H3,Natural Gas Internal Combustion Engine,UNNN,1,13/5,2025-12,2025,3,2026-05,2026-06,later_lag3_from_2026-01
+original,2025-12_H3,Offshore Wind Turbine,NNNN,1,800,2025-12,2025,3,2026-05,2026-06,later_lag3_from_2026-01
+original,2025-12_H3,Onshore Wind Turbine,NNNN,8,13561/10,2025-12,2025,3,2026-05,2026-06,later_lag3_from_2026-01
+original,2025-12_H3,Onshore Wind Turbine,NNNU,1,1403/10,2025-12,2025,3,2026-05,2026-06,later_lag3_from_2026-01
+original,2025-12_H3,Onshore Wind Turbine,PPPP,3,1195/2,2025-12,2025,3,2026-05,2026-06,later_lag3_from_2026-01
+original,2025-12_H3,Onshore Wind Turbine,UUUU,1,400,2025-12,2025,3,2026-05,2026-06,later_lag3_from_2026-01
+original,2025-12_H3,Other Waste Biomass,PPPP,4,24/5,2025-12,2025,3,2026-05,2026-06,later_lag3_from_2026-01
+original,2025-12_H3,Petroleum Liquids,NNNN,3,139/10,2025-12,2025,3,2026-05,2026-06,later_lag3_from_2026-01
+original,2025-12_H3,Solar Photovoltaic,NNNN,129,97911/10,2025-12,2025,3,2026-05,2026-06,later_lag3_from_2026-01
+original,2025-12_H3,Solar Photovoltaic,NUNN,1,204,2025-12,2025,3,2026-05,2026-06,later_lag3_from_2026-01
+original,2025-12_H3,Solar Photovoltaic,NUUU,1,1658/5,2025-12,2025,3,2026-05,2026-06,later_lag3_from_2026-01
+original,2025-12_H3,Solar Photovoltaic,PPPP,55,18617/5,2025-12,2025,3,2026-05,2026-06,later_lag3_from_2026-01
+original,2025-12_H3,Solar Photovoltaic,UUUU,4,1061/5,2025-12,2025,3,2026-05,2026-06,later_lag3_from_2026-01
+original,2025-12_H6,Batteries,NNNN,82,64051/10,2025-12,2025,6,2026-08,2026-09,later_lag3_from_2026-01
+original,2025-12_H6,Batteries,NNUN,1,103,2025-12,2025,6,2026-08,2026-09,later_lag3_from_2026-01
+original,2025-12_H6,Batteries,NPPP,3,302,2025-12,2025,6,2026-08,2026-09,later_lag3_from_2026-01
+original,2025-12_H6,Batteries,PPPP,84,73929/10,2025-12,2025,6,2026-08,2026-09,later_lag3_from_2026-01
+original,2025-12_H6,Batteries,UUUU,4,1151/2,2025-12,2025,6,2026-08,2026-09,later_lag3_from_2026-01
+original,2025-12_H6,Conventional Hydroelectric,NNNN,6,14/5,2025-12,2025,6,2026-08,2026-09,later_lag3_from_2026-01
+original,2025-12_H6,Conventional Hydroelectric,PPPP,2,4,2025-12,2025,6,2026-08,2026-09,later_lag3_from_2026-01
+original,2025-12_H6,Geothermal,NNNN,1,53,2025-12,2025,6,2026-08,2026-09,later_lag3_from_2026-01
+original,2025-12_H6,Landfill Gas,NNNN,1,3,2025-12,2025,6,2026-08,2026-09,later_lag3_from_2026-01
+original,2025-12_H6,Natural Gas Fired Combined Cycle,NNNN,3,1306,2025-12,2025,6,2026-08,2026-09,later_lag3_from_2026-01
+original,2025-12_H6,Natural Gas Fired Combined Cycle,PPPP,3,1086,2025-12,2025,6,2026-08,2026-09,later_lag3_from_2026-01
+original,2025-12_H6,Natural Gas Fired Combustion Turbine,NNNN,7,3867/5,2025-12,2025,6,2026-08,2026-09,later_lag3_from_2026-01
+original,2025-12_H6,Natural Gas Fired Combustion Turbine,PPPP,13,12559/10,2025-12,2025,6,2026-08,2026-09,later_lag3_from_2026-01
+original,2025-12_H6,Natural Gas Internal Combustion Engine,NNNN,17,222/5,2025-12,2025,6,2026-08,2026-09,later_lag3_from_2026-01
+original,2025-12_H6,Natural Gas Internal Combustion Engine,PPPP,11,55/2,2025-12,2025,6,2026-08,2026-09,later_lag3_from_2026-01
+original,2025-12_H6,Natural Gas Steam Turbine,NNNN,1,9,2025-12,2025,6,2026-08,2026-09,later_lag3_from_2026-01
+original,2025-12_H6,Offshore Wind Turbine,PPPP,1,800,2025-12,2025,6,2026-08,2026-09,later_lag3_from_2026-01
+original,2025-12_H6,Onshore Wind Turbine,NNNN,6,7429/10,2025-12,2025,6,2026-08,2026-09,later_lag3_from_2026-01
+original,2025-12_H6,Onshore Wind Turbine,PPPP,8,49749/10,2025-12,2025,6,2026-08,2026-09,later_lag3_from_2026-01
+original,2025-12_H6,Onshore Wind Turbine,UPPP,1,1403/10,2025-12,2025,6,2026-08,2026-09,later_lag3_from_2026-01
+original,2025-12_H6,Onshore Wind Turbine,UUUU,1,400,2025-12,2025,6,2026-08,2026-09,later_lag3_from_2026-01
+original,2025-12_H6,Other Waste Biomass,NNNN,2,13/5,2025-12,2025,6,2026-08,2026-09,later_lag3_from_2026-01
+original,2025-12_H6,Other Waste Biomass,PPPP,4,24/5,2025-12,2025,6,2026-08,2026-09,later_lag3_from_2026-01
+original,2025-12_H6,Petroleum Liquids,NNNN,1,3,2025-12,2025,6,2026-08,2026-09,later_lag3_from_2026-01
+original,2025-12_H6,Petroleum Liquids,PPPP,3,139/10,2025-12,2025,6,2026-08,2026-09,later_lag3_from_2026-01
+original,2025-12_H6,Solar Photovoltaic,NNNN,174,24351/2,2025-12,2025,6,2026-08,2026-09,later_lag3_from_2026-01
+original,2025-12_H6,Solar Photovoltaic,NNNU,1,30,2025-12,2025,6,2026-08,2026-09,later_lag3_from_2026-01
+original,2025-12_H6,Solar Photovoltaic,NPPP,3,24/5,2025-12,2025,6,2026-08,2026-09,later_lag3_from_2026-01
+original,2025-12_H6,Solar Photovoltaic,PPPP,138,49534/5,2025-12,2025,6,2026-08,2026-09,later_lag3_from_2026-01
+original,2025-12_H6,Solar Photovoltaic,PPUU,1,129/10,2025-12,2025,6,2026-08,2026-09,later_lag3_from_2026-01
+original,2025-12_H6,Solar Photovoltaic,UUUU,7,6651/10,2025-12,2025,6,2026-08,2026-09,later_lag3_from_2026-01
+original,2026-03_H3,Batteries,NNNN,68,5304,2026-03,2026,3,2026-08,2026-09,later_lag3_from_2026-01
+original,2026-03_H3,Batteries,NNUN,1,103,2026-03,2026,3,2026-08,2026-09,later_lag3_from_2026-01
+original,2026-03_H3,Batteries,NPPP,3,302,2026-03,2026,3,2026-08,2026-09,later_lag3_from_2026-01
+original,2026-03_H3,Batteries,PPPP,52,45427/10,2026-03,2026,3,2026-08,2026-09,later_lag3_from_2026-01
+original,2026-03_H3,Batteries,UUUU,1,75,2026-03,2026,3,2026-08,2026-09,later_lag3_from_2026-01
+original,2026-03_H3,Conventional Hydroelectric,NNNN,6,14/5,2026-03,2026,3,2026-08,2026-09,later_lag3_from_2026-01
+original,2026-03_H3,Conventional Hydroelectric,PPPP,2,4,2026-03,2026,3,2026-08,2026-09,later_lag3_from_2026-01
+original,2026-03_H3,Natural Gas Fired Combined Cycle,PPPP,3,4887/5,2026-03,2026,3,2026-08,2026-09,later_lag3_from_2026-01
+original,2026-03_H3,Natural Gas Fired Combustion Turbine,NNNN,5,3606/5,2026-03,2026,3,2026-08,2026-09,later_lag3_from_2026-01
+original,2026-03_H3,Natural Gas Fired Combustion Turbine,PPPP,15,5998/5,2026-03,2026,3,2026-08,2026-09,later_lag3_from_2026-01
+original,2026-03_H3,Natural Gas Internal Combustion Engine,NNNN,11,269/10,2026-03,2026,3,2026-08,2026-09,later_lag3_from_2026-01
+original,2026-03_H3,Natural Gas Internal Combustion Engine,PPPP,10,188,2026-03,2026,3,2026-08,2026-09,later_lag3_from_2026-01
+original,2026-03_H3,Offshore Wind Turbine,PPPP,1,800,2026-03,2026,3,2026-08,2026-09,later_lag3_from_2026-01
+original,2026-03_H3,Onshore Wind Turbine,NNNN,8,12589/10,2026-03,2026,3,2026-08,2026-09,later_lag3_from_2026-01
+original,2026-03_H3,Onshore Wind Turbine,PPPP,6,24397/5,2026-03,2026,3,2026-08,2026-09,later_lag3_from_2026-01
+original,2026-03_H3,Other Waste Biomass,NNNN,2,13/5,2026-03,2026,3,2026-08,2026-09,later_lag3_from_2026-01
+original,2026-03_H3,Petroleum Liquids,NNNN,5,27/2,2026-03,2026,3,2026-08,2026-09,later_lag3_from_2026-01
+original,2026-03_H3,Petroleum Liquids,PPPP,4,143/10,2026-03,2026,3,2026-08,2026-09,later_lag3_from_2026-01
+original,2026-03_H3,Solar Photovoltaic,NNNN,154,108897/10,2026-03,2026,3,2026-08,2026-09,later_lag3_from_2026-01
+original,2026-03_H3,Solar Photovoltaic,NPPP,5,121/10,2026-03,2026,3,2026-08,2026-09,later_lag3_from_2026-01
+original,2026-03_H3,Solar Photovoltaic,PPPP,107,30699/5,2026-03,2026,3,2026-08,2026-09,later_lag3_from_2026-01
+original,2026-03_H3,Solar Photovoltaic,UUUU,3,2318/5,2026-03,2026,3,2026-08,2026-09,later_lag3_from_2026-01

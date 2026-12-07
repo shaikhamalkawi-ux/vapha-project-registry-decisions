@@ -1,0 +1,11 @@
+{
+  "component_clock_rows": 8,
+  "data_admission": "single-vintage coverage / same-vintage conformance only; historical transition NOT admitted",
+  "field_checks": 1039400,
+  "raw_data_rows": 286532,
+  "record_level_raw_data_redistributed": false,
+  "same_vintage_matched_ids": 103940,
+  "source_crc_pass": 2,
+  "source_hashes_verified": 2,
+  "start_year_coverage_cards": 32
+}

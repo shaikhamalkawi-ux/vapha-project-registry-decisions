@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "scope": "offline selected-field replay; raw workbook re-extraction is a separate archived check",
+  "stage_key_vintages": 7560,
+  "inherited_prediction_checks": 81000,
+  "score_cells": 1092,
+  "paired_cells": 5070,
+  "endpoint_brier_checks": 10140,
+  "prediction_rows": 126000,
+  "stage_reference_cards": 149,
+  "r15_target_windows": 10,
+  "chronology_designs": 4
+}

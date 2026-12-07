@@ -1,0 +1,25 @@
+# Source-to-claim register — R51-SR1
+
+Commands are relative to `reviewer/` unless the module README specifies otherwise. The master runner performs the self-contained default checks. The manifest fixes all released bytes.
+
+|Module|Claim / scope|Input level|Boundary|
+|---|---|---|---|
+|[aggregate](aggregate/)|Main electricity bounds; aerospace joint patterns; archived point-reference comparison: 266 cards; 54 archived paths; 579 aerospace formal completions|Frozen aggregates and coded aerospace labels/weights|Aggregate-input reconstruction; 52 primary electricity paths are separate from two clinical paths|
+|[ledger](ledger/)|Record reconciliation and dated threshold partitions: 266 arithmetic cards; 256 reconciled to rows; 448 policy comparisons|44,862 EIA rows, 612 UK labels, 740 clinical labels|Ten cards are aggregate-only; repeated records are not independent observations|
+|[monthly](monthly/)|Intermediate reading and failure of the direct endpoint-edit model: 26 cohorts; 52 metric paths; 11 all-three losses|Compact exact four-readout trajectories|Derived labels; not fresh extraction of all source workbooks|
+|[effect_robustness](effect_robustness/)|Magnitude, chronology, identity exclusion, technology sensitivity: 0.0339905 pp mean over 52; 48/48 original 50% certificates retained|Exact trajectories and admitted EIA labels|Retrospective sensitivity; composition changes may alter the 50% result|
+|[institutional_temporal](institutional_temporal/)|Documentary institutional review queue: 18 projects; 4 review, 8 below comparison, 6 documentary holds|Selected GAO source fields and declared statutory/NASA rule|No independent adoption, notification-compliance or benefit evaluation|
+|[institutional_temporal](institutional_temporal/)|Earlier temporal transfer: 471 generators; 28,555 MW; 1,413 labels|138,208 selected rows from four exact EIA workbook releases|Within-source retrospective check; 136 keys overlap the original panel; no new lag-two test|
+|[uk](uk/)|Fixed-support UK cost/schedule comparison: 298 selected project rows; 612 classifications; 90 bounds|Selected original date and cost cells plus source locators|Field-level replay; no new download of original UK workbooks|
+|[clinical](clinical/)|Clinical milestone, date-clock, revision and mirror analyses: 300-study selected version history; 74 fixed-cohort studies; 14 flags|1,889 selected study versions; 74 mirror rows; review flags|No contacts; historical-public-access and manifest qualifications remain|
+|[matched_abstention](matched_abstention/)|Same-width comparator counter-result: 52 paths; 156 policy-path evaluations|Original EIA label ledger and vintage bounds|Agreement does not establish superiority to symmetric widening|
+|[mathematics](mathematics/)|Formal identities, endpoints, sharpness and finite query checks: 296,506 assertions|Small synthetic exact-fraction cases|Computational checks supplement proofs; not empirical observations|
+|[legacy/restored](legacy/restored/)|Five restored sensitivity families: R8, R12, R15, UK R18, R31|Selected UK/clinical fields; archived EIA aggregates and predictions|Historical event definitions and populations stay separate|
+|[legacy/predictive](legacy/predictive/)|Fourteen predictive comparators and chronology checks: 126,000 predictions; 1,092 score cells; 5,070 paired cells|14,954 selected EIA record-window rows and archived metadata|Pinned numerical environment; HTTP Last-Modified is a proxy, not first publication|
+|[legacy/information_recovery](legacy/information_recovery/)|Observed availability versus ideal resolution requirement: 80 selected instances; 3 later known; 26 windows|EIA/UK labels and aggregate coverage inputs|Later-known registry labels do not prove recovery of an earlier label|
+|[legacy/clinical_review_flags](legacy/clinical_review_flags/)|Full pilot version exclusion evidence: 14 flags in 11 studies; 161 selected history rows|Archived diagnostics plus hash-matched selected history fields|No fresh raw reread of the other 289 study archives|
+|[legacy/gem](legacy/gem/)|Source conformance, clocks and coverage controls: 286,532 original rows; 8 expected aggregate outputs|Provider originals required; code, hashes, notices and aggregates included|Optional raw-source replay; mixed third-party rights prevent including complete source files|
+|[legacy/eia_raw_replay](legacy/eia_raw_replay/)|Archived EIA workbook-to-label extraction: 22 exact workbooks; 44,862 frozen comparison rows|Official source URLs, exact hashes and original parser|Optional raw-source replay; source files are not fetched by the default command|
+|[adapter](adapter/)|Archived UI boundary and functional tests: 266-card archived adapter and pre-correction controls|HTML, cards, boundary-test code and frozen logs|Archived tests supplied; default release replay does not run a browser|
+
+Full commands and output paths are in [SOURCE_TO_CLAIM.csv](SOURCE_TO_CLAIM.csv). Counts describe computational checks or recorded units, not independent human review. The original 156-card interface and the expanded reviewer calculations have different scopes.
