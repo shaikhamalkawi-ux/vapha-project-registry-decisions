@@ -1,0 +1,18 @@
+{
+  "scenario_variants": 7,
+  "exact_hypothetical_assignments": 2217,
+  "ui_scenario_checks": 8,
+  "csv_downloads_and_roundtrip": 4,
+  "xlsx_roundtrip": 1,
+  "audit_downloads": 1,
+  "responsive_checks": 4,
+  "print_pdf_outputs": 2,
+  "errors": [],
+  "automatic_http_requests": [],
+  "human_usability_study": false,
+  "scientific_baseline": "R56 unchanged",
+  "engine_byte_exact": true,
+  "status": "PASS",
+  "html_sha256": "6cb7a1094feabe4e9b9662c5c20a6146372b9014ebdaab6a2fe7d7f57ea3c20f",
+  "scope": "Actual Chromium guided interactions, independent Fraction/subset checks, exact file downloads and roundtrip through original calculator; not human usability or cross-browser certification."
+}

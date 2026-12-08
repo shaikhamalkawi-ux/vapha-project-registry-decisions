@@ -1,0 +1,11 @@
+﻿project_id,status,weight
+P01,success,1
+P02,success,1
+P03,success,1
+P04,success,1
+P05,success,1
+P06,success,1
+P07,success,1
+P08,not_success,1
+P09,unresolved,1
+P10,unresolved,1

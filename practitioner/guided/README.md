@@ -1,0 +1,30 @@
+# VAPHA Guided Practice — R56-UX2
+
+Status: tested implementation/training resource, not a new manuscript, institutional experiment or human usability study. R56 science and UX1 calculator remain unchanged. Four AI-assisted review roles (novice, project manager, evidence auditor, mathematical/software reviewer) shaped the design; they are not four independent human participants.
+
+## Start
+Open `start.html` in a recent Chromium-compatible browser (Arabic by default; English switch). The self-contained guide explains the source question, original roster, source statements, coding, input preparation, result and next action. Use the adjacent `practitioner.html` for your own data or the downloadable example files. No installation, backend, automatic network request or persistent browser storage is needed. Source links require internet only if clicked. On the hosted site the calculator and source companion are linked; the offline package contains both HTML pages but not the separate detailed DOE companion. Download the filled Excel or CSV example and import in the calculator. Set the stated target/event/measure, enter the source/date, confirm the full original roster, then check the target and export the report.
+
+## Scenarios and expected results
+
+| Scenario | Scope | P/Q/M | Target | Bounds | Decision |
+|---|---|---:|---:|---:|---|
+| DOE Q1 original roster, Q1 reference | Real, 13 IDs, count | 5/1/7 | 90% | 38.46–92.31% | Unresolved |
+| DOE Q1 original roster, Q4 reference | Real, same 13 IDs, count | 11/1/1 | 90% | 84.62–92.31% | Unresolved |
+| Ten projects | Synthetic, equal weights | 7/1/2 | 80% | 70–90% | Unresolved |
+| Five projects, count | Synthetic, 5 IDs | 2/1/2 | 70% | 40–80% | Unresolved |
+| Five projects, capacity | Synthetic, same labels | 50/20/30 MW | 70% | 50–80% | Unresolved |
+| Electricity, count | Real, 590 generators | 274/302/14 | illustrative 50% | 46.44–48.81% | Below |
+| Electricity, capacity | Real, fixed 49,221 MW | 25,913.8/21,623.7/1,683.5 MW | illustrative 50% | 52.65–56.07% | At/above |
+
+DOE 1191 absent in Q4: an admissible unqualified success would give 12/13, 92.31%, while non-success would give 11/13, 84.62%, conditional on all other labels remaining fixed. Neither hypothetical outcome has been asserted to occur. DOE's original forecast-inclusive 12/13 statistic is not erroneous simply because it answers another question. The 26 displayed classifications and literal source labels were checked against the pinned public ledger and original extracted source rows; the EIA aggregate values were read from pinned cards. No new raw source extraction. EIA uses totals only in the teaching view, so no record-level queue is invented. Original reference dates are not first-public-access dates.
+
+Ten-project case: one positive confirmation suffices; one negative confirmation only reduces the upper bound to the exact 80% equality, so two negative confirmations are required. Five-project case: G4 (25 MW) alone could settle either direction, G5 (5 MW) cannot. The count measure needs two positives or one negative. These are conditional resolution requirements, not retrieval guarantees or cost-optimal schedules. Interactive hypothetical updates are isolated in memory and never alter the baseline data, CSV, JSON audit or printout. Printed example explicitly describes both conditional paths, as prose, not changed evidence.
+
+## Reproduction
+The arithmetic function block in `engine_reference.js` is copied byte-exact from the tested UX1 HTML (SHA256 `732bd72f0c2414285580db826f7e31d56ea543debcf00303ed1e2053d9c69577`). No new mathematical method. The guide's `scenario_data.json` and four CSVs are generated from the pinned R56 public archive (SHA256 `a956bcaf4f2cbae4e2b1c5dca3d6f549a43994efdef58d13c6f1a015e9facf52`). `make_example.py` uses artifact_tool; the supplied filled workbook bytes are embedded in the final guide. Rebuilding workbook OOXML can change identifiers and bytes; use supplied XLSX to reproduce the exact guide. To regenerate: provide the exact R56 archive via `VAPHA_R56_ARCHIVE`, and exact UX1 via `VAPHA_UX1_HTML` (or the packaged adjacent file); run `python build_guide.py`. To test: Python 3, Playwright and Chromium (optional `CHROMIUM_PATH`), then `python test_guide.py`. The test verifies exact arithmetic independently with Fraction and subset enumeration on all hypothetical three-state assignments of all original unresolved records in the five row-list variants; 2,217 assignments. It checks 7 baseline variants, 8 interactive branches, 4 CSV plus 1 XLSX download/import roundtrips in the original UX1 calculator, 1 immutable baseline audit download, 4 responsive checks, and prints 2 PDFs. Screenshots and PDF renders were inspected. No automatic HTTP requests or browser page errors in local Chromium. These are automated correctness/interaction checks, not human usability, actual institutional benefit or all-browser support.
+
+## Committee decision and next gate
+KEEP: four distinct cases, clear source/admission rules, fixed-roster missing rows, exact conditional boundaries, direct Excel/CSV practice, bilingual printout. HOLD: human use time, interpretation accuracy, real implementation and benefits. REMOVE: claims that arithmetic alone classifies arbitrary raw reports or optimizes data acquisition. A future independent-user exercise should compare a conventional resolved-case worksheet, a simple full-roster interval worksheet, and the tool on blinded equivalent scenarios; record correctness of supported side, required evidence, treatment of missing rows, completion time and errors, with consent and ethics approval where applicable. Do not train on the scored tasks. The supplied examples are tutorials, not blinded test cases.
+
+No change to manuscript R56, prior code/figures/data, adoption, license, DOI or submission status. Existing source-specific rights notices apply. Only derived public DOE IDs/source labels, EIA aggregates and synthetic examples appear in the guide. No private correspondence or data are included.

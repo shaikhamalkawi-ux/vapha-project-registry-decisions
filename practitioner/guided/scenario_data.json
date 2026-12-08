@@ -1,0 +1,276 @@
+{
+  "doe": {
+    "FY2025_Q1": [
+      {
+        "id": "1191",
+        "raw": "Yes (F)",
+        "label": "U",
+        "weight": "1"
+      },
+      {
+        "id": "1244",
+        "raw": "Yes",
+        "label": "P",
+        "weight": "1"
+      },
+      {
+        "id": "1120",
+        "raw": "Yes (F)",
+        "label": "U",
+        "weight": "1"
+      },
+      {
+        "id": "1156",
+        "raw": "Yes (F)",
+        "label": "U",
+        "weight": "1"
+      },
+      {
+        "id": "1197",
+        "raw": "No",
+        "label": "N",
+        "weight": "1"
+      },
+      {
+        "id": "1119",
+        "raw": "Yes (F)",
+        "label": "U",
+        "weight": "1"
+      },
+      {
+        "id": "1228",
+        "raw": "Yes (F)",
+        "label": "U",
+        "weight": "1"
+      },
+      {
+        "id": "1151",
+        "raw": "Yes (F)",
+        "label": "U",
+        "weight": "1"
+      },
+      {
+        "id": "1134",
+        "raw": "Yes",
+        "label": "P",
+        "weight": "1"
+      },
+      {
+        "id": "1051",
+        "raw": "Yes",
+        "label": "P",
+        "weight": "1"
+      },
+      {
+        "id": "1046",
+        "raw": "Yes",
+        "label": "P",
+        "weight": "1"
+      },
+      {
+        "id": "691",
+        "raw": "Yes",
+        "label": "P",
+        "weight": "1"
+      },
+      {
+        "id": "1135",
+        "raw": "Yes (F)",
+        "label": "U",
+        "weight": "1"
+      }
+    ],
+    "FY2025_Q4": [
+      {
+        "id": "1191",
+        "raw": "",
+        "label": "U",
+        "weight": "1"
+      },
+      {
+        "id": "1244",
+        "raw": "Yes",
+        "label": "P",
+        "weight": "1"
+      },
+      {
+        "id": "1120",
+        "raw": "Yes",
+        "label": "P",
+        "weight": "1"
+      },
+      {
+        "id": "1156",
+        "raw": "Yes",
+        "label": "P",
+        "weight": "1"
+      },
+      {
+        "id": "1197",
+        "raw": "No-Scope",
+        "label": "N",
+        "weight": "1"
+      },
+      {
+        "id": "1119",
+        "raw": "Yes",
+        "label": "P",
+        "weight": "1"
+      },
+      {
+        "id": "1228",
+        "raw": "Yes",
+        "label": "P",
+        "weight": "1"
+      },
+      {
+        "id": "1151",
+        "raw": "Yes",
+        "label": "P",
+        "weight": "1"
+      },
+      {
+        "id": "1134",
+        "raw": "Yes",
+        "label": "P",
+        "weight": "1"
+      },
+      {
+        "id": "1051",
+        "raw": "Yes",
+        "label": "P",
+        "weight": "1"
+      },
+      {
+        "id": "1046",
+        "raw": "Yes",
+        "label": "P",
+        "weight": "1"
+      },
+      {
+        "id": "691",
+        "raw": "Yes",
+        "label": "P",
+        "weight": "1"
+      },
+      {
+        "id": "1135",
+        "raw": "Yes",
+        "label": "P",
+        "weight": "1"
+      }
+    ]
+  },
+  "sourceUrls": {
+    "FY2025_Q1": "https://www.energy.gov/sites/default/files/2025-11/FY2025%20Q1%20Project%20Management%20Performance%20Metrics%20Report.pdf",
+    "FY2025_Q4": "https://www.energy.gov/sites/default/files/2025-11/FY2025%20Q4%20Project%20Management%20Performance%20Metrics%20Report.pdf"
+  },
+  "simple": [
+    {
+      "id": "P01",
+      "raw": "completion certificate",
+      "label": "P",
+      "weight": "1"
+    },
+    {
+      "id": "P02",
+      "raw": "completion certificate",
+      "label": "P",
+      "weight": "1"
+    },
+    {
+      "id": "P03",
+      "raw": "completion certificate",
+      "label": "P",
+      "weight": "1"
+    },
+    {
+      "id": "P04",
+      "raw": "completion certificate",
+      "label": "P",
+      "weight": "1"
+    },
+    {
+      "id": "P05",
+      "raw": "completion certificate",
+      "label": "P",
+      "weight": "1"
+    },
+    {
+      "id": "P06",
+      "raw": "completion certificate",
+      "label": "P",
+      "weight": "1"
+    },
+    {
+      "id": "P07",
+      "raw": "completion certificate",
+      "label": "P",
+      "weight": "1"
+    },
+    {
+      "id": "P08",
+      "raw": "late completion recorded",
+      "label": "N",
+      "weight": "1"
+    },
+    {
+      "id": "P09",
+      "raw": "forecast only",
+      "label": "U",
+      "weight": "1"
+    },
+    {
+      "id": "P10",
+      "raw": "absent from update",
+      "label": "U",
+      "weight": "1"
+    }
+  ],
+  "weighted": [
+    {
+      "id": "G1",
+      "raw": "completion certificate",
+      "label": "P",
+      "weight": "40"
+    },
+    {
+      "id": "G2",
+      "raw": "completion certificate",
+      "label": "P",
+      "weight": "10"
+    },
+    {
+      "id": "G3",
+      "raw": "late completion recorded",
+      "label": "N",
+      "weight": "20"
+    },
+    {
+      "id": "G4",
+      "raw": "forecast only",
+      "label": "U",
+      "weight": "25"
+    },
+    {
+      "id": "G5",
+      "raw": "absent from update",
+      "label": "U",
+      "weight": "5"
+    }
+  ],
+  "eia": {
+    "count": {
+      "P": "274",
+      "Q": "302",
+      "M": "14",
+      "W": "590"
+    },
+    "MW": {
+      "P": "25913.8",
+      "Q": "21623.7",
+      "M": "1683.5",
+      "W": "49221"
+    }
+  }
+}

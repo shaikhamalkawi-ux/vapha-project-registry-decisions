@@ -1,0 +1,6 @@
+﻿project_id,status,weight
+G1,success,40
+G2,success,10
+G3,not_success,20
+G4,unresolved,25
+G5,unresolved,5
