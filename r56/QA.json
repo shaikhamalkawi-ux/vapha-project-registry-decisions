@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "input_pin": "4816994fbc9f07471074a7c28bccd579747936cd",
+  "verified_input_hashes": 5,
+  "primary_rows": 44862,
+  "intermediate_rows": 14954,
+  "fixed_instances": 14954,
+  "cohorts": 26,
+  "original_cards_reconciled": 156,
+  "four_readout_metric_triplets_reconciled": 208,
+  "terminal_absent_only_labels_equal_three_vs_four": 14954,
+  "retained_source_dates_refreshed": 29,
+  "policy_readout_rows": 1092,
+  "policy_threshold_comparisons": 104,
+  "new_raw_workbook_extraction": false,
+  "scope": "derived-ledger sensitivity; carried labels conditional on applicability, no independently verified outcomes"
+}

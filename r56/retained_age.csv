@@ -1,0 +1,11 @@
+clock,label,last_readout_lag,lag3_instances,baseline_MW
+primary,N,0,4,3001/10
+primary,N,1,22,18787/10
+primary,P,0,2,1996/5
+primary,P,1,17,6299/10
+four_observed,N,0,4,3001/10
+four_observed,N,1,5,395
+four_observed,N,2,17,14837/10
+four_observed,P,0,2,1996/5
+four_observed,P,1,5,29
+four_observed,P,2,12,6009/10
