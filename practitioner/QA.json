@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "html_sha256": "732bd72f0c2414285580db826f7e31d56ea543debcf00303ed1e2053d9c69577",
+  "tests": {
+    "ui_assertions": 40,
+    "published_examples": 4,
+    "json_downloads": 1,
+    "csv_downloads": 2,
+    "csv_imports": 2,
+    "csv_formula_injection_guard": 1,
+    "print_pdf_generation": 2,
+    "xlsx_template_download": 1,
+    "rejected_files": 9,
+    "xlsx_imports": 4,
+    "exact_count_cases": 7280,
+    "weighted_subset_oracle_cases": 1600,
+    "example_source_row_reconciliation": 26,
+    "example_source_aggregate_reconciliation": 8,
+    "mobile_layout": 2,
+    "keyboard_navigation": 1
+  },
+  "browser_page_errors": [],
+  "network_requests_during_local_use": [],
+  "human_user_study": false,
+  "scientific_baseline": "R56 unchanged",
+  "scope": "Independent arithmetic oracle using Python Fraction, Chromium interaction/import/export/print tests; not a human usability study, not all Excel variants or browsers."
+}
