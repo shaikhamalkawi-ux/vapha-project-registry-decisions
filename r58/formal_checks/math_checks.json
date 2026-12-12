@@ -1,0 +1,31 @@
+{
+  "status": "PASS",
+  "checks": {
+    "hull_endpoints": 7260,
+    "hull_width": 7260,
+    "minimum_width": 16652,
+    "known_case_inside": 6600,
+    "threshold_exact": 40134,
+    "extra_point_domain": 36584,
+    "conditional_budget": 80268,
+    "unit_weight_closed_form": 1528,
+    "zero_resolved_weight": 660,
+    "coupled_extrema": 702,
+    "joint_pattern_support": 4904,
+    "marginal_superset": 4904,
+    "tie_counterexample": 1,
+    "matched_abstention_contains": 2025,
+    "common_certificates": 16281,
+    "reversal_intervals": 16281,
+    "nested_no_reversal": 7329,
+    "same_state_measure": 2025,
+    "opposite_measure": 2025,
+    "ratio_undefined": 39,
+    "conditional_ratio_extrema": 3576,
+    "paired_brier_extrema": 5832,
+    "absolute_loss_extrema": 405,
+    "adaptive_depth": 256
+  },
+  "total": 263531,
+  "scope": "Synthetic exact rational enumeration only; no new empirical analysis or proof of historical priority."
+}

@@ -1,0 +1,3 @@
+# Additional reproducibility code
+
+The earlier public R56 evidence and practitioner tools remain unchanged. These additive code-only modules supply the original-source hydrogen calculation, exact synthetic mathematical checks, and presentation renderer; `../r57_code/` supplies selected EIA annual and nested-hull audit code. See each module README for commands, inputs, and limits. Some empirical input and expected-output artifacts are not distributed pending source-specific release decisions. No manuscript, private correspondence, raw historical workbooks, case identifiers from private requests, or blanket license is included. Repository access is not equivalent to an archival DOI or a complete current-manuscript replay.

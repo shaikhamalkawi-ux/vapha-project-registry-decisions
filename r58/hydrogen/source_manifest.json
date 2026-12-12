@@ -1,0 +1,37 @@
+{
+  "source_commit": "5854d60ef0148b902ba789e2f2cc477b462310ff",
+  "sources": [
+    {
+      "sha256": "f4eab620f46d751c92a5e0995580a68a700348dbc6509442b43154d7af464a3a",
+      "git_blob_sha1": "413bcb1f0a9b5bb2ad3459226f49883161756913",
+      "bytes": 702992,
+      "crc": "PASS",
+      "method": "raw",
+      "url": "https://raw.githubusercontent.com/aodenweller/green-hydrogen-gap/5854d60ef0148b902ba789e2f2cc477b462310ff/data/IEA_H2_DB_2022-10/quality_checked/IEA_Hydrogen_Projects_Database_2022_quality_checked.xlsx",
+      "name": "IEA_Hydrogen_Projects_Database_2022_quality_checked.xlsx"
+    },
+    {
+      "sha256": "bb9d3aba38738a5c5864c145469b658c4f274a3b6e2697f52fc7a5dccec71345",
+      "git_blob_sha1": "870fc05a810db8fc428fe61905d45ed2c13193b9",
+      "bytes": 975026,
+      "crc": "PASS",
+      "method": "raw",
+      "url": "https://raw.githubusercontent.com/aodenweller/green-hydrogen-gap/5854d60ef0148b902ba789e2f2cc477b462310ff/data/IEA_H2_DB_2023-10/quality_checked/IEA_Hydrogen_Projects_Database_2023_quality_checked.xlsx",
+      "name": "IEA_Hydrogen_Projects_Database_2023_quality_checked.xlsx"
+    },
+    {
+      "sha256": "a04d204162e9db78e5c53074f26278ca7d3862e1e28debf812a7273a2c5ff480",
+      "git_blob_sha1": "5d029143937911590f9f6298e4e3055bb521ae29",
+      "bytes": 473279,
+      "crc": "PASS",
+      "method": "raw",
+      "url": "https://raw.githubusercontent.com/aodenweller/green-hydrogen-gap/5854d60ef0148b902ba789e2f2cc477b462310ff/data/IEA_H2_DB_2023-10_2023outcome/IEA_Hydrogen_Projects_Database_2023_only2023_outcome.xlsx",
+      "name": "IEA_Hydrogen_Projects_Database_2023_only2023_outcome.xlsx"
+    }
+  ],
+  "source_rows": {
+    "2022": 1471,
+    "2023": 1994,
+    "out": 124
+  }
+}
